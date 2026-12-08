@@ -1,0 +1,121 @@
+{
+  "project": "NRL_ARGUS",
+  "phase": "P4_MULTIMODAL_VALIDATION",
+  "evaluation_scope": "software_scenario_verification_only (no_live_human_camera)",
+  "timestamp_utc": "2026-12-06T09:14:11Z",
+  "all_scenarios_passed": true,
+  "scenarios": {
+    "disarmed_blocks_movement": {
+      "passed": true,
+      "state": "DISARMED",
+      "proposed_intent": "FORWARD",
+      "simulated_command": "STOP",
+      "physical_motor_command": "STOP",
+      "reason": "system_disarmed",
+      "hand_available": true,
+      "eye_available": false,
+      "gaze_available": false
+    },
+    "gaze_alone_and_natural_blink_blocked": {
+      "passed": true,
+      "state": "ARMED",
+      "proposed_intent": "STOP",
+      "simulated_command": "STOP",
+      "physical_motor_command": "STOP",
+      "reason": "gaze_alone_not_authorized",
+      "hand_available": false,
+      "eye_available": true,
+      "gaze_available": true
+    },
+    "simulated_arming_temporal_confirmation": {
+      "passed": true,
+      "state": "ARMED",
+      "proposed_intent": "FORWARD",
+      "simulated_command": "FORWARD",
+      "physical_motor_command": "STOP",
+      "reason": "hand_gesture",
+      "hand_available": true,
+      "eye_available": false,
+      "gaze_available": false
+    },
+    "hand_loss_cancels_motion": {
+      "passed": true,
+      "state": "ARMED",
+      "proposed_intent": "STOP",
+      "simulated_command": "STOP",
+      "physical_motor_command": "STOP",
+      "reason": "no_confident_input",
+      "hand_available": false,
+      "eye_available": false,
+      "gaze_available": false
+    },
+    "conflicting_inputs_stop": {
+      "passed": true,
+      "state": "ARMED",
+      "proposed_intent": "STOP",
+      "simulated_command": "STOP",
+      "physical_motor_command": "STOP",
+      "reason": "conflicting_inputs",
+      "hand_available": true,
+      "eye_available": true,
+      "gaze_available": true
+    },
+    "face_loss_safe": {
+      "passed": true,
+      "state": "ARMED",
+      "proposed_intent": "STOP",
+      "simulated_command": "STOP",
+      "physical_motor_command": "STOP",
+      "reason": "no_confident_input",
+      "hand_available": false,
+      "eye_available": false,
+      "gaze_available": false
+    },
+    "long_blink_estop_and_reset": {
+      "passed": true,
+      "state": "EMERGENCY_STOP",
+      "proposed_intent": "STOP",
+      "simulated_command": "STOP",
+      "physical_motor_command": "STOP",
+      "reason": "emergency_stop_long_blink",
+      "hand_available": false,
+      "eye_available": true,
+      "gaze_available": false,
+      "post_reset_state": "DISARMED"
+    },
+    "stale_input_fault_and_clear": {
+      "passed": true,
+      "state": "FAULT",
+      "proposed_intent": "STOP",
+      "simulated_command": "STOP",
+      "physical_motor_command": "STOP",
+      "reason": "camera_unavailable_or_stale",
+      "hand_available": false,
+      "eye_available": false,
+      "gaze_available": false,
+      "post_clear_state": "DISARMED"
+    }
+  },
+  "latency_metrics": {
+    "fusion_step_latency_ms": {
+      "avg_ms": 0.0369,
+      "median_ms": 0.0346,
+      "p95_ms": 0.0666,
+      "min_ms": 0.012,
+      "max_ms": 0.0715
+    }
+  },
+  "resource_metrics": {
+    "total_runtime_s": 0.0016,
+    "process_cpu_percent": 98.32,
+    "ram_rss_start_mb": 260.617,
+    "ram_rss_end_mb": 261.422,
+    "ram_peak_rss_mb": 261.422
+  },
+  "safety_outcomes": {
+    "dry_run_mode": true,
+    "physical_motors_disabled": true,
+    "only_stop_physical_emitted": true,
+    "final_physical_command": "STOP"
+  }
+}

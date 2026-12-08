@@ -1,0 +1,154 @@
+{
+  "experiment": "ARGUS-GazeNet_DS_CNN_bounded_cpu",
+  "dataset_source": "MPIIFaceGaze.zip (genuine subset, participant-disjoint split)",
+  "default_gaze_backend_changed": false,
+  "status": "BOUNDED_CPU_EXPERIMENT_EXPERIMENTAL_ONLY",
+  "cpu_threads": 4,
+  "epochs_run": 5,
+  "wall_time_s": 109.45,
+  "peak_rss_mb": 919.99,
+  "parameters": {
+    "total_params": 97146,
+    "trainable_params": 97146
+  },
+  "preprocessing": {
+    "accepted_samples": 2250,
+    "rejected_samples": null,
+    "split_counts": {
+      "train": 1500,
+      "val": 300,
+      "test": 450
+    }
+  },
+  "metrics": {
+    "train": {
+      "samples": 1500,
+      "loss": 0.0904,
+      "mean_angular_error_deg": 9.7145,
+      "median_angular_error_deg": 9.0477,
+      "p95_angular_error_deg": 19.3663,
+      "yaw_mae_deg": 6.8265,
+      "pitch_mae_deg": 5.682,
+      "per_participant": {
+        "p02": {
+          "samples": 150,
+          "mean_angular_error_deg": 7.7132,
+          "median_angular_error_deg": 6.5961,
+          "p95_angular_error_deg": 15.8611
+        },
+        "p03": {
+          "samples": 150,
+          "mean_angular_error_deg": 12.7696,
+          "median_angular_error_deg": 13.1078,
+          "p95_angular_error_deg": 22.2829
+        },
+        "p05": {
+          "samples": 150,
+          "mean_angular_error_deg": 8.2104,
+          "median_angular_error_deg": 7.7362,
+          "p95_angular_error_deg": 14.9507
+        },
+        "p06": {
+          "samples": 150,
+          "mean_angular_error_deg": 9.3467,
+          "median_angular_error_deg": 8.6877,
+          "p95_angular_error_deg": 18.2343
+        },
+        "p07": {
+          "samples": 150,
+          "mean_angular_error_deg": 8.504,
+          "median_angular_error_deg": 7.9605,
+          "p95_angular_error_deg": 16.413
+        },
+        "p08": {
+          "samples": 150,
+          "mean_angular_error_deg": 11.6317,
+          "median_angular_error_deg": 11.0053,
+          "p95_angular_error_deg": 21.4639
+        },
+        "p09": {
+          "samples": 150,
+          "mean_angular_error_deg": 10.2477,
+          "median_angular_error_deg": 9.5948,
+          "p95_angular_error_deg": 18.0095
+        },
+        "p12": {
+          "samples": 150,
+          "mean_angular_error_deg": 10.5258,
+          "median_angular_error_deg": 9.6997,
+          "p95_angular_error_deg": 19.6027
+        },
+        "p13": {
+          "samples": 150,
+          "mean_angular_error_deg": 10.4548,
+          "median_angular_error_deg": 10.0184,
+          "p95_angular_error_deg": 19.7479
+        },
+        "p14": {
+          "samples": 150,
+          "mean_angular_error_deg": 7.7412,
+          "median_angular_error_deg": 7.1892,
+          "p95_angular_error_deg": 16.9778
+        }
+      }
+    },
+    "val": {
+      "samples": 300,
+      "loss": 0.09706,
+      "mean_angular_error_deg": 10.3419,
+      "median_angular_error_deg": 9.9028,
+      "p95_angular_error_deg": 19.1939,
+      "yaw_mae_deg": 7.2269,
+      "pitch_mae_deg": 6.0525,
+      "per_participant": {
+        "p04": {
+          "samples": 150,
+          "mean_angular_error_deg": 10.2278,
+          "median_angular_error_deg": 9.9421,
+          "p95_angular_error_deg": 19.1128
+        },
+        "p11": {
+          "samples": 150,
+          "mean_angular_error_deg": 10.4559,
+          "median_angular_error_deg": 9.877,
+          "p95_angular_error_deg": 19.0436
+        }
+      }
+    },
+    "test_participant_disjoint": {
+      "samples": 450,
+      "loss": 0.09301,
+      "mean_angular_error_deg": 9.9674,
+      "median_angular_error_deg": 9.4259,
+      "p95_angular_error_deg": 18.7388,
+      "yaw_mae_deg": 5.9106,
+      "pitch_mae_deg": 6.9036,
+      "per_participant": {
+        "p00": {
+          "samples": 150,
+          "mean_angular_error_deg": 8.4427,
+          "median_angular_error_deg": 8.4423,
+          "p95_angular_error_deg": 15.4693
+        },
+        "p01": {
+          "samples": 150,
+          "mean_angular_error_deg": 10.0057,
+          "median_angular_error_deg": 9.3165,
+          "p95_angular_error_deg": 18.4974
+        },
+        "p10": {
+          "samples": 150,
+          "mean_angular_error_deg": 11.4537,
+          "median_angular_error_deg": 10.7802,
+          "p95_angular_error_deg": 19.6136
+        }
+      }
+    }
+  },
+  "cpu_latency_benchmark": {
+    "avg_ms": 7.874,
+    "median_ms": 7.65,
+    "p95_ms": 10.395
+  },
+  "experimental_checkpoint": "models/gaze_net_exp/argus_gazenet_ds_cnn_exp.pt"
+}

@@ -1,0 +1,46 @@
+{
+  "device": "cuda",
+  "amp_enabled": true,
+  "backbone": "ds_cnn",
+  "resumed_from_epoch": 14,
+  "parameters": {
+    "total_params": 97146,
+    "trainable_params": 97146
+  },
+  "best_epoch": 7,
+  "epochs_ran": 14,
+  "best_checkpoint": "/content/drive/MyDrive/NRL_ARGUS_COLAB/checkpoints/full_gpu_v1/ds_cnn_97k/argus_gazenet_best.pt",
+  "resume_checkpoint": "/content/drive/MyDrive/NRL_ARGUS_COLAB/checkpoints/full_gpu_v1/ds_cnn_97k/argus_gazenet_resume_state.pt",
+  "history_path": "/content/drive/MyDrive/NRL_ARGUS_COLAB/checkpoints/full_gpu_v1/ds_cnn_97k/training_history.json",
+  "best_validation_metrics": {
+    "samples": 5122,
+    "loss": 0.03615,
+    "mean_angular_error_deg": 4.941,
+    "median_angular_error_deg": 4.413,
+    "p95_angular_error_deg": 10.5852,
+    "yaw_mae_deg": 3.6175,
+    "pitch_mae_deg": 2.6839,
+    "per_participant": {
+      "p04": {
+        "samples": 2860,
+        "mean_angular_error_deg": 4.9717,
+        "median_angular_error_deg": 4.3929,
+        "p95_angular_error_deg": 10.7963
+      },
+      "p11": {
+        "samples": 2262,
+        "mean_angular_error_deg": 4.9022,
+        "median_angular_error_deg": 4.4387,
+        "p95_angular_error_deg": 10.3417
+      }
+    }
+  },
+  "cpu_latency_ms": {
+    "avg_ms": 7.344,
+    "median_ms": 7.0,
+    "p95_ms": 8.758
+  },
+  "checkpoint_size_mb": 0.41,
+  "training_time_seconds": 2.01,
+  "peak_gpu_memory_gb": 0.025
+}

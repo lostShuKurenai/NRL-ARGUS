@@ -1,0 +1,295 @@
+{
+  "project": "NRL_ARGUS",
+  "phase": "P2_1_HAND_LANDMARK_BENCHMARK",
+  "timestamp_utc": "2026-12-06T05:49:05Z",
+  "ground_truth_disclaimer": "Guided stage labels represent expected user actions, NOT independently verified ground truth. Hand detection counts/rates are not accuracy.",
+  "configuration": {
+    "camera_index": 0,
+    "requested_width": 640,
+    "requested_height": 480,
+    "requested_fps": 30.0,
+    "requested_duration_s": 120.0,
+    "sampling_window_s": 5.0,
+    "guided_mode": true,
+    "model_path": "models/hand/hand_landmarker.task",
+    "expected_feature_dim": 63
+  },
+  "frame_and_landmark_metrics": {
+    "total_frames_processed": 3350,
+    "successful_camera_reads": 3350,
+    "failed_camera_reads": 0,
+    "frames_with_detected_hands": 2473,
+    "frames_without_detected_hands": 877,
+    "frames_with_21_valid_landmarks": 2473,
+    "invalid_landmark_samples": 0,
+    "valid_normalized_feature_vectors": 2473,
+    "handedness_distribution": {
+      "Left": 762,
+      "Right": 1711,
+      "Unknown": 0
+    },
+    "hand_tracking_loss_events": 19,
+    "hand_reacquisition_events": 19,
+    "overall_processing_fps": 27.732,
+    "window_count": 24,
+    "min_window_fps": 17.779,
+    "max_window_fps": 30.643
+  },
+  "latency_metrics": {
+    "latency_scope": "software_processing_only: covers camera read, MediaPipe HandLandmarker inference, and 63D feature normalization; excludes physical end-to-end fusion dwell filtering, serial transport, and motor controller actuation.",
+    "camera_read_latency_ms": {
+      "avg_ms": 6.4753,
+      "median_ms": 6.2128,
+      "p95_ms": 14.952,
+      "min_ms": 0.3463,
+      "max_ms": 258.2031
+    },
+    "mediapipe_inference_latency_ms": {
+      "avg_ms": 27.8483,
+      "median_ms": 25.2101,
+      "p95_ms": 44.7946,
+      "min_ms": 17.9051,
+      "max_ms": 82.9691
+    },
+    "feature_extraction_latency_ms": {
+      "avg_ms": 0.4952,
+      "median_ms": 0.4935,
+      "p95_ms": 0.5957,
+      "min_ms": 0.3338,
+      "max_ms": 7.1496
+    }
+  },
+  "resource_metrics": {
+    "total_runtime_s": 120.8,
+    "process_cpu_percent": 154.24,
+    "process_cpu_time_s": 186.32,
+    "user_cpu_time_s": 108.062,
+    "system_cpu_time_s": 78.258,
+    "ram_rss_start_mb": 60.75,
+    "ram_rss_end_mb": 173.254,
+    "ram_peak_rss_mb": 236.504
+  },
+  "guided_stages": [
+    {
+      "stage_id": 1,
+      "time_range_s": [
+        0.0,
+        20.0
+      ],
+      "expected_condition": "no_hand",
+      "expected_condition_note": "Expected user instruction only; not independently verified ground truth.",
+      "instruction": "0-20s: Keep NO hand visible in front of the camera.",
+      "frames_processed": 408,
+      "successful_camera_reads": 408,
+      "failed_camera_reads": 0,
+      "frames_with_detected_hands": 1,
+      "frames_without_detected_hands": 407,
+      "observed_detection_rate_not_accuracy": 0.0025,
+      "frames_with_21_valid_landmarks": 1,
+      "invalid_landmark_samples": 0,
+      "valid_normalized_feature_vectors": 1,
+      "handedness_distribution": {
+        "Left": 1,
+        "Right": 0,
+        "Unknown": 0
+      },
+      "tracking_loss_events": 1,
+      "reacquisition_events": 0,
+      "average_stage_fps": 22.257,
+      "mediapipe_inference_latency_ms": {
+        "avg_ms": 43.5123,
+        "median_ms": 41.2351,
+        "p95_ms": 58.434,
+        "min_ms": 18.6111,
+        "max_ms": 82.9691
+      }
+    },
+    {
+      "stage_id": 2,
+      "time_range_s": [
+        20.0,
+        40.0
+      ],
+      "expected_condition": "right_hand",
+      "expected_condition_note": "Expected user instruction only; not independently verified ground truth.",
+      "instruction": "20-40s: Hold your RIGHT hand clearly in front of the camera.",
+      "frames_processed": 584,
+      "successful_camera_reads": 584,
+      "failed_camera_reads": 0,
+      "frames_with_detected_hands": 509,
+      "frames_without_detected_hands": 75,
+      "observed_detection_rate_not_accuracy": 0.8716,
+      "frames_with_21_valid_landmarks": 509,
+      "invalid_landmark_samples": 0,
+      "valid_normalized_feature_vectors": 509,
+      "handedness_distribution": {
+        "Left": 0,
+        "Right": 509,
+        "Unknown": 0
+      },
+      "tracking_loss_events": 0,
+      "reacquisition_events": 1,
+      "average_stage_fps": 29.214,
+      "mediapipe_inference_latency_ms": {
+        "avg_ms": 25.8864,
+        "median_ms": 25.2594,
+        "p95_ms": 41.8393,
+        "min_ms": 18.0796,
+        "max_ms": 55.3321
+      }
+    },
+    {
+      "stage_id": 3,
+      "time_range_s": [
+        40.0,
+        60.0
+      ],
+      "expected_condition": "left_hand",
+      "expected_condition_note": "Expected user instruction only; not independently verified ground truth.",
+      "instruction": "40-60s: Hold your LEFT hand clearly in front of the camera.",
+      "frames_processed": 594,
+      "successful_camera_reads": 594,
+      "failed_camera_reads": 0,
+      "frames_with_detected_hands": 580,
+      "frames_without_detected_hands": 14,
+      "observed_detection_rate_not_accuracy": 0.9764,
+      "frames_with_21_valid_landmarks": 580,
+      "invalid_landmark_samples": 0,
+      "valid_normalized_feature_vectors": 580,
+      "handedness_distribution": {
+        "Left": 538,
+        "Right": 42,
+        "Unknown": 0
+      },
+      "tracking_loss_events": 1,
+      "reacquisition_events": 1,
+      "average_stage_fps": 29.771,
+      "mediapipe_inference_latency_ms": {
+        "avg_ms": 24.8913,
+        "median_ms": 24.0784,
+        "p95_ms": 32.1481,
+        "min_ms": 18.416,
+        "max_ms": 60.8613
+      }
+    },
+    {
+      "stage_id": 4,
+      "time_range_s": [
+        60.0,
+        80.0
+      ],
+      "expected_condition": "varied_finger_positions",
+      "expected_condition_note": "Expected user instruction only; not independently verified ground truth.",
+      "instruction": "60-80s: Show different finger positions (open palm, fist, pointing, thumbs).",
+      "frames_processed": 602,
+      "successful_camera_reads": 602,
+      "failed_camera_reads": 0,
+      "frames_with_detected_hands": 597,
+      "frames_without_detected_hands": 5,
+      "observed_detection_rate_not_accuracy": 0.9917,
+      "frames_with_21_valid_landmarks": 597,
+      "invalid_landmark_samples": 0,
+      "valid_normalized_feature_vectors": 597,
+      "handedness_distribution": {
+        "Left": 76,
+        "Right": 521,
+        "Unknown": 0
+      },
+      "tracking_loss_events": 1,
+      "reacquisition_events": 1,
+      "average_stage_fps": 30.124,
+      "mediapipe_inference_latency_ms": {
+        "avg_ms": 24.205,
+        "median_ms": 24.2583,
+        "p95_ms": 29.4385,
+        "min_ms": 18.186,
+        "max_ms": 55.5269
+      }
+    },
+    {
+      "stage_id": 5,
+      "time_range_s": [
+        80.0,
+        100.0
+      ],
+      "expected_condition": "varied_distance_orientation",
+      "expected_condition_note": "Expected user instruction only; not independently verified ground truth.",
+      "instruction": "80-100s: Move your hand closer/farther and tilt orientations.",
+      "frames_processed": 584,
+      "successful_camera_reads": 584,
+      "failed_camera_reads": 0,
+      "frames_with_detected_hands": 395,
+      "frames_without_detected_hands": 189,
+      "observed_detection_rate_not_accuracy": 0.6764,
+      "frames_with_21_valid_landmarks": 395,
+      "invalid_landmark_samples": 0,
+      "valid_normalized_feature_vectors": 395,
+      "handedness_distribution": {
+        "Left": 86,
+        "Right": 309,
+        "Unknown": 0
+      },
+      "tracking_loss_events": 5,
+      "reacquisition_events": 4,
+      "average_stage_fps": 29.283,
+      "mediapipe_inference_latency_ms": {
+        "avg_ms": 26.546,
+        "median_ms": 23.7611,
+        "p95_ms": 45.8939,
+        "min_ms": 17.9051,
+        "max_ms": 62.2289
+      }
+    },
+    {
+      "stage_id": 6,
+      "time_range_s": [
+        100.0,
+        120.0
+      ],
+      "expected_condition": "loss_and_reacquisition",
+      "expected_condition_note": "Expected user instruction only; not independently verified ground truth.",
+      "instruction": "100-120s: Remove and reintroduce your hand repeatedly.",
+      "frames_processed": 578,
+      "successful_camera_reads": 578,
+      "failed_camera_reads": 0,
+      "frames_with_detected_hands": 391,
+      "frames_without_detected_hands": 187,
+      "observed_detection_rate_not_accuracy": 0.6765,
+      "frames_with_21_valid_landmarks": 391,
+      "invalid_landmark_samples": 0,
+      "valid_normalized_feature_vectors": 391,
+      "handedness_distribution": {
+        "Left": 61,
+        "Right": 330,
+        "Unknown": 0
+      },
+      "tracking_loss_events": 11,
+      "reacquisition_events": 12,
+      "average_stage_fps": 28.947,
+      "mediapipe_inference_latency_ms": {
+        "avg_ms": 26.9228,
+        "median_ms": 23.2941,
+        "p95_ms": 49.9334,
+        "min_ms": 18.0927,
+        "max_ms": 61.842
+      }
+    }
+  ],
+  "safety_and_cleanup": {
+    "init_failed": false,
+    "interrupted": false,
+    "failure_reasons": [],
+    "dry_run_mode": true,
+    "only_stop_emitted": true,
+    "final_command": "STOP",
+    "stale_feature_violations": 0,
+    "images_saved": 0,
+    "videos_saved": 0,
+    "resource_cleanup_status": {
+      "cleanup_ok": true,
+      "camera_released": true,
+      "landmarker_closed": true,
+      "driver_closed": true
+    }
+  }
+}

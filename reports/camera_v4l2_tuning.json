@@ -1,0 +1,248 @@
+{
+  "project": "NRL_ARGUS",
+  "purpose": "Optional V4L2 camera capture tuning evaluation on /dev/video0 (baseline reports/camera_benchmark.json preserved untouched)",
+  "runs": {
+    "yuyv_default_dynfps_1": {
+      "project": "NRL_ARGUS",
+      "phase": "P1_CAMERA_BENCHMARK",
+      "timestamp_utc": "2026-12-06T08:44:01Z",
+      "configuration": {
+        "camera_index": 0,
+        "requested_width": 640,
+        "requested_height": 480,
+        "requested_fps": 30.0,
+        "requested_fourcc": "YUYV",
+        "requested_buffer_size": null,
+        "requested_duration_s": 10.0,
+        "sampling_window_s": 2.0
+      },
+      "camera_info": {
+        "backend": "V4L2",
+        "reported_fourcc": "YUYV",
+        "reported_width": 640,
+        "reported_height": 480,
+        "reported_fps": 30.0,
+        "actual_captured_resolution": {
+          "width": 640,
+          "height": 480
+        },
+        "observed_resolutions": [
+          {
+            "width": 640,
+            "height": 480
+          }
+        ]
+      },
+      "frame_metrics": {
+        "total_read_attempts": 150,
+        "successful_reads": 150,
+        "failed_reads": 0,
+        "average_measured_fps": 14.915,
+        "window_count": 5,
+        "min_window_fps": 14.962,
+        "max_window_fps": 15.712
+      },
+      "latency_metrics": {
+        "latency_scope": "camera_read_only: measures OpenCVCamera.read() only; excludes future MediaPipe/PyTorch inference, full multimodal fusion, and hardware actuation",
+        "camera_read_latency_ms": {
+          "avg_ms": 65.9643,
+          "median_ms": 67.8241,
+          "p95_ms": 68.164,
+          "min_ms": 26.0271,
+          "max_ms": 246.6684
+        },
+        "safety_dry_run_overhead_ms": {
+          "avg_ms": 0.0791,
+          "median_ms": 0.0712,
+          "p95_ms": 0.1075,
+          "min_ms": 0.0612,
+          "max_ms": 0.2761
+        }
+      },
+      "resource_metrics": {
+        "total_runtime_s": 10.057,
+        "process_cpu_percent": 40.17,
+        "process_cpu_time_s": 4.039,
+        "user_cpu_time_s": 0.606,
+        "system_cpu_time_s": 3.433,
+        "ram_rss_start_mb": 259.859,
+        "ram_rss_end_mb": 264.379,
+        "ram_peak_rss_mb": 265.406
+      },
+      "reliability_and_safety": {
+        "camera_init_failed": false,
+        "camera_failure_count": 0,
+        "failure_reasons": [],
+        "interrupted": false,
+        "cleanup_ok": true,
+        "dry_run_mode": true,
+        "only_stop_emitted": true,
+        "final_command": "STOP",
+        "images_saved": 0
+      }
+    },
+    "mjpg_buf1_dynfps_1": {
+      "project": "NRL_ARGUS",
+      "phase": "P1_CAMERA_BENCHMARK",
+      "timestamp_utc": "2026-12-06T08:44:16Z",
+      "configuration": {
+        "camera_index": 0,
+        "requested_width": 640,
+        "requested_height": 480,
+        "requested_fps": 30.0,
+        "requested_fourcc": "MJPG",
+        "requested_buffer_size": 1,
+        "requested_duration_s": 10.0,
+        "sampling_window_s": 2.0
+      },
+      "camera_info": {
+        "backend": "V4L2",
+        "reported_fourcc": "MJPG",
+        "reported_width": 640,
+        "reported_height": 480,
+        "reported_fps": 30.0,
+        "actual_captured_resolution": {
+          "width": 640,
+          "height": 480
+        },
+        "observed_resolutions": [
+          {
+            "width": 640,
+            "height": 480
+          }
+        ]
+      },
+      "frame_metrics": {
+        "total_read_attempts": 144,
+        "successful_reads": 144,
+        "failed_reads": 0,
+        "average_measured_fps": 14.345,
+        "window_count": 5,
+        "min_window_fps": 12.944,
+        "max_window_fps": 14.996
+      },
+      "latency_metrics": {
+        "latency_scope": "camera_read_only: measures OpenCVCamera.read() only; excludes future MediaPipe/PyTorch inference, full multimodal fusion, and hardware actuation",
+        "camera_read_latency_ms": {
+          "avg_ms": 68.5327,
+          "median_ms": 67.745,
+          "p95_ms": 68.1547,
+          "min_ms": 52.8754,
+          "max_ms": 356.2014
+        },
+        "safety_dry_run_overhead_ms": {
+          "avg_ms": 0.0676,
+          "median_ms": 0.0597,
+          "p95_ms": 0.0872,
+          "min_ms": 0.0567,
+          "max_ms": 0.2543
+        }
+      },
+      "resource_metrics": {
+        "total_runtime_s": 10.038,
+        "process_cpu_percent": 5.54,
+        "process_cpu_time_s": 0.556,
+        "user_cpu_time_s": 0.536,
+        "system_cpu_time_s": 0.021,
+        "ram_rss_start_mb": 259.805,
+        "ram_rss_end_mb": 264.652,
+        "ram_peak_rss_mb": 264.652
+      },
+      "reliability_and_safety": {
+        "camera_init_failed": false,
+        "camera_failure_count": 0,
+        "failure_reasons": [],
+        "interrupted": false,
+        "cleanup_ok": true,
+        "dry_run_mode": true,
+        "only_stop_emitted": true,
+        "final_command": "STOP",
+        "images_saved": 0
+      }
+    },
+    "mjpg_buf1_dynfps_0": {
+      "project": "NRL_ARGUS",
+      "phase": "P1_CAMERA_BENCHMARK",
+      "timestamp_utc": "2026-12-06T08:44:41Z",
+      "configuration": {
+        "camera_index": 0,
+        "requested_width": 640,
+        "requested_height": 480,
+        "requested_fps": 30.0,
+        "requested_fourcc": "MJPG",
+        "requested_buffer_size": 1,
+        "requested_duration_s": 8.0,
+        "sampling_window_s": 2.0
+      },
+      "camera_info": {
+        "backend": "V4L2",
+        "reported_fourcc": "MJPG",
+        "reported_width": 640,
+        "reported_height": 480,
+        "reported_fps": 30.0,
+        "actual_captured_resolution": {
+          "width": 640,
+          "height": 480
+        },
+        "observed_resolutions": [
+          {
+            "width": 640,
+            "height": 480
+          }
+        ]
+      },
+      "frame_metrics": {
+        "total_read_attempts": 197,
+        "successful_reads": 197,
+        "failed_reads": 0,
+        "average_measured_fps": 24.426,
+        "window_count": 4,
+        "min_window_fps": 22.931,
+        "max_window_fps": 26.622
+      },
+      "latency_metrics": {
+        "latency_scope": "camera_read_only: measures OpenCVCamera.read() only; excludes future MediaPipe/PyTorch inference, full multimodal fusion, and hardware actuation",
+        "camera_read_latency_ms": {
+          "avg_ms": 40.0105,
+          "median_ms": 35.6728,
+          "p95_ms": 64.1032,
+          "min_ms": 31.1522,
+          "max_ms": 243.1806
+        },
+        "safety_dry_run_overhead_ms": {
+          "avg_ms": 0.06,
+          "median_ms": 0.0589,
+          "p95_ms": 0.0754,
+          "min_ms": 0.0424,
+          "max_ms": 0.0903
+        }
+      },
+      "resource_metrics": {
+        "total_runtime_s": 8.065,
+        "process_cpu_percent": 9.26,
+        "process_cpu_time_s": 0.747,
+        "user_cpu_time_s": 0.729,
+        "system_cpu_time_s": 0.018,
+        "ram_rss_start_mb": 259.84,
+        "ram_rss_end_mb": 264.711,
+        "ram_peak_rss_mb": 264.711
+      },
+      "reliability_and_safety": {
+        "camera_init_failed": false,
+        "camera_failure_count": 0,
+        "failure_reasons": [],
+        "interrupted": false,
+        "cleanup_ok": true,
+        "dry_run_mode": true,
+        "only_stop_emitted": true,
+        "final_command": "STOP",
+        "images_saved": 0
+      }
+    }
+  },
+  "findings": {
+    "mjpg_vs_yuyv_cpu_reduction": "MJPG reduced process CPU from 40.17% (3.433s sys CPU) to 5.54%-9.26% (0.018s-0.021s sys CPU).",
+    "dynamic_framerate_effect": "Disabling exposure_dynamic_framerate (0) increased measured FPS from 14.345-14.915 FPS to 24.426 FPS (min_window 22.931 FPS, median read 35.67 ms vs 67.75-67.82 ms).",
+    "hardware_state_restored": "exposure_dynamic_framerate restored to 1 after measurement."
+  }
+}

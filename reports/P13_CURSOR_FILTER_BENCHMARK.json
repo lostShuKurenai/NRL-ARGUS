@@ -1,0 +1,118 @@
+{
+  "evaluation_type": "DETERMINISTIC_SYNTHETIC_TRAJECTORY",
+  "unfiltered_static_jitter_norm": 0.01987,
+  "unfiltered_static_jitter_px": 21.07,
+  "filters": {
+    "adaptive_ema": {
+      "static_jitter_norm": 0.00781,
+      "static_jitter_px": 8.29,
+      "jitter_reduction_pct": 60.68,
+      "response_delay_ms": 40.0,
+      "target_acquisition_ms": 40.0,
+      "horizontal_response_delay_ms": 40.0,
+      "vertical_response_delay_ms": 40.0,
+      "overshoot_pct": 2.46,
+      "settling_time_ms": 40.0,
+      "tracking_recovery_ms": 10.0,
+      "false_dwell_activations": 0,
+      "end_to_end_selection_ms": 760.0,
+      "lost_tracking_leaks": 0,
+      "low_conf_burst_drift_norm": 0.8183,
+      "cpu_us_per_step": 2.91
+    },
+    "one_euro": {
+      "static_jitter_norm": 0.00613,
+      "static_jitter_px": 6.5,
+      "jitter_reduction_pct": 69.15,
+      "response_delay_ms": 40.0,
+      "target_acquisition_ms": 40.0,
+      "horizontal_response_delay_ms": 40.0,
+      "vertical_response_delay_ms": 40.0,
+      "overshoot_pct": 1.77,
+      "settling_time_ms": 40.0,
+      "tracking_recovery_ms": 10.0,
+      "false_dwell_activations": 0,
+      "end_to_end_selection_ms": 760.0,
+      "lost_tracking_leaks": 0,
+      "low_conf_burst_drift_norm": 0.8356,
+      "cpu_us_per_step": 6.54
+    },
+    "kalman_2d": {
+      "static_jitter_norm": 0.00544,
+      "static_jitter_px": 5.77,
+      "jitter_reduction_pct": 72.59,
+      "response_delay_ms": 240.0,
+      "target_acquisition_ms": 240.0,
+      "horizontal_response_delay_ms": 240.0,
+      "vertical_response_delay_ms": 240.0,
+      "overshoot_pct": 1.48,
+      "settling_time_ms": 280.0,
+      "tracking_recovery_ms": 10.0,
+      "false_dwell_activations": 0,
+      "end_to_end_selection_ms": 880.0,
+      "lost_tracking_leaks": 0,
+      "low_conf_burst_drift_norm": 0.0887,
+      "cpu_us_per_step": 118.89
+    },
+    "confidence_adaptive": {
+      "static_jitter_norm": 0.01182,
+      "static_jitter_px": 12.53,
+      "jitter_reduction_pct": 40.51,
+      "response_delay_ms": 40.0,
+      "target_acquisition_ms": 40.0,
+      "horizontal_response_delay_ms": 40.0,
+      "vertical_response_delay_ms": 40.0,
+      "overshoot_pct": 4.19,
+      "settling_time_ms": 40.0,
+      "tracking_recovery_ms": 10.0,
+      "false_dwell_activations": 0,
+      "end_to_end_selection_ms": 760.0,
+      "lost_tracking_leaks": 0,
+      "low_conf_burst_drift_norm": 0.0093,
+      "cpu_us_per_step": 5.2
+    },
+    "velocity_fixation": {
+      "static_jitter_norm": 0.01045,
+      "static_jitter_px": 11.08,
+      "jitter_reduction_pct": 47.42,
+      "response_delay_ms": 40.0,
+      "target_acquisition_ms": 40.0,
+      "horizontal_response_delay_ms": 40.0,
+      "vertical_response_delay_ms": 40.0,
+      "overshoot_pct": 4.05,
+      "settling_time_ms": 40.0,
+      "tracking_recovery_ms": 10.0,
+      "false_dwell_activations": 0,
+      "end_to_end_selection_ms": 760.0,
+      "lost_tracking_leaks": 0,
+      "low_conf_burst_drift_norm": 0.0108,
+      "cpu_us_per_step": 4.62
+    }
+  },
+  "neural_temporal_architectures": {
+    "tiny_gaze_gru": {
+      "params": 2210,
+      "cpu_window12_ms": 0.971,
+      "trained_on_genuine_sequences": false
+    },
+    "tiny_gaze_tcn": {
+      "params": 2114,
+      "cpu_window12_ms": 0.367,
+      "trained_on_genuine_sequences": false
+    }
+  },
+  "report_id": "P13_CURSOR_FILTER_BENCHMARK",
+  "boundary_hysteresis_eval": {
+    "no_hysteresis_0.0": {
+      "hysteresis_margin_norm": 0.0,
+      "chatter_hover_resets": 12,
+      "reached_step1_confirm": false
+    },
+    "with_hysteresis_0.025": {
+      "hysteresis_margin_norm": 0.025,
+      "chatter_hover_resets": 0,
+      "reached_step1_confirm": true
+    }
+  },
+  "notes": "Synthetic deterministic benchmark combining stationary fixation, short blink (0.2s), low-confidence burst (0.15s @ conf=0.22), horizontal saccade, vertical saccade, and sustained tracking loss."
+}

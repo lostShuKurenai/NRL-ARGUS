@@ -1,0 +1,17 @@
+{
+  "evaluation_scope": "software_scenario_verification_only (no_live_human_camera)",
+  "all_passed": true,
+  "checks": {
+    "fresh_calibration_v2": true,
+    "gaze_center": true,
+    "gaze_left": true,
+    "gaze_right": true,
+    "gaze_up": true,
+    "gaze_down": true,
+    "face_loss_unknown": true,
+    "natural_single_blink": true,
+    "natural_double_blink": true,
+    "intentional_long_blink": true
+  },
+  "physical_motor_command": "STOP"
+}

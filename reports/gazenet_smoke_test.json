@@ -1,0 +1,73 @@
+{
+  "smoke_test_scope": "synthetic_fixture_pipeline_smoke_test_only (NOT real gaze accuracy)",
+  "participant_splits": {
+    "train": [
+      "smoke_p01",
+      "smoke_p02",
+      "smoke_p03",
+      "smoke_p04"
+    ],
+    "val": [
+      "smoke_p00"
+    ],
+    "test": [
+      "smoke_p05"
+    ]
+  },
+  "preprocessed_tensor_shapes": {
+    "left_eye": [
+      3,
+      64,
+      96
+    ],
+    "right_eye": [
+      3,
+      64,
+      96
+    ],
+    "face_geom": [
+      8
+    ],
+    "yaw_pitch": [
+      2
+    ]
+  },
+  "training_smoke": {
+    "device": "cpu",
+    "amp_enabled": false,
+    "backbone": "ds_cnn",
+    "parameters": {
+      "total_params": 97146,
+      "trainable_params": 97146
+    },
+    "best_epoch": 2,
+    "epochs_ran": 2,
+    "best_checkpoint": "/tmp/tmpwg2qw08b/argus_gazenet_best.pt",
+    "history_path": "/tmp/tmpwg2qw08b/training_history.json",
+    "best_validation_metrics": {
+      "samples": 8,
+      "loss": 0.16899,
+      "mean_angular_error_deg": 16.1407,
+      "median_angular_error_deg": 18.5245,
+      "p95_angular_error_deg": 24.8663,
+      "yaw_mae_deg": 11.456,
+      "pitch_mae_deg": 9.6537
+    }
+  },
+  "test_pipeline_check": {
+    "samples": 8,
+    "loss": 0.18723,
+    "mean_angular_error_deg": 17.5731,
+    "median_angular_error_deg": 16.9881,
+    "p95_angular_error_deg": 24.1329,
+    "yaw_mae_deg": 7.8367,
+    "pitch_mae_deg": 15.3022
+  },
+  "cpu_batch1_avg_ms": 6.026,
+  "onnx_feasibility": {
+    "onnx_package_installed": false,
+    "export_attempted": false,
+    "feasible": true,
+    "note": "Model uses ONNX-standard ops (Conv2d, BatchNorm2d, SiLU, Linear, LayerNorm, flip, cat); install `onnx` + `onnxruntime` to write .onnx."
+  }
+}

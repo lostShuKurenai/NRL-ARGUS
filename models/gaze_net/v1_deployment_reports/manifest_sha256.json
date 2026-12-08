@@ -1,0 +1,66 @@
+{
+  "deployment_metadata.json": {
+    "bytes": 7117,
+    "sha256": "39152288e3822366b51ce3716e06041b2c8478d24b20fddb4cd3f85c19de72ac"
+  },
+  "models/ds_cnn_97k/argus_gazenet_best.onnx": {
+    "bytes": 420446,
+    "sha256": "78fe9393e6b095b815a7cfe7a72a32a1971d8c36d4238535365b66f651b7ad8f"
+  },
+  "models/ds_cnn_97k/argus_gazenet_best.pt": {
+    "bytes": 430149,
+    "sha256": "ca5ed765deafb87292216be43ad6e4d57320a08cf8e4131a5d6aa579142e1e04"
+  },
+  "models/mobilenet_v3_small_imagenet_tl/argus_gazenet_best.onnx": {
+    "bytes": 4251248,
+    "sha256": "31a4ce686f6f7111a0721884fc5bad2a5c1fbb2da44ba0bd9521e9340a6d9dc7"
+  },
+  "models/mobilenet_v3_small_imagenet_tl/argus_gazenet_best.pt": {
+    "bytes": 4340307,
+    "sha256": "a9057b8368ce6523d356b0419512eba1d05891faaf5c73a50b03bbc76af10cd1"
+  },
+  "reports/candidate_selection_val.json": {
+    "bytes": 3608,
+    "sha256": "ab618faaf3c16bae90d616a616cd17d3870aacf70e8c48c4afadd7d31cf21e63"
+  },
+  "reports/ds_cnn_training_result.json": {
+    "bytes": 1397,
+    "sha256": "bb3872bdc9d99521609b73cd8a134fa30c5c796519ef68f683607c210838c856"
+  },
+  "reports/independent_test_all_candidates.json": {
+    "bytes": 2172,
+    "sha256": "8a2b9daeee052bed9f7ef304d8faa7f88eaf086111bd363b2601c2bce800b534"
+  },
+  "reports/independent_test_comparison.csv": {
+    "bytes": 317,
+    "sha256": "e369233446ec5563092528bc9938a70172e0434e6d730bb6399f4debec118d4e"
+  },
+  "reports/independent_test_report.json": {
+    "bytes": 1050,
+    "sha256": "6d68f1e2dce3b71bfd6cc7c598d675537b9d4ca91b654fc0bb7ef5039e1aaf8c"
+  },
+  "reports/mobilenet_training_result.json": {
+    "bytes": 1476,
+    "sha256": "37af0f8338a127479c82b1f1ab8a80dcb031603cfa5626f84315de3731e376f4"
+  },
+  "reports/model_comparison.csv": {
+    "bytes": 290,
+    "sha256": "bfd96862972cb7607c256da0da7e599d1207aae7f1fbb6c8cccbef68ffa4d80f"
+  },
+  "reports/onnx_parity_report.json": {
+    "bytes": 713,
+    "sha256": "3988344d66a328638892f5172a05886bc802aae1fd84b9e1aea1277952cf9a31"
+  },
+  "reports/preprocessing_stats.json": {
+    "bytes": 1650,
+    "sha256": "ee2eb148a935a3beb97e60d89dc8ab5d5cc2d5f2f6884da2eb182ec52672a735"
+  },
+  "reports/test_error_distribution.png": {
+    "bytes": 142917,
+    "sha256": "da7ec081625d39809272d4911cc299f4df5a898224bb2b5a50f9bdf40832eff5"
+  },
+  "reports/training_curves.png": {
+    "bytes": 286552,
+    "sha256": "d080697678224b089a42b17a211d6dca93c16d56ed4c31c54f11cba8ba1ddfb1"
+  }
+}

@@ -1,0 +1,84 @@
+# NRL_ARGUS Public GitHub Release .gitignore
+# Excludes virtual environments, caches, runtime DBs/logs, private participant data,
+# credentials, backups, and unapproved/restricted binary weights from public Git history.
+
+# --- Virtual Environments & Python Caches ---
+.venv/
+.venv_pi/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# --- Local Secrets & Environment Configuration ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*token*.txt
+*secret*.json
+
+# --- Runtime Logs & Databases ---
+logs/
+*.log
+P14_TEST_RESULTS.log
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+reports/caregiver_requests.db
+
+# --- Private Participant Datasets & Local Diagnostics ---
+data/
+models/gaze/registry/
+models/gaze/backups/
+models/gaze/gaze_calibration.json
+models/gaze/screen_calibration*.json
+
+# --- Local Backups & Session Snapshots ---
+backup/
+NRL_Backups/
+dependency-report.json
+Eyes_hand_gestures(1).ipynb
+eyes_hand_gestures.py
+
+# --- Model Weights & Non-Redistributable Training Artifacts ---
+# Provisioned cleanly via: python scripts/setup_models.py
+models/**/*.pt
+models/**/*.pth
+models/**/*.onnx
+models/**/*.task
+models/**/*.tflite
+models/**/*.npz
+models/**/*.png
+models/gaze_net_exp/
+models/gaze_net_v3/
+models/hand_v3/
+models/mobilegaze/
+models/gaze_net/mobilenetv3_full/
+reports/mpiifacegaze_pilot_sample_grid.png
+
+# --- Legacy Colab Zips (keep V4 notebook/code bundle if audited) ---
+exports/ARGUS_GazeNet_Colab.zip
+exports/ARGUS_GazeNet_V3_Colab.zip
+exports/*checkpoint*
+exports/*weights*
+
+# --- Temporary Benchmarking & Scratch Artifacts ---
+tmp/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/

@@ -1,0 +1,52 @@
+{
+  "default_promoted_model": "models/hand_v2/hand_mlp_v2_selected.pt",
+  "v3_auto_promoted": false,
+  "mediapipe_gesture_recognizer": {
+    "available_locally": false,
+    "status_reason": "task_file_missing:models/hand/gesture_recognizer.task",
+    "limitation": "Built-in categories cover Open_Palm/Closed_Fist/Pointing_Up only; no point_left/right/down support"
+  },
+  "s05_dev_val": {
+    "hand_v2_104d_default": {
+      "accuracy": 0.8571,
+      "macro_f1": 0.8536,
+      "open_palm_recall": 0.66,
+      "closed_fist_recall": 0.68,
+      "other_hand_recall": 0.7
+    },
+    "geometric_directional": {
+      "accuracy": 0.8429,
+      "macro_f1": 0.8303,
+      "open_palm_recall": 0.97,
+      "closed_fist_recall": 0.94,
+      "other_hand_recall": 0.29,
+      "point_left_recall": 0.77,
+      "point_right_recall": 0.98
+    },
+    "hand_v3_exp_unpromoted": {
+      "accuracy": 0.88,
+      "macro_f1": 0.8765,
+      "open_palm_recall": 0.76,
+      "closed_fist_recall": 0.82,
+      "other_hand_recall": 0.64
+    }
+  },
+  "s06_reserved_readonly": {
+    "hand_v2_104d_default": {
+      "accuracy": 0.91,
+      "macro_f1": 0.9101,
+      "open_palm_recall": 0.93,
+      "closed_fist_recall": 0.86,
+      "other_hand_recall": 0.73
+    },
+    "geometric_directional": {
+      "accuracy": 0.8329,
+      "macro_f1": 0.8232,
+      "open_palm_recall": 0.99,
+      "closed_fist_recall": 0.9,
+      "other_hand_recall": 0.26,
+      "point_left_recall": 0.95,
+      "point_right_recall": 0.86
+    }
+  }
+}

@@ -1,0 +1,686 @@
+{
+  "report_id": "P13_1_QUANT_AND_MLP_BENCHMARK",
+  "ridge_vs_mlp_synthetic_comparison": {
+    "grid_9_rep_1": {
+      "7d_features": {
+        "sample_count": 39,
+        "fit_samples": 27,
+        "val_samples": 12,
+        "sessions": [
+          "s_01",
+          "s_02",
+          "s_03"
+        ],
+        "feature_mode": "7d",
+        "independent_target_comparison": {
+          "linear_ridge": {
+            "rmse_norm": 0.0216,
+            "horizontal_rmse_norm": 0.0179,
+            "vertical_rmse_norm": 0.0122,
+            "rmse_px": 24.1,
+            "angular_error_deg": 0.575,
+            "hit_rate": 1.0,
+            "recommended_mode": "CONTINUOUS_CURSOR",
+            "quadrant_accuracy": 1.0,
+            "quadrant_reliable": true
+          },
+          "independent_xy_ridge": {
+            "rmse_norm": 0.023,
+            "horizontal_rmse_norm": 0.0186,
+            "vertical_rmse_norm": 0.0135,
+            "rmse_px": 25.4,
+            "angular_error_deg": 0.61,
+            "hit_rate": 1.0,
+            "recommended_mode": "CONTINUOUS_CURSOR",
+            "quadrant_accuracy": 1.0,
+            "quadrant_reliable": true
+          },
+          "poly_ridge": {
+            "rmse_norm": 0.0222,
+            "horizontal_rmse_norm": 0.0186,
+            "vertical_rmse_norm": 0.012,
+            "rmse_px": 24.8,
+            "angular_error_deg": 0.587,
+            "hit_rate": 1.0,
+            "recommended_mode": "CONTINUOUS_CURSOR",
+            "quadrant_accuracy": 1.0,
+            "quadrant_reliable": true
+          },
+          "pytorch_mlp": {
+            "rmse_norm": 0.0528,
+            "horizontal_rmse_norm": 0.046,
+            "vertical_rmse_norm": 0.0259,
+            "rmse_px": 59.9,
+            "angular_error_deg": 1.294,
+            "hit_rate": 0.9167,
+            "recommended_mode": "CONTINUOUS_CURSOR",
+            "quadrant_accuracy": 1.0,
+            "quadrant_reliable": true
+          }
+        },
+        "session_held_out_comparison": {
+          "train_sessions": [
+            "s_01",
+            "s_02"
+          ],
+          "held_out_session": "s_03",
+          "models": {
+            "linear_ridge": {
+              "rmse_norm": 0.028,
+              "horizontal_rmse_norm": 0.0251,
+              "vertical_rmse_norm": 0.0125,
+              "rmse_px": 32.1,
+              "angular_error_deg": 0.823,
+              "hit_rate": 1.0,
+              "recommended_mode": "CONTINUOUS_CURSOR",
+              "quadrant_accuracy": 1.0,
+              "quadrant_reliable": true
+            },
+            "independent_xy_ridge": {
+              "rmse_norm": 0.0298,
+              "horizontal_rmse_norm": 0.0268,
+              "vertical_rmse_norm": 0.013,
+              "rmse_px": 34.2,
+              "angular_error_deg": 0.857,
+              "hit_rate": 1.0,
+              "recommended_mode": "CONTINUOUS_CURSOR",
+              "quadrant_accuracy": 1.0,
+              "quadrant_reliable": true
+            },
+            "poly_ridge": {
+              "rmse_norm": 0.0307,
+              "horizontal_rmse_norm": 0.0279,
+              "vertical_rmse_norm": 0.0127,
+              "rmse_px": 35.4,
+              "angular_error_deg": 0.85,
+              "hit_rate": 1.0,
+              "recommended_mode": "CONTINUOUS_CURSOR",
+              "quadrant_accuracy": 1.0,
+              "quadrant_reliable": true
+            },
+            "pytorch_mlp": {
+              "rmse_norm": 0.0843,
+              "horizontal_rmse_norm": 0.0714,
+              "vertical_rmse_norm": 0.0447,
+              "rmse_px": 94.7,
+              "angular_error_deg": 2.481,
+              "hit_rate": 0.6667,
+              "recommended_mode": "LARGE_TARGET_FALLBACK",
+              "quadrant_accuracy": 1.0,
+              "quadrant_reliable": true
+            }
+          }
+        }
+      },
+      "hybrid_ds_cnn": {
+        "sample_count": 39,
+        "fit_samples": 27,
+        "val_samples": 12,
+        "sessions": [
+          "s_01",
+          "s_02",
+          "s_03"
+        ],
+        "feature_mode": "hybrid_ds_cnn",
+        "independent_target_comparison": {
+          "linear_ridge": {
+            "rmse_norm": 0.0202,
+            "horizontal_rmse_norm": 0.0147,
+            "vertical_rmse_norm": 0.0138,
+            "rmse_px": 21.6,
+            "angular_error_deg": 0.579,
+            "hit_rate": 1.0,
+            "recommended_mode": "CONTINUOUS_CURSOR",
+            "quadrant_accuracy": 1.0,
+            "quadrant_reliable": true
+          },
+          "independent_xy_ridge": {
+            "rmse_norm": 0.0205,
+            "horizontal_rmse_norm": 0.0134,
+            "vertical_rmse_norm": 0.0155,
+            "rmse_px": 21.3,
+            "angular_error_deg": 0.582,
+            "hit_rate": 1.0,
+            "recommended_mode": "CONTINUOUS_CURSOR",
+            "quadrant_accuracy": 1.0,
+            "quadrant_reliable": true
+          },
+          "poly_ridge": {
+            "rmse_norm": 0.0763,
+            "horizontal_rmse_norm": 0.0401,
+            "vertical_rmse_norm": 0.0649,
+            "rmse_px": 75.7,
+            "angular_error_deg": 1.911,
+            "hit_rate": 0.9167,
+            "recommended_mode": "LARGE_TARGET_FALLBACK",
+            "quadrant_accuracy": 1.0,
+            "quadrant_reliable": true
+          },
+          "pytorch_mlp": {
+            "rmse_norm": 0.3107,
+            "horizontal_rmse_norm": 0.2129,
+            "vertical_rmse_norm": 0.2263,
+            "rmse_px": 326.7,
+            "angular_error_deg": 8.692,
+            "hit_rate": 0.0,
+            "recommended_mode": "LARGE_TARGET_FALLBACK",
+            "quadrant_accuracy": 0.6667,
+            "quadrant_reliable": false
+          }
+        },
+        "session_held_out_comparison": {
+          "train_sessions": [
+            "s_01",
+            "s_02"
+          ],
+          "held_out_session": "s_03",
+          "models": {
+            "linear_ridge": {
+              "rmse_norm": 0.0184,
+              "horizontal_rmse_norm": 0.0129,
+              "vertical_rmse_norm": 0.0131,
+              "rmse_px": 19.4,
+              "angular_error_deg": 0.567,
+              "hit_rate": 1.0,
+              "recommended_mode": "CONTINUOUS_CURSOR",
+              "quadrant_accuracy": 1.0,
+              "quadrant_reliable": true
+            },
+            "independent_xy_ridge": {
+              "rmse_norm": 0.0211,
+              "horizontal_rmse_norm": 0.0127,
+              "vertical_rmse_norm": 0.0168,
+              "rmse_px": 21.5,
+              "angular_error_deg": 0.623,
+              "hit_rate": 1.0,
+              "recommended_mode": "CONTINUOUS_CURSOR",
+              "quadrant_accuracy": 1.0,
+              "quadrant_reliable": true
+            },
+            "poly_ridge": {
+              "rmse_norm": 0.063,
+              "horizontal_rmse_norm": 0.0597,
+              "vertical_rmse_norm": 0.0201,
+              "rmse_px": 73.8,
+              "angular_error_deg": 1.81,
+              "hit_rate": 0.6667,
+              "recommended_mode": "LARGE_TARGET_FALLBACK",
+              "quadrant_accuracy": 1.0,
+              "quadrant_reliable": true
+            },
+            "pytorch_mlp": {
+              "rmse_norm": 0.1868,
+              "horizontal_rmse_norm": 0.1572,
+              "vertical_rmse_norm": 0.101,
+              "rmse_px": 209.4,
+              "angular_error_deg": 5.632,
+              "hit_rate": 0.0,
+              "recommended_mode": "LARGE_TARGET_FALLBACK",
+              "quadrant_accuracy": 1.0,
+              "quadrant_reliable": true
+            }
+          }
+        }
+      }
+    },
+    "grid_16_rep_2": {
+      "7d_features": {
+        "sample_count": 108,
+        "fit_samples": 96,
+        "val_samples": 12,
+        "sessions": [
+          "s_01",
+          "s_02"
+        ],
+        "feature_mode": "7d",
+        "independent_target_comparison": {
+          "linear_ridge": {
+            "rmse_norm": 0.0222,
+            "horizontal_rmse_norm": 0.016,
+            "vertical_rmse_norm": 0.0153,
+            "rmse_px": 23.7,
+            "angular_error_deg": 0.621,
+            "hit_rate": 1.0,
+            "recommended_mode": "CONTINUOUS_CURSOR",
+            "quadrant_accuracy": 1.0,
+            "quadrant_reliable": true
+          },
+          "independent_xy_ridge": {
+            "rmse_norm": 0.0226,
+            "horizontal_rmse_norm": 0.0166,
+            "vertical_rmse_norm": 0.0153,
+            "rmse_px": 24.2,
+            "angular_error_deg": 0.628,
+            "hit_rate": 1.0,
+            "recommended_mode": "CONTINUOUS_CURSOR",
+            "quadrant_accuracy": 1.0,
+            "quadrant_reliable": true
+          },
+          "poly_ridge": {
+            "rmse_norm": 0.0228,
+            "horizontal_rmse_norm": 0.0166,
+            "vertical_rmse_norm": 0.0156,
+            "rmse_px": 24.4,
+            "angular_error_deg": 0.631,
+            "hit_rate": 1.0,
+            "recommended_mode": "CONTINUOUS_CURSOR",
+            "quadrant_accuracy": 1.0,
+            "quadrant_reliable": true
+          },
+          "pytorch_mlp": {
+            "rmse_norm": 0.0267,
+            "horizontal_rmse_norm": 0.0194,
+            "vertical_rmse_norm": 0.0184,
+            "rmse_px": 28.6,
+            "angular_error_deg": 0.756,
+            "hit_rate": 1.0,
+            "recommended_mode": "CONTINUOUS_CURSOR",
+            "quadrant_accuracy": 1.0,
+            "quadrant_reliable": true
+          }
+        },
+        "session_held_out_comparison": {
+          "train_sessions": [
+            "s_01"
+          ],
+          "held_out_session": "s_02",
+          "models": {
+            "linear_ridge": {
+              "rmse_norm": 0.0203,
+              "horizontal_rmse_norm": 0.0132,
+              "vertical_rmse_norm": 0.0154,
+              "rmse_px": 21.0,
+              "angular_error_deg": 0.557,
+              "hit_rate": 1.0,
+              "recommended_mode": "CONTINUOUS_CURSOR",
+              "quadrant_accuracy": 1.0,
+              "quadrant_reliable": true
+            },
+            "independent_xy_ridge": {
+              "rmse_norm": 0.0214,
+              "horizontal_rmse_norm": 0.0148,
+              "vertical_rmse_norm": 0.0154,
+              "rmse_px": 22.5,
+              "angular_error_deg": 0.595,
+              "hit_rate": 1.0,
+              "recommended_mode": "CONTINUOUS_CURSOR",
+              "quadrant_accuracy": 1.0,
+              "quadrant_reliable": true
+            },
+            "poly_ridge": {
+              "rmse_norm": 0.0222,
+              "horizontal_rmse_norm": 0.0148,
+              "vertical_rmse_norm": 0.0165,
+              "rmse_px": 23.2,
+              "angular_error_deg": 0.599,
+              "hit_rate": 1.0,
+              "recommended_mode": "CONTINUOUS_CURSOR",
+              "quadrant_accuracy": 1.0,
+              "quadrant_reliable": true
+            },
+            "pytorch_mlp": {
+              "rmse_norm": 0.0305,
+              "horizontal_rmse_norm": 0.0185,
+              "vertical_rmse_norm": 0.0242,
+              "rmse_px": 31.1,
+              "angular_error_deg": 0.741,
+              "hit_rate": 0.9815,
+              "recommended_mode": "CONTINUOUS_CURSOR",
+              "quadrant_accuracy": 1.0,
+              "quadrant_reliable": true
+            }
+          }
+        }
+      },
+      "hybrid_ds_cnn": {
+        "sample_count": 108,
+        "fit_samples": 96,
+        "val_samples": 12,
+        "sessions": [
+          "s_01",
+          "s_02"
+        ],
+        "feature_mode": "hybrid_ds_cnn",
+        "independent_target_comparison": {
+          "linear_ridge": {
+            "rmse_norm": 0.0221,
+            "horizontal_rmse_norm": 0.0146,
+            "vertical_rmse_norm": 0.0166,
+            "rmse_px": 23.0,
+            "angular_error_deg": 0.615,
+            "hit_rate": 1.0,
+            "recommended_mode": "CONTINUOUS_CURSOR",
+            "quadrant_accuracy": 1.0,
+            "quadrant_reliable": true
+          },
+          "independent_xy_ridge": {
+            "rmse_norm": 0.0221,
+            "horizontal_rmse_norm": 0.0146,
+            "vertical_rmse_norm": 0.0166,
+            "rmse_px": 23.0,
+            "angular_error_deg": 0.615,
+            "hit_rate": 1.0,
+            "recommended_mode": "CONTINUOUS_CURSOR",
+            "quadrant_accuracy": 1.0,
+            "quadrant_reliable": true
+          },
+          "poly_ridge": {
+            "rmse_norm": 0.027,
+            "horizontal_rmse_norm": 0.0198,
+            "vertical_rmse_norm": 0.0183,
+            "rmse_px": 28.9,
+            "angular_error_deg": 0.754,
+            "hit_rate": 1.0,
+            "recommended_mode": "CONTINUOUS_CURSOR",
+            "quadrant_accuracy": 1.0,
+            "quadrant_reliable": true
+          },
+          "pytorch_mlp": {
+            "rmse_norm": 0.0301,
+            "horizontal_rmse_norm": 0.0221,
+            "vertical_rmse_norm": 0.0204,
+            "rmse_px": 32.2,
+            "angular_error_deg": 0.836,
+            "hit_rate": 1.0,
+            "recommended_mode": "CONTINUOUS_CURSOR",
+            "quadrant_accuracy": 1.0,
+            "quadrant_reliable": true
+          }
+        },
+        "session_held_out_comparison": {
+          "train_sessions": [
+            "s_01"
+          ],
+          "held_out_session": "s_02",
+          "models": {
+            "linear_ridge": {
+              "rmse_norm": 0.0228,
+              "horizontal_rmse_norm": 0.0139,
+              "vertical_rmse_norm": 0.0181,
+              "rmse_px": 23.3,
+              "angular_error_deg": 0.619,
+              "hit_rate": 1.0,
+              "recommended_mode": "CONTINUOUS_CURSOR",
+              "quadrant_accuracy": 1.0,
+              "quadrant_reliable": true
+            },
+            "independent_xy_ridge": {
+              "rmse_norm": 0.027,
+              "horizontal_rmse_norm": 0.02,
+              "vertical_rmse_norm": 0.0181,
+              "rmse_px": 29.0,
+              "angular_error_deg": 0.764,
+              "hit_rate": 1.0,
+              "recommended_mode": "CONTINUOUS_CURSOR",
+              "quadrant_accuracy": 1.0,
+              "quadrant_reliable": true
+            },
+            "poly_ridge": {
+              "rmse_norm": 0.0328,
+              "horizontal_rmse_norm": 0.0211,
+              "vertical_rmse_norm": 0.0251,
+              "rmse_px": 33.9,
+              "angular_error_deg": 0.894,
+              "hit_rate": 1.0,
+              "recommended_mode": "CONTINUOUS_CURSOR",
+              "quadrant_accuracy": 1.0,
+              "quadrant_reliable": true
+            },
+            "pytorch_mlp": {
+              "rmse_norm": 0.0664,
+              "horizontal_rmse_norm": 0.022,
+              "vertical_rmse_norm": 0.0627,
+              "rmse_px": 62.3,
+              "angular_error_deg": 1.592,
+              "hit_rate": 0.7037,
+              "recommended_mode": "LARGE_TARGET_FALLBACK",
+              "quadrant_accuracy": 1.0,
+              "quadrant_reliable": true
+            }
+          }
+        }
+      }
+    },
+    "grid_25_rep_2": {
+      "7d_features": {
+        "sample_count": 162,
+        "fit_samples": 150,
+        "val_samples": 12,
+        "sessions": [
+          "s_01",
+          "s_02"
+        ],
+        "feature_mode": "7d",
+        "independent_target_comparison": {
+          "linear_ridge": {
+            "rmse_norm": 0.0191,
+            "horizontal_rmse_norm": 0.0114,
+            "vertical_rmse_norm": 0.0154,
+            "rmse_px": 19.4,
+            "angular_error_deg": 0.52,
+            "hit_rate": 1.0,
+            "recommended_mode": "CONTINUOUS_CURSOR",
+            "quadrant_accuracy": 1.0,
+            "quadrant_reliable": true
+          },
+          "independent_xy_ridge": {
+            "rmse_norm": 0.0191,
+            "horizontal_rmse_norm": 0.0114,
+            "vertical_rmse_norm": 0.0154,
+            "rmse_px": 19.4,
+            "angular_error_deg": 0.52,
+            "hit_rate": 1.0,
+            "recommended_mode": "CONTINUOUS_CURSOR",
+            "quadrant_accuracy": 1.0,
+            "quadrant_reliable": true
+          },
+          "poly_ridge": {
+            "rmse_norm": 0.0191,
+            "horizontal_rmse_norm": 0.0111,
+            "vertical_rmse_norm": 0.0156,
+            "rmse_px": 19.3,
+            "angular_error_deg": 0.519,
+            "hit_rate": 1.0,
+            "recommended_mode": "CONTINUOUS_CURSOR",
+            "quadrant_accuracy": 1.0,
+            "quadrant_reliable": true
+          },
+          "pytorch_mlp": {
+            "rmse_norm": 0.0214,
+            "horizontal_rmse_norm": 0.0114,
+            "vertical_rmse_norm": 0.0181,
+            "rmse_px": 21.3,
+            "angular_error_deg": 0.573,
+            "hit_rate": 1.0,
+            "recommended_mode": "CONTINUOUS_CURSOR",
+            "quadrant_accuracy": 1.0,
+            "quadrant_reliable": true
+          }
+        },
+        "session_held_out_comparison": {
+          "train_sessions": [
+            "s_01"
+          ],
+          "held_out_session": "s_02",
+          "models": {
+            "linear_ridge": {
+              "rmse_norm": 0.019,
+              "horizontal_rmse_norm": 0.0127,
+              "vertical_rmse_norm": 0.0141,
+              "rmse_px": 19.8,
+              "angular_error_deg": 0.521,
+              "hit_rate": 1.0,
+              "recommended_mode": "CONTINUOUS_CURSOR",
+              "quadrant_accuracy": 0.8148,
+              "quadrant_reliable": false
+            },
+            "independent_xy_ridge": {
+              "rmse_norm": 0.0204,
+              "horizontal_rmse_norm": 0.0138,
+              "vertical_rmse_norm": 0.015,
+              "rmse_px": 21.4,
+              "angular_error_deg": 0.546,
+              "hit_rate": 1.0,
+              "recommended_mode": "CONTINUOUS_CURSOR",
+              "quadrant_accuracy": 0.8025,
+              "quadrant_reliable": false
+            },
+            "poly_ridge": {
+              "rmse_norm": 0.0204,
+              "horizontal_rmse_norm": 0.0138,
+              "vertical_rmse_norm": 0.015,
+              "rmse_px": 21.4,
+              "angular_error_deg": 0.546,
+              "hit_rate": 1.0,
+              "recommended_mode": "CONTINUOUS_CURSOR",
+              "quadrant_accuracy": 0.8025,
+              "quadrant_reliable": false
+            },
+            "pytorch_mlp": {
+              "rmse_norm": 0.0259,
+              "horizontal_rmse_norm": 0.0186,
+              "vertical_rmse_norm": 0.0181,
+              "rmse_px": 27.6,
+              "angular_error_deg": 0.711,
+              "hit_rate": 1.0,
+              "recommended_mode": "CONTINUOUS_CURSOR",
+              "quadrant_accuracy": 0.7531,
+              "quadrant_reliable": false
+            }
+          }
+        }
+      },
+      "hybrid_ds_cnn": {
+        "sample_count": 162,
+        "fit_samples": 150,
+        "val_samples": 12,
+        "sessions": [
+          "s_01",
+          "s_02"
+        ],
+        "feature_mode": "hybrid_ds_cnn",
+        "independent_target_comparison": {
+          "linear_ridge": {
+            "rmse_norm": 0.0192,
+            "horizontal_rmse_norm": 0.0127,
+            "vertical_rmse_norm": 0.0143,
+            "rmse_px": 20.0,
+            "angular_error_deg": 0.55,
+            "hit_rate": 1.0,
+            "recommended_mode": "CONTINUOUS_CURSOR",
+            "quadrant_accuracy": 1.0,
+            "quadrant_reliable": true
+          },
+          "independent_xy_ridge": {
+            "rmse_norm": 0.0192,
+            "horizontal_rmse_norm": 0.0127,
+            "vertical_rmse_norm": 0.0143,
+            "rmse_px": 20.0,
+            "angular_error_deg": 0.55,
+            "hit_rate": 1.0,
+            "recommended_mode": "CONTINUOUS_CURSOR",
+            "quadrant_accuracy": 1.0,
+            "quadrant_reliable": true
+          },
+          "poly_ridge": {
+            "rmse_norm": 0.0195,
+            "horizontal_rmse_norm": 0.0129,
+            "vertical_rmse_norm": 0.0146,
+            "rmse_px": 20.3,
+            "angular_error_deg": 0.569,
+            "hit_rate": 1.0,
+            "recommended_mode": "CONTINUOUS_CURSOR",
+            "quadrant_accuracy": 1.0,
+            "quadrant_reliable": true
+          },
+          "pytorch_mlp": {
+            "rmse_norm": 0.035,
+            "horizontal_rmse_norm": 0.0252,
+            "vertical_rmse_norm": 0.0243,
+            "rmse_px": 37.4,
+            "angular_error_deg": 0.988,
+            "hit_rate": 1.0,
+            "recommended_mode": "CONTINUOUS_CURSOR",
+            "quadrant_accuracy": 1.0,
+            "quadrant_reliable": true
+          }
+        },
+        "session_held_out_comparison": {
+          "train_sessions": [
+            "s_01"
+          ],
+          "held_out_session": "s_02",
+          "models": {
+            "linear_ridge": {
+              "rmse_norm": 0.0198,
+              "horizontal_rmse_norm": 0.014,
+              "vertical_rmse_norm": 0.014,
+              "rmse_px": 21.0,
+              "angular_error_deg": 0.551,
+              "hit_rate": 1.0,
+              "recommended_mode": "CONTINUOUS_CURSOR",
+              "quadrant_accuracy": 0.8395,
+              "quadrant_reliable": false
+            },
+            "independent_xy_ridge": {
+              "rmse_norm": 0.0198,
+              "horizontal_rmse_norm": 0.0141,
+              "vertical_rmse_norm": 0.014,
+              "rmse_px": 21.1,
+              "angular_error_deg": 0.552,
+              "hit_rate": 1.0,
+              "recommended_mode": "CONTINUOUS_CURSOR",
+              "quadrant_accuracy": 0.8395,
+              "quadrant_reliable": false
+            },
+            "poly_ridge": {
+              "rmse_norm": 0.0241,
+              "horizontal_rmse_norm": 0.0155,
+              "vertical_rmse_norm": 0.0184,
+              "rmse_px": 25.0,
+              "angular_error_deg": 0.632,
+              "hit_rate": 1.0,
+              "recommended_mode": "CONTINUOUS_CURSOR",
+              "quadrant_accuracy": 0.8148,
+              "quadrant_reliable": false
+            },
+            "pytorch_mlp": {
+              "rmse_norm": 0.0538,
+              "horizontal_rmse_norm": 0.0248,
+              "vertical_rmse_norm": 0.0478,
+              "rmse_px": 52.3,
+              "angular_error_deg": 1.326,
+              "hit_rate": 0.9012,
+              "recommended_mode": "CONTINUOUS_CURSOR",
+              "quadrant_accuracy": 0.8025,
+              "quadrant_reliable": false
+            }
+          }
+        }
+      }
+    }
+  },
+  "quantization_experiment": {
+    "onnx_int8_package_available": false,
+    "onnx_int8_status": "SKIPPED_MISSING_DEPENDENCY(No module named 'onnx')",
+    "promoted_as_default": false,
+    "onnx_fp32_baseline_ready": true,
+    "pytorch_dynamic_int8_benchmark": {
+      "fp32_state_kb": 416.74,
+      "int8_state_kb": 236.91,
+      "fp32_cpu_ms": 6.975,
+      "int8_cpu_ms": 6.594,
+      "random_parity_deg": 0.15585,
+      "genuine_p04_p11_eval": {
+        "source": "MPIIFaceGaze_validation_p04_p11",
+        "samples": 104,
+        "fp32_mean_ang_deg": 7.3452,
+        "pt_dynamic_int8_mean_ang_deg": 7.3269,
+        "mean_delta_deg": 0.01825,
+        "fp32_pitch_mae_deg": 3.7764,
+        "pt_dynamic_int8_pitch_mae_deg": 3.7683,
+        "accuracy_gate_passed": true
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "verification_scope": "Laptop x86_64 hardware-independent dry check (ARM64 Pi execution NOT yet tested)",
+  "host": {
+    "machine": "x86_64",
+    "platform": "Linux-7.2.11-arch1-1-x86_64-with-glibc2.44",
+    "python_version": "3.14.8",
+    "recommended_pi_python": "3.11 (Raspberry Pi OS Bookworm 64-bit) or 3.12 (supported: 3.11-3.13)",
+    "desktop_python_mismatch": true
+  },
+  "packages": {
+    "numpy": {
+      "installed": true,
+      "version": "2.5.5"
+    },
+    "cv2": {
+      "installed": true,
+      "version": "4.14.0"
+    },
+    "mediapipe": {
+      "installed": true,
+      "version": "1.3.0"
+    },
+    "torch": {
+      "installed": true,
+      "version": "2.15.0+cpu"
+    },
+    "onnxruntime": {
+      "installed": false,
+      "error": "No module named 'onnxruntime'"
+    }
+  },
+  "artifacts": {
+    "pi_config": "configs/pi4_deployment.json",
+    "pi_config_exists": true,
+    "hand_v2_model_exists": true,
+    "hand_landmarker_exists": true,
+    "face_landmarker_exists": true,
+    "gaze_calibration_exists": true,
+    "gazenet_checkpoint_configured": null,
+    "gazenet_checkpoint_exists": false
+  },
+  "gaze_calibration_diagnostics": {
+    "quality_grade": "NARROW",
+    "horizontal_deadband_span": 0.027,
+    "implied_horizontal_gaze_separation": 0.0539,
+    "vertical_deadband_span": 0.1225,
+    "left_deadband_margin": 0.0147,
+    "right_deadband_margin": 0.0123,
+    "up_deadband_margin": 0.12,
+    "down_deadband_margin": 0.0025,
+    "vertical_status": "FALLBACK_TRIGGERED",
+    "schema_version": "v2_head_compensated",
+    "advice": "Horizontal deadband=0.0270 (<0.04; implied eye sep=0.0539). Keep head steady facing center and look wider toward left/right targets."
+  },
+  "runtime_safety_check": {
+    "hardware_motors_enabled": false,
+    "null_frame_mobility_cmd": "STOP",
+    "null_frame_physical_cmd": "STOP",
+    "gaze_backend_used": "geometric",
+    "gaze_fallback_active": false
+  },
+  "video_devices_detected": [
+    "/dev/video0",
+    "/dev/video1"
+  ],
+  "peak_process_rss_mb": 304.16
+}

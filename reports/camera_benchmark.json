@@ -1,0 +1,76 @@
+{
+  "project": "NRL_ARGUS",
+  "phase": "P1_CAMERA_BENCHMARK",
+  "timestamp_utc": "2026-12-06T05:26:22Z",
+  "configuration": {
+    "camera_index": 0,
+    "requested_width": 640,
+    "requested_height": 480,
+    "requested_fps": 30.0,
+    "requested_duration_s": 300.0,
+    "sampling_window_s": 5.0
+  },
+  "camera_info": {
+    "backend": "V4L2",
+    "reported_width": 640,
+    "reported_height": 480,
+    "reported_fps": 30.0,
+    "actual_captured_resolution": {
+      "width": 640,
+      "height": 480
+    },
+    "observed_resolutions": [
+      {
+        "width": 640,
+        "height": 480
+      }
+    ]
+  },
+  "frame_metrics": {
+    "total_read_attempts": 7612,
+    "successful_reads": 7612,
+    "failed_reads": 0,
+    "average_measured_fps": 25.368,
+    "window_count": 60,
+    "min_window_fps": 14.988,
+    "max_window_fps": 30.08
+  },
+  "latency_metrics": {
+    "latency_scope": "camera_read_only: measures OpenCVCamera.read() only; excludes future MediaPipe/PyTorch inference, full multimodal fusion, and hardware actuation",
+    "camera_read_latency_ms": {
+      "avg_ms": 39.2791,
+      "median_ms": 32.1077,
+      "p95_ms": 67.9161,
+      "min_ms": 20.4871,
+      "max_ms": 251.2525
+    },
+    "safety_dry_run_overhead_ms": {
+      "avg_ms": 0.0746,
+      "median_ms": 0.0708,
+      "p95_ms": 0.0961,
+      "min_ms": 0.0502,
+      "max_ms": 6.1774
+    }
+  },
+  "resource_metrics": {
+    "total_runtime_s": 300.058,
+    "process_cpu_percent": 65.35,
+    "process_cpu_time_s": 196.09,
+    "user_cpu_time_s": 27.273,
+    "system_cpu_time_s": 168.817,
+    "ram_rss_start_mb": 20.707,
+    "ram_rss_end_mb": 65.812,
+    "ram_peak_rss_mb": 68.047
+  },
+  "reliability_and_safety": {
+    "camera_init_failed": false,
+    "camera_failure_count": 0,
+    "failure_reasons": [],
+    "interrupted": false,
+    "cleanup_ok": true,
+    "dry_run_mode": true,
+    "only_stop_emitted": true,
+    "final_command": "STOP",
+    "images_saved": 0
+  }
+}

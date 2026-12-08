@@ -1,0 +1,25 @@
+{
+  "project": "NRL_ARGUS",
+  "component": "ARGUS-GazeNet-V3-Experimental",
+  "status": "SEPARATE_VERSIONED_RESEARCH_PACKAGE_DOES_NOT_MODIFY_V2_COLAB",
+  "architecture": {
+    "backbone": "se_ds_cnn_v3",
+    "eye_emb_dim": 96,
+    "geom_emb_dim": 32,
+    "uncertainty_head": true,
+    "distillation_optional": true
+  },
+  "training": {
+    "max_epochs": 25,
+    "batch_size": 64,
+    "lr": 0.0012,
+    "weight_decay": 0.0001,
+    "patience": 6,
+    "use_amp": true,
+    "quantization_check": true
+  },
+  "safety": {
+    "physical_motors_enabled": false,
+    "eye_gaze_controls_wheelchair_movement": false
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "device": "cuda",
+  "amp_enabled": true,
+  "backbone": "mobilenet_v3_small",
+  "resumed_from_epoch": 24,
+  "parameters": {
+    "total_params": 1048162,
+    "trainable_params": 1048162
+  },
+  "best_epoch": 17,
+  "epochs_ran": 24,
+  "best_checkpoint": "/content/drive/MyDrive/NRL_ARGUS_COLAB/checkpoints/full_gpu_v1/mobilenet_v3_small_imagenet_tl/argus_gazenet_best.pt",
+  "resume_checkpoint": "/content/drive/MyDrive/NRL_ARGUS_COLAB/checkpoints/full_gpu_v1/mobilenet_v3_small_imagenet_tl/argus_gazenet_resume_state.pt",
+  "history_path": "/content/drive/MyDrive/NRL_ARGUS_COLAB/checkpoints/full_gpu_v1/mobilenet_v3_small_imagenet_tl/training_history.json",
+  "best_validation_metrics": {
+    "samples": 5122,
+    "loss": 0.03527,
+    "mean_angular_error_deg": 4.8989,
+    "median_angular_error_deg": 4.5721,
+    "p95_angular_error_deg": 9.6211,
+    "yaw_mae_deg": 2.4595,
+    "pitch_mae_deg": 3.758,
+    "per_participant": {
+      "p04": {
+        "samples": 2860,
+        "mean_angular_error_deg": 3.9871,
+        "median_angular_error_deg": 3.6511,
+        "p95_angular_error_deg": 8.2848
+      },
+      "p11": {
+        "samples": 2262,
+        "mean_angular_error_deg": 6.0519,
+        "median_angular_error_deg": 5.982,
+        "p95_angular_error_deg": 10.285
+      }
+    }
+  },
+  "cpu_latency_ms": {
+    "avg_ms": 11.281,
+    "median_ms": 10.811,
+    "p95_ms": 13.115
+  },
+  "checkpoint_size_mb": 4.139,
+  "training_time_seconds": 4.62,
+  "peak_gpu_memory_gb": 0.04
+}

@@ -1,0 +1,23 @@
+# Runtime-only dependency manifest for Raspberry Pi 4B (64-bit OS / aarch64, Python 3.11-3.13).
+# Deliberately excludes training/desktop packages (matplotlib, torchvision, onnx exporter, jupyter).
+# NOTE:
+#   - mediapipe>=0.10.30 provides ARM64 manylinux_2_28_aarch64 wheels and bundles OpenCV;
+#     do NOT also install opencv-python to avoid conflicting cv2/Qt wheels.
+#   - Physical ARM64 wheel availability MUST be verified directly on target Raspberry Pi 4B hardware.
+
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# --- Core Numeric & Vision Preprocessor ---
+numpy>=2.0,<3.0
+mediapipe>=0.10.30
+pillow>=10.0.0
+
+# --- Neural Inference Backends (Gaze ONNX + Hand V2 PyTorch) ---
+onnxruntime>=1.18.0
+torch>=2.5.0
+
+# --- Optional IoT / Smartphone QR / MQTT / Serial Protocol Contracts ---
+# Physical actuator outputs remain DISABLED (STOP) even when pyserial is installed.
+paho-mqtt>=1.6.1
+pyserial>=3.5
+qrcode>=7.4

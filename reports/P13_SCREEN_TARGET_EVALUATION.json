@@ -1,0 +1,144 @@
+{
+  "report_id": "P13_SCREEN_TARGET_EVALUATION",
+  "experimental_status": "EXPERIMENTAL_DISCRETE_TARGET_CLASSIFIER",
+  "live_human_note": "Offline evaluation only; does not modify raw gaze cursor coordinates.",
+  "synthetic_replay": {
+    "source": "SYNTHETIC_DETERMINISTIC_REPLAY",
+    "backend": "gazenet_ds_cnn_full",
+    "quadrant4": {
+      "experimental_tag": "EXPERIMENTAL_DISCRETE_TARGET_CLASSIFIER",
+      "target_mode": "quadrant4",
+      "methods": {
+        "ridge_softmax": {
+          "method": "ridge_softmax",
+          "target_mode": "quadrant4",
+          "experimental_tag": "EXPERIMENTAL_DISCRETE_TARGET_CLASSIFIER",
+          "accuracy_all": 0.5,
+          "accuracy_accepted": 1.0,
+          "unknown_reject_rate": 0.5,
+          "false_activation_rate": 0.0,
+          "sample_count_fit": 27,
+          "sample_count_val": 12
+        },
+        "mahalanobis_gaussian": {
+          "method": "mahalanobis_gaussian",
+          "target_mode": "quadrant4",
+          "experimental_tag": "EXPERIMENTAL_DISCRETE_TARGET_CLASSIFIER",
+          "accuracy_all": 0.8333,
+          "accuracy_accepted": 1.0,
+          "unknown_reject_rate": 0.1667,
+          "false_activation_rate": 0.0,
+          "sample_count_fit": 27,
+          "sample_count_val": 12
+        },
+        "guarded_mlp": {
+          "method": "guarded_mlp",
+          "status": "SKIPPED_INSUFFICIENT_DATA(n=27<36)",
+          "experimental_tag": "EXPERIMENTAL_DISCRETE_TARGET_CLASSIFIER"
+        }
+      }
+    },
+    "horizontal2": {
+      "experimental_tag": "EXPERIMENTAL_DISCRETE_TARGET_CLASSIFIER",
+      "target_mode": "horizontal2",
+      "methods": {
+        "ridge_softmax": {
+          "method": "ridge_softmax",
+          "target_mode": "horizontal2",
+          "experimental_tag": "EXPERIMENTAL_DISCRETE_TARGET_CLASSIFIER",
+          "accuracy_all": 0.25,
+          "accuracy_accepted": 0.25,
+          "unknown_reject_rate": 0.0,
+          "false_activation_rate": 0.0,
+          "sample_count_fit": 27,
+          "sample_count_val": 12
+        },
+        "mahalanobis_gaussian": {
+          "method": "mahalanobis_gaussian",
+          "target_mode": "horizontal2",
+          "experimental_tag": "EXPERIMENTAL_DISCRETE_TARGET_CLASSIFIER",
+          "accuracy_all": 0.6667,
+          "accuracy_accepted": 0.8,
+          "unknown_reject_rate": 0.1667,
+          "false_activation_rate": 0.0,
+          "sample_count_fit": 27,
+          "sample_count_val": 12
+        },
+        "guarded_mlp": {
+          "method": "guarded_mlp",
+          "status": "SKIPPED_INSUFFICIENT_DATA(n=27<36)",
+          "experimental_tag": "EXPERIMENTAL_DISCRETE_TARGET_CLASSIFIER"
+        }
+      }
+    }
+  },
+  "mpii_p04_p11_offline": {
+    "quadrant4": {
+      "experimental_tag": "EXPERIMENTAL_DISCRETE_TARGET_CLASSIFIER",
+      "target_mode": "quadrant4",
+      "methods": {
+        "ridge_softmax": {
+          "method": "ridge_softmax",
+          "target_mode": "quadrant4",
+          "experimental_tag": "EXPERIMENTAL_DISCRETE_TARGET_CLASSIFIER",
+          "accuracy_all": 0.3636,
+          "accuracy_accepted": 0.5714,
+          "unknown_reject_rate": 0.3636,
+          "false_activation_rate": 0.1818,
+          "sample_count_fit": 33,
+          "sample_count_val": 33
+        },
+        "mahalanobis_gaussian": {
+          "method": "mahalanobis_gaussian",
+          "target_mode": "quadrant4",
+          "experimental_tag": "EXPERIMENTAL_DISCRETE_TARGET_CLASSIFIER",
+          "accuracy_all": 0.3636,
+          "accuracy_accepted": 0.75,
+          "unknown_reject_rate": 0.5152,
+          "false_activation_rate": 0.0303,
+          "sample_count_fit": 33,
+          "sample_count_val": 33
+        },
+        "guarded_mlp": {
+          "method": "guarded_mlp",
+          "status": "SKIPPED_INSUFFICIENT_DATA(n=33<36)",
+          "experimental_tag": "EXPERIMENTAL_DISCRETE_TARGET_CLASSIFIER"
+        }
+      }
+    },
+    "horizontal2": {
+      "experimental_tag": "EXPERIMENTAL_DISCRETE_TARGET_CLASSIFIER",
+      "target_mode": "horizontal2",
+      "methods": {
+        "ridge_softmax": {
+          "method": "ridge_softmax",
+          "target_mode": "horizontal2",
+          "experimental_tag": "EXPERIMENTAL_DISCRETE_TARGET_CLASSIFIER",
+          "accuracy_all": 0.6364,
+          "accuracy_accepted": 0.7241,
+          "unknown_reject_rate": 0.1212,
+          "false_activation_rate": 0.0606,
+          "sample_count_fit": 33,
+          "sample_count_val": 33
+        },
+        "mahalanobis_gaussian": {
+          "method": "mahalanobis_gaussian",
+          "target_mode": "horizontal2",
+          "experimental_tag": "EXPERIMENTAL_DISCRETE_TARGET_CLASSIFIER",
+          "accuracy_all": 0.697,
+          "accuracy_accepted": 0.7931,
+          "unknown_reject_rate": 0.1212,
+          "false_activation_rate": 0.0,
+          "sample_count_fit": 33,
+          "sample_count_val": 33
+        },
+        "guarded_mlp": {
+          "method": "guarded_mlp",
+          "status": "SKIPPED_INSUFFICIENT_DATA(n=33<36)",
+          "experimental_tag": "EXPERIMENTAL_DISCRETE_TARGET_CLASSIFIER"
+        }
+      }
+    },
+    "sample_count": 66
+  }
+}

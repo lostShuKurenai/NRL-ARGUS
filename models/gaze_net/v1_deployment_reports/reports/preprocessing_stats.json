@@ -1,0 +1,82 @@
+{
+  "dataset": "MPIIFaceGaze",
+  "source_dir": "/content/argus_work/mpiifacegaze/Data",
+  "output_npz": "/content/argus_work/mpiifacegaze_full_seed42.npz",
+  "attempted_samples": 37667,
+  "accepted_samples": 37660,
+  "rejected_counts": {
+    "parse_error": 0,
+    "missing_or_corrupt_image": 0,
+    "invalid_eye_crop": 7
+  },
+  "participant_counts": {
+    "p00": 2927,
+    "p01": 2904,
+    "p02": 2916,
+    "p03": 2926,
+    "p04": 2860,
+    "p05": 2870,
+    "p06": 2877,
+    "p07": 2843,
+    "p08": 2766,
+    "p09": 2719,
+    "p10": 2193,
+    "p11": 2262,
+    "p12": 1601,
+    "p13": 1496,
+    "p14": 1500
+  },
+  "participant_splits": {
+    "train": [
+      "p02",
+      "p03",
+      "p05",
+      "p06",
+      "p07",
+      "p08",
+      "p09",
+      "p12",
+      "p13",
+      "p14"
+    ],
+    "val": [
+      "p04",
+      "p11"
+    ],
+    "test": [
+      "p00",
+      "p01",
+      "p10"
+    ]
+  },
+  "participant_split_verification": {
+    "disjoint": true,
+    "train_participants": 10,
+    "val_participants": 2,
+    "test_participants": 3
+  },
+  "split_sample_counts": {
+    "train": 24514,
+    "val": 5122,
+    "test": 8024
+  },
+  "gaze_label_distribution": {
+    "yaw_deg_min": -36.99,
+    "yaw_deg_max": 45.26,
+    "yaw_deg_mean": 1.84,
+    "yaw_deg_std": 10.52,
+    "pitch_deg_min": -39.25,
+    "pitch_deg_max": 15.18,
+    "pitch_deg_mean": -9.46,
+    "pitch_deg_std": 8.08
+  },
+  "eye_crop_quality": {
+    "mean_brightness_0_255": 80.44,
+    "mean_contrast_std": 31.08,
+    "mean_laplacian_sharpness": 83.09,
+    "min_eye_span_px": 13.0,
+    "mean_eye_span_px": 49.94,
+    "dark_crops_lt_25": 6070,
+    "low_sharpness_crops_lt_40": 34169
+  }
+}

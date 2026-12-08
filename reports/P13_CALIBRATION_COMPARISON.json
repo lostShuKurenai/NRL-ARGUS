@@ -1,0 +1,227 @@
+{
+  "report_id": "P13_CALIBRATION_COMPARISON",
+  "experimental_status": "EXPERIMENTAL_DIRECT_2D_AND_CALIBRATION_V4",
+  "live_human_note": "No new live human webcam calibration sessions recorded yet; synthetic deterministic replay + optional offline MPIIFaceGaze p04/p11 validation reported separately.",
+  "synthetic_replay": {
+    "source": "SYNTHETIC_DETERMINISTIC_REPLAY",
+    "backend": "gazenet_ds_cnn_full",
+    "calibration_v4_selected": "linear_ridge",
+    "calibration_v4_best_metrics": {
+      "screen_rmse_norm": 0.0607,
+      "horizontal_rmse_norm": 0.0399,
+      "vertical_rmse_norm": 0.0458
+    },
+    "direct_2d_comparison": {
+      "experimental_tag": "EXPERIMENTAL_DIRECT_2D",
+      "methods": {
+        "geometric_only": {
+          "rmse_norm": 0.05559,
+          "horizontal_rmse_norm": 0.03977,
+          "vertical_rmse_norm": 0.03884,
+          "mean_error_norm": 0.04987,
+          "horizontal_pred_span": 0.8262,
+          "vertical_pred_span": 0.8048,
+          "non_degenerate": true,
+          "per_region_error": {
+            "TOP_LEFT": 0.0582,
+            "TOP_RIGHT": 0.0574,
+            "BOTTOM_LEFT": 0.0464,
+            "BOTTOM_RIGHT": 0.0584
+          },
+          "mode": "geometric_only",
+          "experimental_status": "EXPERIMENTAL_DIRECT_2D",
+          "grouped_cv_folds": 13,
+          "sample_count": 39
+        },
+        "neural_angle": {
+          "rmse_norm": 0.40947,
+          "horizontal_rmse_norm": 0.28954,
+          "vertical_rmse_norm": 0.28954,
+          "mean_error_norm": 0.38537,
+          "horizontal_pred_span": 0.0583,
+          "vertical_pred_span": 0.0583,
+          "non_degenerate": false,
+          "per_region_error": {
+            "TOP_LEFT": 0.4479,
+            "TOP_RIGHT": 0.4262,
+            "BOTTOM_LEFT": 0.4262,
+            "BOTTOM_RIGHT": 0.3711
+          },
+          "mode": "neural_angle",
+          "experimental_status": "EXPERIMENTAL_DIRECT_2D",
+          "grouped_cv_folds": 13,
+          "sample_count": 39
+        },
+        "combined_neural_geom": {
+          "rmse_norm": 0.05559,
+          "horizontal_rmse_norm": 0.03977,
+          "vertical_rmse_norm": 0.03884,
+          "mean_error_norm": 0.04987,
+          "horizontal_pred_span": 0.8262,
+          "vertical_pred_span": 0.8048,
+          "non_degenerate": true,
+          "per_region_error": {
+            "TOP_LEFT": 0.0582,
+            "TOP_RIGHT": 0.0574,
+            "BOTTOM_LEFT": 0.0464,
+            "BOTTOM_RIGHT": 0.0584
+          },
+          "mode": "combined_neural_geom",
+          "experimental_status": "EXPERIMENTAL_DIRECT_2D",
+          "grouped_cv_folds": 13,
+          "sample_count": 39
+        },
+        "frozen_encoder_residual": {
+          "rmse_norm": 0.40947,
+          "horizontal_rmse_norm": 0.28954,
+          "vertical_rmse_norm": 0.28954,
+          "mean_error_norm": 0.38537,
+          "horizontal_pred_span": 0.0583,
+          "vertical_pred_span": 0.0583,
+          "non_degenerate": false,
+          "per_region_error": {
+            "TOP_LEFT": 0.4479,
+            "TOP_RIGHT": 0.4262,
+            "BOTTOM_LEFT": 0.4262,
+            "BOTTOM_RIGHT": 0.3711
+          },
+          "mode": "frozen_encoder_residual",
+          "experimental_status": "EXPERIMENTAL_DIRECT_2D",
+          "grouped_cv_folds": 13,
+          "sample_count": 39
+        },
+        "ray_screen_intersection_baseline": {
+          "rmse_norm": 0.64083,
+          "horizontal_rmse_norm": 0.29873,
+          "vertical_rmse_norm": 0.56695,
+          "mean_error_norm": 0.59346,
+          "horizontal_pred_span": 0.0,
+          "vertical_pred_span": 0.0,
+          "non_degenerate": false,
+          "per_region_error": {
+            "TOP_LEFT": 0.8943,
+            "TOP_RIGHT": 0.8237,
+            "BOTTOM_LEFT": 0.5607,
+            "BOTTOM_RIGHT": 0.3899
+          },
+          "mode": "ray_screen_intersection_baseline",
+          "assumptions": {
+            "screen_width_cm": 34.4,
+            "screen_height_cm": 19.4,
+            "viewing_distance_cm": 55.0,
+            "camera_offset_x_cm": 0.0,
+            "camera_offset_y_cm": -10.5,
+            "screen_tilt_rad": 0.0
+          }
+        }
+      },
+      "best_by_vertical_then_overall_rmse": "geometric_only"
+    }
+  },
+  "mpii_p04_p11_offline": {
+    "experimental_tag": "EXPERIMENTAL_DIRECT_2D",
+    "methods": {
+      "geometric_only": {
+        "rmse_norm": 0.3521,
+        "horizontal_rmse_norm": 0.21141,
+        "vertical_rmse_norm": 0.28156,
+        "mean_error_norm": 0.31595,
+        "horizontal_pred_span": 0.9565,
+        "vertical_pred_span": 0.5066,
+        "non_degenerate": true,
+        "per_region_error": {
+          "TOP_LEFT": 0.4969,
+          "TOP_RIGHT": 0.3505,
+          "BOTTOM_LEFT": 0.3823,
+          "BOTTOM_RIGHT": 0.28
+        },
+        "mode": "geometric_only",
+        "experimental_status": "EXPERIMENTAL_DIRECT_2D",
+        "grouped_cv_folds": 9,
+        "sample_count": 66
+      },
+      "neural_angle": {
+        "rmse_norm": 0.32982,
+        "horizontal_rmse_norm": 0.26599,
+        "vertical_rmse_norm": 0.19502,
+        "mean_error_norm": 0.2917,
+        "horizontal_pred_span": 0.8858,
+        "vertical_pred_span": 0.7884,
+        "non_degenerate": true,
+        "per_region_error": {
+          "TOP_LEFT": 0.3956,
+          "TOP_RIGHT": 0.3419,
+          "BOTTOM_LEFT": 0.3723,
+          "BOTTOM_RIGHT": 0.2749
+        },
+        "mode": "neural_angle",
+        "experimental_status": "EXPERIMENTAL_DIRECT_2D",
+        "grouped_cv_folds": 9,
+        "sample_count": 66
+      },
+      "combined_neural_geom": {
+        "rmse_norm": 0.31341,
+        "horizontal_rmse_norm": 0.22391,
+        "vertical_rmse_norm": 0.21929,
+        "mean_error_norm": 0.27614,
+        "horizontal_pred_span": 0.9131,
+        "vertical_pred_span": 0.7795,
+        "non_degenerate": true,
+        "per_region_error": {
+          "TOP_LEFT": 0.3802,
+          "TOP_RIGHT": 0.3357,
+          "BOTTOM_LEFT": 0.35,
+          "BOTTOM_RIGHT": 0.2541
+        },
+        "mode": "combined_neural_geom",
+        "experimental_status": "EXPERIMENTAL_DIRECT_2D",
+        "grouped_cv_folds": 9,
+        "sample_count": 66
+      },
+      "frozen_encoder_residual": {
+        "rmse_norm": 0.33098,
+        "horizontal_rmse_norm": 0.2523,
+        "vertical_rmse_norm": 0.21423,
+        "mean_error_norm": 0.27901,
+        "horizontal_pred_span": 0.9191,
+        "vertical_pred_span": 0.8221,
+        "non_degenerate": true,
+        "per_region_error": {
+          "TOP_LEFT": 0.3724,
+          "TOP_RIGHT": 0.3645,
+          "BOTTOM_LEFT": 0.3562,
+          "BOTTOM_RIGHT": 0.2815
+        },
+        "mode": "frozen_encoder_residual",
+        "experimental_status": "EXPERIMENTAL_DIRECT_2D",
+        "grouped_cv_folds": 9,
+        "sample_count": 66
+      },
+      "ray_screen_intersection_baseline": {
+        "rmse_norm": 0.33851,
+        "horizontal_rmse_norm": 0.26633,
+        "vertical_rmse_norm": 0.20894,
+        "mean_error_norm": 0.29225,
+        "horizontal_pred_span": 0.8083,
+        "vertical_pred_span": 1.0,
+        "non_degenerate": true,
+        "per_region_error": {
+          "TOP_LEFT": 0.3845,
+          "TOP_RIGHT": 0.2477,
+          "BOTTOM_LEFT": 0.4795,
+          "BOTTOM_RIGHT": 0.279
+        },
+        "mode": "ray_screen_intersection_baseline",
+        "assumptions": {
+          "screen_width_cm": 34.4,
+          "screen_height_cm": 19.4,
+          "viewing_distance_cm": 55.0,
+          "camera_offset_x_cm": 0.0,
+          "camera_offset_y_cm": -8.0,
+          "screen_tilt_rad": 0.0
+        }
+      }
+    },
+    "best_by_vertical_then_overall_rmse": "neural_angle"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "target_hardware": "Raspberry Pi 4 Model B (4 GB RAM, BCM2711 Quad-Core ARM Cortex-A72)",
+  "target_os": "Raspberry Pi OS 64-bit (Bookworm Debian 12, Python 3.11) or Trixie (Python 3.13)",
+  "deployment_mode": "multimodal_split",
+  "camera": {
+    "device_index": 0,
+    "width": 640,
+    "height": 480,
+    "target_fps": 30,
+    "fourcc": "MJPG",
+    "buffer_size": 1,
+    "max_frame_age_s": 0.5,
+    "mirrored": false,
+    "use_latest_frame_slot": true
+  },
+  "performance": {
+    "cpu_threads": 2,
+    "hand_infer_hz": 12.0,
+    "eye_infer_hz": 12.0,
+    "ui_render_hz": 15.0,
+    "dashboard_poll_hz": 2.0,
+    "max_metric_history": 120,
+    "gc_interval_frames": 300
+  },
+  "models": {
+    "hand_model_path": "models/hand_v2/hand_mlp_v2_selected.pt",
+    "hand_landmarker_path": "models/hand/hand_landmarker.task",
+    "face_landmarker_path": "models/eye/face_landmarker.task",
+    "gaze_calibration_path": "models/gaze/gaze_calibration.json",
+    "gaze_backend": "geometric",
+    "gazenet_checkpoint_path": null,
+    "allow_geometric_fallback": true
+  },
+  "communication": {
+    "dwell_seconds": 1.5,
+    "enable_tts": false,
+    "dashboard_host": "127.0.0.1",
+    "dashboard_port": 8765,
+    "enable_dashboard_server": true
+  },
+  "safety": {
+    "driver": "dry_run",
+    "hardware_motors_enabled": false,
+    "physical_motor_command_enforced": "STOP",
+    "temporal_confirmation_s": 0.25,
+    "allow_gaze_steering": false
+  }
+}

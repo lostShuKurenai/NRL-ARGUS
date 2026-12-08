@@ -1,0 +1,60 @@
+{
+  "experiment": "ARGUS_Motion_V4_hybrid_evaluation",
+  "preserved_v2_default": "models/hand_v2/hand_mlp_v2_selected.pt",
+  "v4_auto_promoted": false,
+  "cross_user_generalization_note": "s05/s06 belong to single participant p001 only; NOT cross-user accuracy.",
+  "transition_latency": {
+    "available": true,
+    "stream_period_ms": 40.0,
+    "move_onset_hysteresis_frames": 3,
+    "move_onset_latency_ms": 120.0,
+    "open_palm_stop_frames": 1,
+    "open_palm_stop_latency_ms": 40.0,
+    "closed_fist_estop_frames": 1,
+    "closed_fist_estop_latency_ms": 40.0
+  },
+  "s05_dev": {
+    "v2_baseline": {
+      "accuracy": 0.8571,
+      "macro_f1": 0.8536,
+      "raw_false_movement_rate": 0.1433,
+      "gated_false_movement_rate": 0.02
+    },
+    "v4_hybrid_strict_geo_agree": {
+      "samples": 700,
+      "false_movement_count": 2,
+      "false_movement_rate": 0.0067,
+      "stop_safety_rate": 1.0,
+      "directional_recall": 0.8325
+    },
+    "v4_stop_priority_no_dir_agree": {
+      "samples": 700,
+      "false_movement_count": 4,
+      "false_movement_rate": 0.0133,
+      "stop_safety_rate": 0.99,
+      "directional_recall": 0.8925
+    }
+  },
+  "s06_reserved_readonly": {
+    "v2_baseline": {
+      "accuracy": 0.91,
+      "macro_f1": 0.9101,
+      "raw_false_movement_rate": 0.0133,
+      "gated_false_movement_rate": 0.01
+    },
+    "v4_hybrid_strict_geo_agree": {
+      "samples": 700,
+      "false_movement_count": 2,
+      "false_movement_rate": 0.0067,
+      "stop_safety_rate": 1.0,
+      "directional_recall": 0.8275
+    },
+    "v4_stop_priority_no_dir_agree": {
+      "samples": 700,
+      "false_movement_count": 3,
+      "false_movement_rate": 0.01,
+      "stop_safety_rate": 1.0,
+      "directional_recall": 0.8575
+    }
+  }
+}

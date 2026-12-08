@@ -1,0 +1,52 @@
+{
+  "benchmark_scope": "SYNTHETIC_DETERMINISTIC_BENCHMARK (no camera; NOT genuine webcam or Raspberry Pi performance)",
+  "host": "Linux-7.2.11-arch1-1-x86_64-with-glibc2.44",
+  "machine": "x86_64",
+  "bounded_cpu_threads": 2,
+  "duration_s": 3.03,
+  "frames_processed": 105,
+  "camera_fps": 34.65,
+  "dropped_stale_frames": 0,
+  "hand_inference_latency_ms": {
+    "samples": 105,
+    "mean_ms": 23.797,
+    "median_ms": 23.306,
+    "p95_ms": 26.271,
+    "max_ms": 36.705
+  },
+  "eye_inference_latency_ms": {
+    "samples": 105,
+    "mean_ms": 4.471,
+    "median_ms": 4.388,
+    "p95_ms": 5.111,
+    "max_ms": 8.734
+  },
+  "end_to_end_latency_ms": {
+    "samples": 105,
+    "mean_ms": 28.426,
+    "median_ms": 27.886,
+    "p95_ms": 30.931,
+    "max_ms": 45.704
+  },
+  "frame_age_ms": {
+    "samples": 105,
+    "mean_ms": 0.0,
+    "median_ms": 0.0,
+    "p95_ms": 0.0,
+    "max_ms": 0.0
+  },
+  "dashboard_response_latency_ms": {
+    "samples": 12,
+    "mean_ms": 2.228,
+    "median_ms": 1.905,
+    "p95_ms": 4.1,
+    "max_ms": 5.738
+  },
+  "process_cpu_pct": 110.33,
+  "ram_start_mb": 389.06,
+  "ram_end_mb": 410.93,
+  "ram_peak_mb": 409.64,
+  "ram_growth_mb": 21.87,
+  "tracking_loss_behavior_verified": true,
+  "stop_invariant_violations": 0
+}

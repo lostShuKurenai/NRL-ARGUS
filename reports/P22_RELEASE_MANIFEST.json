@@ -1,0 +1,2011 @@
+{
+  "release_version": "v0.1.0-alpha",
+  "file_count": 395,
+  "total_bytes": 3121815,
+  "total_mb": 2.977,
+  "category_bytes": {
+    ".github": 3301,
+    "assets": 29452,
+    "configs": 34273,
+    "docs": 204987,
+    "exports": 8301,
+    "models": 27938,
+    "notebooks": 31898,
+    "reports": 437569,
+    "root_files": 89379,
+    "scripts": 777677,
+    "src": 1057524,
+    "tests": 419516
+  },
+  "category_mb": {
+    ".github": 0.003,
+    "assets": 0.028,
+    "configs": 0.033,
+    "docs": 0.195,
+    "exports": 0.008,
+    "models": 0.027,
+    "notebooks": 0.03,
+    "reports": 0.417,
+    "root_files": 0.085,
+    "scripts": 0.742,
+    "src": 1.009,
+    "tests": 0.4
+  },
+  "files": [
+    {
+      "path": ".env.example",
+      "size_bytes": 815,
+      "sha256": "a232fff4622e68b25e31617437266ec82e27576a5cabf68c5918d99c2537cf89"
+    },
+    {
+      "path": ".gitattributes",
+      "size_bytes": 334,
+      "sha256": "908485ffe682a876c88f3cc6550d0cb0534cc498949c49dce3d25c3d9904e714"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "size_bytes": 3301,
+      "sha256": "e61ea8255e1505762a239701f0bf2b99ac2ddfd9f80227845e0ab9367bba26d0"
+    },
+    {
+      "path": ".gitignore",
+      "size_bytes": 1664,
+      "sha256": "6988914a7e55eec3d876359584b0d1baff57123e3f36fa5057fad993030b67e1"
+    },
+    {
+      "path": "AGENTS.md",
+      "size_bytes": 2340,
+      "sha256": "d3fb2d0a648ca835b6c6662dfbd1f4cd3fcc80607ef0d6ec32d9ce59e4376fc2"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "size_bytes": 4305,
+      "sha256": "0a1b036c32da64757a730d702db95cea93d4be8506b6f0f1c2ac082967002b76"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "size_bytes": 2002,
+      "sha256": "600e728282acad0487965db5149b62edf6d021d86527925728af6f4e52486257"
+    },
+    {
+      "path": "PROJECT_PROGRESS.md",
+      "size_bytes": 21367,
+      "sha256": "6d362f57c7c6ba992c858e772b9df0e1c0e01b6b168a748e84c72e4e87473509"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 15557,
+      "sha256": "3b596cf21c9da11d6141c970f283cac60a345f2468c9bf478d0e7b31952b687e"
+    },
+    {
+      "path": "SECURITY.md",
+      "size_bytes": 3892,
+      "sha256": "f052a3691e64aafdedf8d8a9eb748f0a1e612417807f9bbf185a6251226c0059"
+    },
+    {
+      "path": "SESSION_CHECKPOINT.md",
+      "size_bytes": 29958,
+      "sha256": "6b1ac3c0e6f63e55cff8c552592985a1c71f9687f9900096a0467e56bcfc3634"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "size_bytes": 3131,
+      "sha256": "642d2b5e400621bb0230d4052bce8569ac418f8c320d739017effaddf1df4cfa"
+    },
+    {
+      "path": "assets/pictograms/LICENSE.md",
+      "size_bytes": 406,
+      "sha256": "96d6a6d6aa1ba5f611c69ed5d93c9360761439ce3a6762ae75c8644dab90101f"
+    },
+    {
+      "path": "assets/pictograms/cancel.png",
+      "size_bytes": 2619,
+      "sha256": "29e6458c756193c67dfb9cb58ed3631e795b3d0d2d0144b55508483ba9053a9f"
+    },
+    {
+      "path": "assets/pictograms/confirm.png",
+      "size_bytes": 2483,
+      "sha256": "a20e86c3de9b80375f0e95b1e18cc38589071bd1c1fb5146a1b3d0021b10f707"
+    },
+    {
+      "path": "assets/pictograms/emergency.png",
+      "size_bytes": 1646,
+      "sha256": "da163a7c0f61e8f13239e802798b7c26ebe4c456451cf75bb4218e143a13b186"
+    },
+    {
+      "path": "assets/pictograms/family.png",
+      "size_bytes": 2051,
+      "sha256": "31989db573b3762b9ce422f68fc4835eeba1870ebd634e113c45ce7f366dc75a"
+    },
+    {
+      "path": "assets/pictograms/help.png",
+      "size_bytes": 1898,
+      "sha256": "3bc23851e2e0e9f6e132fbb1535418f3c30806d3eeaceddee1d65f806fb643c3"
+    },
+    {
+      "path": "assets/pictograms/meal.png",
+      "size_bytes": 5328,
+      "sha256": "8081bb072511dfaf0a9131ba76b9903d40b73bb6220c3293d6341bca5ff19ae6"
+    },
+    {
+      "path": "assets/pictograms/medicine.png",
+      "size_bytes": 1142,
+      "sha256": "4b7bbe07f13a8a7f3161448bd40c5c1011dfe4dd531e2c3666bfe0fb903771f2"
+    },
+    {
+      "path": "assets/pictograms/no.png",
+      "size_bytes": 2664,
+      "sha256": "a9e9076ca47897bb9cd1105e3c587b9d366a94fd2dd9b64a41606cff4ec2a1ff"
+    },
+    {
+      "path": "assets/pictograms/pain.png",
+      "size_bytes": 2447,
+      "sha256": "0218c55c4e1412fbe656639be725d789085af77f6b27b648a08dda74dbb1c646"
+    },
+    {
+      "path": "assets/pictograms/repositioning.png",
+      "size_bytes": 1079,
+      "sha256": "f9c64e2c1534ee53ab73accfd8c24eb54c653456db85645b84799d05f1e612a5"
+    },
+    {
+      "path": "assets/pictograms/washroom.png",
+      "size_bytes": 1413,
+      "sha256": "3e7fa2fb3303e13c45e84bca9022ea7768f451e44a9e93f6e50de2b5aebe43ef"
+    },
+    {
+      "path": "assets/pictograms/water.png",
+      "size_bytes": 1763,
+      "sha256": "e1428192842d23e14d31e66de878d61a6e43165d9bcc5a0dc4eac534b100e822"
+    },
+    {
+      "path": "assets/pictograms/yes.png",
+      "size_bytes": 2513,
+      "sha256": "842379d0d50a1c5fec87dea8ad37023089807e475465fc961eb4ba1a0670e84d"
+    },
+    {
+      "path": "configs/argus_reach_profiles.json",
+      "size_bytes": 4561,
+      "sha256": "62a371c75ab22123c879775e8ffd0c70a87fd17a82cd85e1df833db74cf96cfb"
+    },
+    {
+      "path": "configs/default.json",
+      "size_bytes": 604,
+      "sha256": "047d1240aa573de477023531250b5c3bab9f527b14cf12628e88d9b194641aea"
+    },
+    {
+      "path": "configs/gaze_model_registry.json",
+      "size_bytes": 19056,
+      "sha256": "2293f96415d722b9d5e1025170299c595c828a35ae42052591e1282389bf63e0"
+    },
+    {
+      "path": "configs/gazenet_colab.json",
+      "size_bytes": 907,
+      "sha256": "45d8882deefa15cb4004b029543f6a6bc8667fba2383d56ab532778fe27876ef"
+    },
+    {
+      "path": "configs/gazenet_v3_colab.json",
+      "size_bytes": 611,
+      "sha256": "56e64e03b5c8d5993b1b094852ee36e0e98893e3a726d3cb21bcdf941cd84682"
+    },
+    {
+      "path": "configs/gesture_vocabulary.json",
+      "size_bytes": 3191,
+      "sha256": "c18b2b7c2201e5fa8f673507b35884655104369c60cd542e7623e76a7f71d181"
+    },
+    {
+      "path": "configs/gesture_vocabulary_p16_proposal.json",
+      "size_bytes": 1808,
+      "sha256": "7d4f7d3fc914330b3acdefc53aa984dd632d9b033c55894259552ff564626c13"
+    },
+    {
+      "path": "configs/gesture_vocabulary_p16_reach.json",
+      "size_bytes": 2095,
+      "sha256": "56bcf40835db5799d788d4620d5b54f00b582aad6b16ba0882586a4243a8bcf5"
+    },
+    {
+      "path": "configs/pi4_deployment.json",
+      "size_bytes": 1440,
+      "sha256": "9f7348f8436c3731238408a84f542506955493dfbf5160fd42f3ceccc6431af8"
+    },
+    {
+      "path": "docs/ARGUS_ASSIST_USER_GUIDE.md",
+      "size_bytes": 3258,
+      "sha256": "8d38642b505fc921385b74db009a446f3a8e921dda85e75fa2daac919a11ca9a"
+    },
+    {
+      "path": "docs/ARGUS_CARE_USER_GUIDE.md",
+      "size_bytes": 2778,
+      "sha256": "ba29b2b5e5c055cfe66cf097de22e89d5bf5133c858ca2deb7db92093fb91d83"
+    },
+    {
+      "path": "docs/ARGUS_COMPANION_HARDWARE_DESIGN.md",
+      "size_bytes": 1466,
+      "sha256": "bdec95b920bfef741e288affab71b99a427c03fe73959791ce107b69f42b0a53"
+    },
+    {
+      "path": "docs/ARGUS_COMPANION_USER_GUIDE.md",
+      "size_bytes": 833,
+      "sha256": "c116be5399c13915c0c25d75ff0aa7b7ac12632dc46275e80ab6c93a3e9d020e"
+    },
+    {
+      "path": "docs/ARGUS_ESP32_INTEGRATION.md",
+      "size_bytes": 1153,
+      "sha256": "b93dab3575416c8f93aed8c31b2b7aa038c3119a980ba0543dd3ed656f4a2a2b"
+    },
+    {
+      "path": "docs/ARGUS_HARDWARE_BENCH_TEST_PLAN.md",
+      "size_bytes": 1532,
+      "sha256": "3460539d9eb490ce3656d0ad744eb6c2f142a41d3f045ae345443aac189787da"
+    },
+    {
+      "path": "docs/ARGUS_LINK_ARCHITECTURE.md",
+      "size_bytes": 1412,
+      "sha256": "559ae778416f86aa8a2a2cfc99f373718c1fec53b0aa9eb097bc7871f7ec59b0"
+    },
+    {
+      "path": "docs/ARGUS_MODEL_IMPORT_GUIDE.md",
+      "size_bytes": 2062,
+      "sha256": "9275b0f45040da43d8f61d765a6099624e6561897cac2cf428ba59608ceb5791"
+    },
+    {
+      "path": "docs/ARGUS_MODEL_REGISTRY.md",
+      "size_bytes": 2849,
+      "sha256": "9ae28a345de27b379af66e19ed3c446db40864c79ccfa4519929573f42311a33"
+    },
+    {
+      "path": "docs/ARGUS_P11_ARCHITECTURE.md",
+      "size_bytes": 4272,
+      "sha256": "dfe5c391a84fe3bbcee0b91852eb6806375603e4708363a15d8153d9b84600e4"
+    },
+    {
+      "path": "docs/ARGUS_P12_ARCHITECTURE.md",
+      "size_bytes": 3617,
+      "sha256": "075c123b5eb429c1f1224096e38c377d948a538881955dd34cde9795b1586e49"
+    },
+    {
+      "path": "docs/ARGUS_PERSONALIZED_CALIBRATION.md",
+      "size_bytes": 2498,
+      "sha256": "a6adefae8eb0608ccc6b582ca1a4bc90d9a1592af135873120cde74556a55650"
+    },
+    {
+      "path": "docs/ARGUS_RASPBERRY_PI_DEPLOYMENT.md",
+      "size_bytes": 1130,
+      "sha256": "d7ef4b9d613d99a2d76962c1b50438459f4f46a5c12fddd19d5a708dcd083ffc"
+    },
+    {
+      "path": "docs/ARGUS_REACH_AI_MODEL_CATALOG.md",
+      "size_bytes": 2530,
+      "sha256": "626045d2ec5cdf0a6a48ebbd94f94c4291443b7321cfbf8ce273801aa4ee0b2b"
+    },
+    {
+      "path": "docs/ARGUS_REACH_ARCHITECTURE.md",
+      "size_bytes": 6676,
+      "sha256": "9988d4868e4096f30947d6438be2eb30d686e6da2b7ab1c7302c8e0b0ed0b76b"
+    },
+    {
+      "path": "docs/ARGUS_REACH_DATASET_CATALOG.md",
+      "size_bytes": 1352,
+      "sha256": "a113cec93dc8c9a0aded2d1a397250d61be56ff3dce505bc67c70f5774074166"
+    },
+    {
+      "path": "docs/ARGUS_REACH_DEMONSTRATION_GUIDE.md",
+      "size_bytes": 1138,
+      "sha256": "8705338158a149bec8066f6dbc372a7f0d070deea8352335f54312a435b2b372"
+    },
+    {
+      "path": "docs/ARGUS_REACH_DEVELOPER_GUIDE.md",
+      "size_bytes": 1607,
+      "sha256": "97a738db0d816626f6216ed9e59f7ff9db0bea8be75fcee7b918c4d33d20da2f"
+    },
+    {
+      "path": "docs/ARGUS_REACH_HARDWARE_ROADMAP.md",
+      "size_bytes": 1156,
+      "sha256": "2e59d8bc1261de3a177d0ed5a8e9a431fe0398de96e8e9393c43097eae14d54c"
+    },
+    {
+      "path": "docs/ARGUS_REACH_MASTER_ARCHITECTURE.md",
+      "size_bytes": 2708,
+      "sha256": "ba76d394b9e4ec58527c97903e071b24fea4b3b97d9734f2ffd62f09fe5ca5e2"
+    },
+    {
+      "path": "docs/ARGUS_REACH_REQUIREMENTS_MATRIX.md",
+      "size_bytes": 5243,
+      "sha256": "53611c711de43f994fa3cbbc35ce66a1dc3082f2ce3fd193fa66cae71aa209a5"
+    },
+    {
+      "path": "docs/ARGUS_REACH_USER_MANUAL.md",
+      "size_bytes": 2102,
+      "sha256": "da69c8394fde54c7b3db1569fbff4baa85735329e9aced88acf7730e5d70200b"
+    },
+    {
+      "path": "docs/ARGUS_WATCH_CLINICAL_LIMITATIONS.md",
+      "size_bytes": 1266,
+      "sha256": "cf91ca6c615d9f394175a44a4a8acc02b8b95091d0e79bdc5add8c9a4af6b6ee"
+    },
+    {
+      "path": "docs/ARGUS_WATCH_USER_GUIDE.md",
+      "size_bytes": 1303,
+      "sha256": "a5268eec95b0124902b648c1d9a89e71b5bbbce49d6d089623aef9671f743ff5"
+    },
+    {
+      "path": "docs/COMMAND_REFERENCE.md",
+      "size_bytes": 4193,
+      "sha256": "781a29c63bd517c216b0d22f81cb530aa5275336118baa43385e6cd5914c33cb"
+    },
+    {
+      "path": "docs/DATASET_LICENSES.md",
+      "size_bytes": 1799,
+      "sha256": "03ff84f39f650e2a8afd44074e9b9a75b4aec9b77e5dbd99bc227269df1b8791"
+    },
+    {
+      "path": "docs/DEMONSTRATION_GUIDE.md",
+      "size_bytes": 3113,
+      "sha256": "65a7ea1d29f919a0e25e12f3304d6a22855759bc2a7e50b8191c550e1803b8d6"
+    },
+    {
+      "path": "docs/GAZENET_V4_COLAB_QUICKSTART.md",
+      "size_bytes": 3963,
+      "sha256": "80567b73d4e3b858f3188c2f7b820ac6610873db64cceb76aed3fdf7aaed3e6c"
+    },
+    {
+      "path": "docs/GAZE_DATASET_AND_MODEL_REPORT.md",
+      "size_bytes": 8022,
+      "sha256": "09e1a42f851e1a427b9bbf0a987c660cc23c9ea5c6e68e69c054674137f368dd"
+    },
+    {
+      "path": "docs/GESTURE_SPECIFICATION.md",
+      "size_bytes": 8521,
+      "sha256": "e6a87a89c5f948dcd9f8ce0b61bcb737654474ef65de5aa74732cb23f5b40be0"
+    },
+    {
+      "path": "docs/GITHUB_PUBLISHING_GUIDE.md",
+      "size_bytes": 3850,
+      "sha256": "b0cb0cd05d25aca36393e12a9de397ed20876a15b966cf07aee0a85db0b9625c"
+    },
+    {
+      "path": "docs/HAND_DATASET_SPECIFICATION.md",
+      "size_bytes": 6707,
+      "sha256": "980692f8d89b48b8a3542b1b74a89348eb4862a547abefaf3e116fdf2ca36475"
+    },
+    {
+      "path": "docs/INTEL_EXPECTED_QUESTIONS.md",
+      "size_bytes": 1720,
+      "sha256": "d53cf4bc914653228da50d70d414cbaf450a26e0ca36cdd603c51b7b451bf643"
+    },
+    {
+      "path": "docs/INTEL_LIVE_DEMO_GUIDE.md",
+      "size_bytes": 5266,
+      "sha256": "2599e98b9cd26d7c7b21c577879a2d4253b02f11d113b9eac2e2b34660ca8480"
+    },
+    {
+      "path": "docs/INTEL_TECHNICAL_ARCHITECTURE.md",
+      "size_bytes": 2507,
+      "sha256": "81c662157895dedbf1f5c5fddf3ffe8ff3222e194411f2009cddf5a9e7c5c81d"
+    },
+    {
+      "path": "docs/LAN_DASHBOARD_SECURITY_PROFILE.md",
+      "size_bytes": 1464,
+      "sha256": "1d7c22538706fa3acbd252cfc5deab44be5910bde597f1780428298ab3993872"
+    },
+    {
+      "path": "docs/LICENSE_DECISION.md",
+      "size_bytes": 2948,
+      "sha256": "3271811d81201ae5e24542bb0ff708d167ef385981ca34870a69cc820b112a04"
+    },
+    {
+      "path": "docs/MINIATURE_ROBOT_INTEGRATION.md",
+      "size_bytes": 6200,
+      "sha256": "2620f1e0fef10b25d6fabe9345fac2c5521a33cfaf798b600433ca32f09db655"
+    },
+    {
+      "path": "docs/MOBILEGAZE_BACKEND_AUDIT.md",
+      "size_bytes": 2595,
+      "sha256": "93d63e85f2459109d59da258a6989542d261ed76773f402539a6f2092f11b77f"
+    },
+    {
+      "path": "docs/MODEL_LICENSES.md",
+      "size_bytes": 3180,
+      "sha256": "77f6c71df9357cdd92072e974c416717da3fd4f829309bd0c0040de6dd8e7176"
+    },
+    {
+      "path": "docs/P10_INTEGRATED_LIVE_VALIDATION.md",
+      "size_bytes": 3798,
+      "sha256": "2cdc07b3df4d3f1796d2d63b56c8b4adeb182058b8514984c335b59d6176c3e8"
+    },
+    {
+      "path": "docs/P13_FULLSCREEN_UI_GUIDE.md",
+      "size_bytes": 2898,
+      "sha256": "7170fa6604c203e415cca15bcae41cdca6f7d968aed6467487273e608a870d12"
+    },
+    {
+      "path": "docs/P13_LIVE_TESTING_GUIDE.md",
+      "size_bytes": 3772,
+      "sha256": "49a07ca1f81afcf0214bfee183db2353a04916bcf46b54e0b0ea099d15764a3b"
+    },
+    {
+      "path": "docs/P13_MOBILITY_SIMULATOR_GUIDE.md",
+      "size_bytes": 2735,
+      "sha256": "9dfe7692bacebd08e1c0c88605685349338c5e9bdb3594f7eb584a28b3478eed"
+    },
+    {
+      "path": "docs/P14_ACCESSIBLE_UI_GUIDE.md",
+      "size_bytes": 3787,
+      "sha256": "4e570813c4786010fbdefa4246a85d80cfadcc111bd996d51924e9b4d59d8443"
+    },
+    {
+      "path": "docs/P14_LIVE_GAZE_TESTING_GUIDE.md",
+      "size_bytes": 3437,
+      "sha256": "c188a305093ac62215cc76a04748fa9bd4883d420dc0c3d229200cefa57366ec"
+    },
+    {
+      "path": "docs/P14_MOBILITY_SIMULATOR_GUIDE.md",
+      "size_bytes": 3341,
+      "sha256": "18167428eaddc94b395ccedb1ace8a0a262193e69f0a129fd892ae5fc9bc6124"
+    },
+    {
+      "path": "docs/P15_ACCESSIBLE_PATIENT_UI_GUIDE.md",
+      "size_bytes": 3248,
+      "sha256": "b41a7c9707b7579eca033c6cc8e3fa8d56de2aefc0d9f59aab7c075367c0ea38"
+    },
+    {
+      "path": "docs/P15_MQTT_INTEGRATION_GUIDE.md",
+      "size_bytes": 3418,
+      "sha256": "5fabdc8309739294c8a5e47e24ff370e75bc12de82e43ed929f6f8b1689cac71"
+    },
+    {
+      "path": "docs/P16_COLAB_TRAINING_GUIDE.md",
+      "size_bytes": 1948,
+      "sha256": "7a3660e33b99ae0cbea9530b6f6022eb230719be369e1c0f3fc65f4e052deb3c"
+    },
+    {
+      "path": "docs/P16_GESTURE_DATASET_PLAN.md",
+      "size_bytes": 1957,
+      "sha256": "88776919aea7c39350277a04e9e23a6f75361848bceeb409e5a55e41dd79504b"
+    },
+    {
+      "path": "docs/P16_HEAD_CONTROL_RESEARCH.md",
+      "size_bytes": 1550,
+      "sha256": "bad9c51f0c41932f93089aa93231739da341fbab85f1b133b3a6b80ec8222761"
+    },
+    {
+      "path": "docs/P16_MULTI_USER_DATA_COLLECTION_GUIDE.md",
+      "size_bytes": 1451,
+      "sha256": "b94fc4118795bd5e409bfd241cba9d213ad17aaed0d243da45ae70eb31ed333e"
+    },
+    {
+      "path": "docs/P17_SAFETY_MONITORING_RESEARCH_PLAN.md",
+      "size_bytes": 2009,
+      "sha256": "55472bbf92a7c37db55d2cd8755d0ccf697deadf930c11557a23f082c38f853d"
+    },
+    {
+      "path": "docs/P18_COMPANION_HARDWARE_PLAN.md",
+      "size_bytes": 1463,
+      "sha256": "0464ca9e91ab98ba30eaa958c20b6df3b0cab406de7a2f98d804cf86b43ac737"
+    },
+    {
+      "path": "docs/P21_1_LIVE_APPLICATION_GUIDE.md",
+      "size_bytes": 3874,
+      "sha256": "51c5e3b4aadf71e109301ddd897a39bd6a69f8468a254cb9dc34b8c82d866172"
+    },
+    {
+      "path": "docs/P21_COMPLETE_LIVE_TESTING_GUIDE.md",
+      "size_bytes": 4324,
+      "sha256": "51a5042956f29f7eaeb827a9c6e99f9f6b8c9692c414c82c9182a1097820fc03"
+    },
+    {
+      "path": "docs/P22_GAZENET_V4_COLAB_EXECUTION_GUIDE.md",
+      "size_bytes": 2743,
+      "sha256": "39896a9da267e43026fea4ed06d0b59fc3e5a8d6ebae44b3562f4390d3d65c30"
+    },
+    {
+      "path": "docs/P25_RASPBERRY_PI_FIRST_BOOT_GUIDE.md",
+      "size_bytes": 3375,
+      "sha256": "49d32a1f2d10bcf7814f60d6a427e2997f96ae790bd82123a884629d2339f3d3"
+    },
+    {
+      "path": "docs/QUICKSTART.md",
+      "size_bytes": 2254,
+      "sha256": "ddae08e10af113151e326b0c7e02254668c029f5403a76d4ef9d78507e22521b"
+    },
+    {
+      "path": "docs/RASPBERRY_PI_4B_DEPLOYMENT.md",
+      "size_bytes": 8710,
+      "sha256": "44a28d535f4822909e3680208e661655ac13216809d2efed402638a4ed19e3f1"
+    },
+    {
+      "path": "docs/RASPBERRY_PI_ESP32_INTEGRATION.md",
+      "size_bytes": 5423,
+      "sha256": "2ba38d7e4c568bf7fbad9e76ca349922dd6ea7b3ac8e2f2fd19590634be50492"
+    },
+    {
+      "path": "docs/RASPBERRY_PI_INSTALLATION.md",
+      "size_bytes": 8925,
+      "sha256": "59e55cdd4d94f26dbccf986aa92fdd1db373e902213b8a8191da8911105650b4"
+    },
+    {
+      "path": "docs/README_COLAB.md",
+      "size_bytes": 2558,
+      "sha256": "6ecba511ea6bd45ddd9b0dee54c3b542a874c1ed66e06b602dd57ba14af771ed"
+    },
+    {
+      "path": "exports/ARGUS_GazeNet_V4_Colab.zip",
+      "size_bytes": 8301,
+      "sha256": "db031d66d4ce5d7229d9be16e57d70e1ca22931d2603a77d807dc9e1688d8301"
+    },
+    {
+      "path": "main.py",
+      "size_bytes": 2582,
+      "sha256": "63b6afb230a9d3a23912eaadbcc2089d3ec430e16da14cf5d0f75a6d75e0f515"
+    },
+    {
+      "path": "models/MODEL_MANIFEST.json",
+      "size_bytes": 5722,
+      "sha256": "ce37befeed0ff60e8f46e0322aca71d8025a42de2472e0a80733021067d522b5"
+    },
+    {
+      "path": "models/gaze_net/v1_deployment_reports/deployment_metadata.json",
+      "size_bytes": 7117,
+      "sha256": "39152288e3822366b51ce3716e06041b2c8478d24b20fddb4cd3f85c19de72ac"
+    },
+    {
+      "path": "models/gaze_net/v1_deployment_reports/manifest_sha256.json",
+      "size_bytes": 2426,
+      "sha256": "c06e7dd8dd7b791f485ac620cf27d486bb74a4a566e64ab579e69d44a9f85538"
+    },
+    {
+      "path": "models/gaze_net/v1_deployment_reports/reports/candidate_selection_val.json",
+      "size_bytes": 3608,
+      "sha256": "ab618faaf3c16bae90d616a616cd17d3870aacf70e8c48c4afadd7d31cf21e63"
+    },
+    {
+      "path": "models/gaze_net/v1_deployment_reports/reports/ds_cnn_training_result.json",
+      "size_bytes": 1397,
+      "sha256": "bb3872bdc9d99521609b73cd8a134fa30c5c796519ef68f683607c210838c856"
+    },
+    {
+      "path": "models/gaze_net/v1_deployment_reports/reports/independent_test_all_candidates.json",
+      "size_bytes": 2172,
+      "sha256": "8a2b9daeee052bed9f7ef304d8faa7f88eaf086111bd363b2601c2bce800b534"
+    },
+    {
+      "path": "models/gaze_net/v1_deployment_reports/reports/independent_test_comparison.csv",
+      "size_bytes": 317,
+      "sha256": "e369233446ec5563092528bc9938a70172e0434e6d730bb6399f4debec118d4e"
+    },
+    {
+      "path": "models/gaze_net/v1_deployment_reports/reports/independent_test_report.json",
+      "size_bytes": 1050,
+      "sha256": "6d68f1e2dce3b71bfd6cc7c598d675537b9d4ca91b654fc0bb7ef5039e1aaf8c"
+    },
+    {
+      "path": "models/gaze_net/v1_deployment_reports/reports/mobilenet_training_result.json",
+      "size_bytes": 1476,
+      "sha256": "37af0f8338a127479c82b1f1ab8a80dcb031603cfa5626f84315de3731e376f4"
+    },
+    {
+      "path": "models/gaze_net/v1_deployment_reports/reports/model_comparison.csv",
+      "size_bytes": 290,
+      "sha256": "bfd96862972cb7607c256da0da7e599d1207aae7f1fbb6c8cccbef68ffa4d80f"
+    },
+    {
+      "path": "models/gaze_net/v1_deployment_reports/reports/onnx_parity_report.json",
+      "size_bytes": 713,
+      "sha256": "3988344d66a328638892f5172a05886bc802aae1fd84b9e1aea1277952cf9a31"
+    },
+    {
+      "path": "models/gaze_net/v1_deployment_reports/reports/preprocessing_stats.json",
+      "size_bytes": 1650,
+      "sha256": "ee2eb148a935a3beb97e60d89dc8ab5d5cc2d5f2f6884da2eb182ec52672a735"
+    },
+    {
+      "path": "notebooks/ARGUS_GazeNet_Colab_Complete.ipynb",
+      "size_bytes": 24125,
+      "sha256": "7c578305ac54c5d2ac5f2022c587ce976f6b55455c79d6bebaf37743c6c497bb"
+    },
+    {
+      "path": "notebooks/ARGUS_GazeNet_Training.ipynb",
+      "size_bytes": 6068,
+      "sha256": "4c2ebf4718dfa4ef709dad748f96b2bfec4f8076ea1f1ee3eb407e2e7fbfa0cc"
+    },
+    {
+      "path": "notebooks/ARGUS_GazeNet_V3_Research.ipynb",
+      "size_bytes": 1705,
+      "sha256": "53e5fb76c9067e5342d2c5c25da7d8e16ffa6edb75f316f3e713589ed9ba5c6f"
+    },
+    {
+      "path": "reports/ARGUS_REACH_AUTONOMOUS_DEVELOPMENT_SESSION_REPORT.md",
+      "size_bytes": 7697,
+      "sha256": "523f3634edf90837300fffac520138a37986e01d2986c5a2438d50cfad6b741f"
+    },
+    {
+      "path": "reports/ARGUS_REACH_MASTER_VALIDATION_REPORT.md",
+      "size_bytes": 1823,
+      "sha256": "15681b2a45ee9191f733f9eb21a71d76de3e01aa84c1f822e03c00c1d683f800"
+    },
+    {
+      "path": "reports/ARGUS_REACH_PERFORMANCE_REPORT.md",
+      "size_bytes": 1702,
+      "sha256": "bb549ab83e999112ca71fd7063274f41ac049a4aef47d4c8479322f9e537b0e8"
+    },
+    {
+      "path": "reports/ARGUS_REACH_REMAINING_WORK.md",
+      "size_bytes": 2285,
+      "sha256": "19849839545e45137649746daf89e57324e654a9f1a03c292c296242f1beae4e"
+    },
+    {
+      "path": "reports/CODEX_TAKEOVER_AUDIT.md",
+      "size_bytes": 4244,
+      "sha256": "a85899518189f525086fd01e173e827455fac2147712fb0376601df5ddf0b625"
+    },
+    {
+      "path": "reports/INTEL_DEMO_READINESS_REPORT.md",
+      "size_bytes": 1491,
+      "sha256": "4cee3ea5ddcd2785ddfbcd4f32e73e26c22ae0c41d865a6505f8e02e1be85407"
+    },
+    {
+      "path": "reports/INTEL_DEMO_TEST_RESULTS.md",
+      "size_bytes": 2362,
+      "sha256": "2b8e11408939041385c84decc2304d914257862cea3bea833d5926263f0c9a9d"
+    },
+    {
+      "path": "reports/P11_MODEL_RESEARCH_REPORT.md",
+      "size_bytes": 4893,
+      "sha256": "f945c0f0199ed3de180dbb8ada707e8db9fa25aac08eaf412f99b1a023fac6ad"
+    },
+    {
+      "path": "reports/P11_PERFORMANCE_BENCHMARK.json",
+      "size_bytes": 10153,
+      "sha256": "06abbc987cb2b262af3629b80b06f7f98fb0f5ad41afd1f2364dbff9d7d7b681"
+    },
+    {
+      "path": "reports/P11_SOFTWARE_VALIDATION_REPORT.md",
+      "size_bytes": 2446,
+      "sha256": "0154ffd7eee663afb9c6c6fd6aa6e0d315c3295d6d6b66104203c622255d966d"
+    },
+    {
+      "path": "reports/P12_1_BACKEND_BENCHMARK.json",
+      "size_bytes": 7316,
+      "sha256": "223ec4caa8d3c249e10a23d0c2f9f4a26aa6d58b1475b9401e4599cffba4b9e0"
+    },
+    {
+      "path": "reports/P12_1_DEPLOYMENT_INTEGRATION_REPORT.md",
+      "size_bytes": 10986,
+      "sha256": "92ed0ef2b8bfe6e152f22762fb0dc55114a40e05a7e6941a5d50fc765657a943"
+    },
+    {
+      "path": "reports/P12_1_GENUINE_PARITY_REPORT.json",
+      "size_bytes": 1363,
+      "sha256": "e8023ab0ea8d7720af64fadbc6ec954d94628e2e23657a7cc3a5bfe81b0b7ff3"
+    },
+    {
+      "path": "reports/P12_MODEL_INTEGRATION_REPORT.json",
+      "size_bytes": 4171,
+      "sha256": "4566ec8f30773b9d6a10c2bff6ad73a2cedaa17d71b4cba78d199ca85c500be1"
+    },
+    {
+      "path": "reports/P12_PERFORMANCE_BENCHMARK.json",
+      "size_bytes": 7548,
+      "sha256": "9442ee8c19eca468dd9693fa1850df852fd02471c612d97ebe16e691d3794792"
+    },
+    {
+      "path": "reports/P12_RUNTIME_REGRESSION_REPORT.md",
+      "size_bytes": 5063,
+      "sha256": "762f93954107907e603382c59ce28bc6e0656a305d0f0b3b20115f0dc63f4327"
+    },
+    {
+      "path": "reports/P12_SOFTWARE_VALIDATION_REPORT.md",
+      "size_bytes": 4051,
+      "sha256": "18f3fd93d53a9e3cb26699d5d40538c472bcb616cf8006257d5be4dd77716d8e"
+    },
+    {
+      "path": "reports/P13_1_PERSONALIZED_AI_REPORT.md",
+      "size_bytes": 11433,
+      "sha256": "84ec876470901bbe57e72a290792f600d0b97b4ea53e05af132ba51760c96acb"
+    },
+    {
+      "path": "reports/P13_1_QUANT_AND_MLP_BENCHMARK.json",
+      "size_bytes": 23006,
+      "sha256": "f57307c192c126fe25eca92ab704acecedcca89e117772148f3d55b988512d8c"
+    },
+    {
+      "path": "reports/P13_CALIBRATION_COMPARISON.json",
+      "size_bytes": 7628,
+      "sha256": "c4015eafddb4560c849189d5521865476da87631b1321352839f5bafca92549d"
+    },
+    {
+      "path": "reports/P13_CURSOR_FILTER_BENCHMARK.json",
+      "size_bytes": 3897,
+      "sha256": "99d14a5a41166a99577cac445461ddda989c679498d0873883cf6f29a3d610d4"
+    },
+    {
+      "path": "reports/P13_HAND_SIMULATOR_VALIDATION.json",
+      "size_bytes": 4535,
+      "sha256": "a15c3a083df6b568aa6b7dc706fea3f016da35826a7c2110a97b6047ac1a85b7"
+    },
+    {
+      "path": "reports/P13_MODEL_RESEARCH_REPORT.md",
+      "size_bytes": 4615,
+      "sha256": "414b59b2114a2b5434328e55be36679a5e569bf09c16951f15a46e9b67c38fa7"
+    },
+    {
+      "path": "reports/P13_PIPELINE_BENCHMARK.json",
+      "size_bytes": 6720,
+      "sha256": "2c53d5b60c32c2845d93f7b0ccb7a6993b52b3116b1cb906e7ac083ee0c7c8b8"
+    },
+    {
+      "path": "reports/P13_SCREEN_TARGET_EVALUATION.json",
+      "size_bytes": 5118,
+      "sha256": "2e62c060d7aaf6c38b47c9227ffdfede87f6e1e9795e09224a353a46e4063426"
+    },
+    {
+      "path": "reports/P13_SOFTWARE_VALIDATION_REPORT.md",
+      "size_bytes": 7673,
+      "sha256": "72ab5fed2e56e0f4e3ba64e91008b2661290194ec6d53c70e8068e7b356bbaaf"
+    },
+    {
+      "path": "reports/P13_VERTICAL_GAZE_ROOT_CAUSE.md",
+      "size_bytes": 6481,
+      "sha256": "454741addaf38793fd8ced1f9e03feaa90fb6e36cbba7258d351bf824d15517b"
+    },
+    {
+      "path": "reports/P14_1_AI_PERFORMANCE_REPORT.md",
+      "size_bytes": 4073,
+      "sha256": "aa9e2be87e7b44a0038100ff6635be6ed04efe2d54bce99a8380984509c5f5b7"
+    },
+    {
+      "path": "reports/P14_1_BUG_FIX_REPORT.md",
+      "size_bytes": 4475,
+      "sha256": "37c5078907e19d0c8630001b3a26463850d7ccc1afed73bd96f1c9ed3853421d"
+    },
+    {
+      "path": "reports/P14_1_LIVE_TESTING_GUIDE.md",
+      "size_bytes": 3279,
+      "sha256": "399bdac6a2ddac5f866b57023b03f4d063ab05cbc702a43faf56d8fb1f1caae1"
+    },
+    {
+      "path": "reports/P14_1_SYSTEM_VALIDATION_REPORT.md",
+      "size_bytes": 4117,
+      "sha256": "4f7e181d90323a7686054d16af0a6b2afaa0741ac337dc6abf8c7344fa79a594"
+    },
+    {
+      "path": "reports/P14_CAMERA_QUALITY_REPORT.json",
+      "size_bytes": 6223,
+      "sha256": "6b8de716f6d423c94aed741235eaa68f3818daea9ce74f4e3476802bc696cbc1"
+    },
+    {
+      "path": "reports/P14_HAND_RECOGNITION_REPORT.json",
+      "size_bytes": 4260,
+      "sha256": "c29b015217089b7692bc25ca0b44b4be7b87fb770261a7fbf0b0ac75e27a764e"
+    },
+    {
+      "path": "reports/P14_MODEL_PERFORMANCE_REPORT.md",
+      "size_bytes": 7270,
+      "sha256": "9d4581b3c27cc30abf484fc1e94f8a5086740618a115b902eb55943c2b6955d9"
+    },
+    {
+      "path": "reports/P14_PERSONALIZED_CALIBRATION_REPORT.json",
+      "size_bytes": 11687,
+      "sha256": "9b00aca21b10f6e4861545499f26d5a7d39fef03bf52f6d0f6e251e550bdae51"
+    },
+    {
+      "path": "reports/P14_PI_DEPLOYMENT_REPORT.md",
+      "size_bytes": 5278,
+      "sha256": "58dd55c1ead200592f2e238da0f202a4344e6a8309653edc2377fa5039281516"
+    },
+    {
+      "path": "reports/P14_VERTICAL_GAZE_ROOT_CAUSE.md",
+      "size_bytes": 7738,
+      "sha256": "c0c2d3d63a7dfa778edf3872451b7f4074a9a0ea42baf8e55b9e04f8a55ad0f1"
+    },
+    {
+      "path": "reports/P15_ASSIST_IMPLEMENTATION_REPORT.md",
+      "size_bytes": 3090,
+      "sha256": "8bb8d394c920aa08b8e8ef90683b97fda5005aa2259d0cbbcbba80db75f879cb"
+    },
+    {
+      "path": "reports/P15_CARE_VALIDATION_REPORT.md",
+      "size_bytes": 2810,
+      "sha256": "d69d49e0c2906982c1b53c1444fd141cd8b2b691cf6ef70f43cc78ba7e487bf0"
+    },
+    {
+      "path": "reports/P15_RECOVERY_AND_BASELINE_REPORT.md",
+      "size_bytes": 6390,
+      "sha256": "dfd2548d05c6a1e0e9f7656ce41a8f9092cd5d043e3fb13c286623983fc4dbcb"
+    },
+    {
+      "path": "reports/P16_GAZE_CALIBRATION_BENCHMARK.md",
+      "size_bytes": 2272,
+      "sha256": "0dd939eb038db185b295f3e78acb5bc53aef06aff66d9edbe6280efac5fdefec"
+    },
+    {
+      "path": "reports/P16_GAZE_RESEARCH_REPORT.md",
+      "size_bytes": 2539,
+      "sha256": "5bd476e672ec6c48b58fcafecca0a20e9053a37b65b39c52d38dc65c658ced05"
+    },
+    {
+      "path": "reports/P16_HAND_DATASET_AUDIT.md",
+      "size_bytes": 2408,
+      "sha256": "c8c96c5abb2746271f47abb1dd5031dbe5bc4e490881d2b7845725cb844c75d7"
+    },
+    {
+      "path": "reports/P16_HAND_MODEL_COMPARISON.md",
+      "size_bytes": 2013,
+      "sha256": "28664b876e80018e6b6f4e2649d9ca9ec92d96ef1a3c9a9f469e14581c484139"
+    },
+    {
+      "path": "reports/P16_TEMPORAL_SAFETY_VALIDATION.md",
+      "size_bytes": 1894,
+      "sha256": "5fba8dc6e2cb5fb53c95fab1e546508086a1d311c84b9cfd79ef2d7fd2b0c690"
+    },
+    {
+      "path": "reports/P17_DATASET_AND_LICENSE_AUDIT.md",
+      "size_bytes": 1956,
+      "sha256": "50fe568f7db1a01d3c1ff715c21233f756b7aaf2fd2b29e38456d3d67230a2a7"
+    },
+    {
+      "path": "reports/P17_FALL_DETECTION_VALIDATION.md",
+      "size_bytes": 970,
+      "sha256": "2972f6e37fd6af33795df6c1c659ceb0a029ec0b67892481b6f890d30391ba2d"
+    },
+    {
+      "path": "reports/P17_MOTION_ANALYSIS_LIMITATIONS.md",
+      "size_bytes": 1024,
+      "sha256": "827de5ba2193511a5a459702e57127297d55c8c313186721c536a35aca602a85"
+    },
+    {
+      "path": "reports/P17_SAFETY_MONITORING_RESEARCH.md",
+      "size_bytes": 2050,
+      "sha256": "b418717c11f860c77fee405b582faee3287946f0e5a8dcc8542862f7c3d67395"
+    },
+    {
+      "path": "reports/P17_SAFETY_SUPERVISOR_TESTS.md",
+      "size_bytes": 1538,
+      "sha256": "f5f55787394e35a1771d559fc2180943a908faa9ca64242d8843831121b932ba"
+    },
+    {
+      "path": "reports/P18_COMPANION_EVENT_VALIDATION.md",
+      "size_bytes": 1181,
+      "sha256": "bbd4c32e8723177bbe5d4733bb0dafc615c667ef8360be269245ace1e0d627e3"
+    },
+    {
+      "path": "reports/P18_COMPANION_IMPLEMENTATION_REPORT.md",
+      "size_bytes": 1653,
+      "sha256": "94bcd6c56d16361a9be98ff1d13a087b36d81f9b3961ec5fefea8207888cecfb"
+    },
+    {
+      "path": "reports/P19_DEPLOYMENT_PACKAGE_AUDIT.md",
+      "size_bytes": 1260,
+      "sha256": "d36ff23c1da941da3b8e3ee56a971e661bf7823c30c70f37bb570436b05ce4cb"
+    },
+    {
+      "path": "reports/P19_EDGE_OPTIMIZATION_REPORT.md",
+      "size_bytes": 1310,
+      "sha256": "4bbbc6762ec6d00be07d859ba69df89fbd5a3c28abc607ec4ea2eb5204c8091b"
+    },
+    {
+      "path": "reports/P19_ESP32_PROTOCOL_VALIDATION.md",
+      "size_bytes": 1362,
+      "sha256": "7c86f74a7cc175074ef6e4239b138a8bccc1a42cf3eac316423dc4509a60dcbf"
+    },
+    {
+      "path": "reports/P19_MQTT_VALIDATION.md",
+      "size_bytes": 1564,
+      "sha256": "3cb5d8bef725bba42ec81f102165ec48a6a7a2f0f681d9269e1e93be6ac234af"
+    },
+    {
+      "path": "reports/P21_1_COMPANION_INTEGRATION_REPORT.md",
+      "size_bytes": 2406,
+      "sha256": "d7d3c622db43bde34422b44b08d5a63a99e416a253c07d4d367223fcd4ce2d29"
+    },
+    {
+      "path": "reports/P21_1_GAZE_SELECTION_VALIDATION.md",
+      "size_bytes": 3198,
+      "sha256": "c9dcacf8c07429aa182e2b8d20e48657a4bd83198bde860e0c4a3be52f9918c2"
+    },
+    {
+      "path": "reports/P21_1_LIVE_BUG_FIX_REPORT.md",
+      "size_bytes": 4282,
+      "sha256": "25b71e4eaa23075350d134beb603087ec42e9a3f9db03b23e741808e79edf13c"
+    },
+    {
+      "path": "reports/P21_AI_PERFORMANCE_REPORT.md",
+      "size_bytes": 2830,
+      "sha256": "ed9dceb6e6a2cd5c40c461cbf8a9a0f48ee425e3b8beab2f9a9fbf64cff792e6"
+    },
+    {
+      "path": "reports/P21_DEPLOYMENT_READINESS_REPORT.md",
+      "size_bytes": 2831,
+      "sha256": "7c68a4e9eb294922ec0b200dfdc62c7e3cfcfc50958a14b4ea8000bd20a7efd5"
+    },
+    {
+      "path": "reports/P21_INDEPENDENT_IMPLEMENTATION_AUDIT.md",
+      "size_bytes": 6342,
+      "sha256": "390bc018ffe43d40e0968a399c1c5754038aa48a6ca2e4f9440d5dc428c4930e"
+    },
+    {
+      "path": "reports/P21_IOT_SECURITY_VALIDATION.md",
+      "size_bytes": 2908,
+      "sha256": "f93f11a2f4b14eb54b899f2eb20b34e0baaa77d853af5005b5786fe4666064eb"
+    },
+    {
+      "path": "reports/P21_REALTIME_ENDURANCE_REPORT.md",
+      "size_bytes": 3292,
+      "sha256": "8aa9adb92c2e8995a9a04b1fa53d92635a4cc269dd396b5fcb59fb71814e4b79"
+    },
+    {
+      "path": "reports/P21_REGRESSION_VALIDATION.md",
+      "size_bytes": 3269,
+      "sha256": "8e6279254356bf1c02bd64789233c44bd587c3fbbe8e2601246f27bc811df6e5"
+    },
+    {
+      "path": "reports/P22_ARM64_DEPENDENCY_REPORT.md",
+      "size_bytes": 2649,
+      "sha256": "cc9f87c5f7a5ed168c4222087d6498d3ada034a47e3cb90edcbb0f981afebebd"
+    },
+    {
+      "path": "reports/P22_CLEAN_RELEASE_VALIDATION.md",
+      "size_bytes": 2569,
+      "sha256": "710523de306738eec47234462586b4e7a048a3453b65dad1a22182491d1ded91"
+    },
+    {
+      "path": "reports/P22_GITHUB_RELEASE_READINESS_REPORT.md",
+      "size_bytes": 2498,
+      "sha256": "b83434d26bbeb1f6b104bdc1893a9e55d743dfae7d3b024256b5bb0c429ef063"
+    },
+    {
+      "path": "reports/P22_PRE_RELEASE_AUDIT.md",
+      "size_bytes": 3307,
+      "sha256": "ff498206ac8f7493c41d3affbb7cb2345a52a6354b80ba6e138f072ec1a5ccae"
+    },
+    {
+      "path": "reports/P22_PUBLIC_DATA_CLASSIFICATION.md",
+      "size_bytes": 3421,
+      "sha256": "5ae20d48981c2b8a0b4ed44e157c70217476721c230f30b801fb600dec196193"
+    },
+    {
+      "path": "reports/P22_RELEASE_MANIFEST.json",
+      "size_bytes": 68920,
+      "sha256": "2765c5cd2efbd9bce5a2cc6c51ab0efe56f05270a0cb96191b24a5ddf26c76d2"
+    },
+    {
+      "path": "reports/camera_benchmark.json",
+      "size_bytes": 1938,
+      "sha256": "ba8aeb5d22048cc0ffb5a417dedb2b62b6074b1e77a4bcac114d8ef038fabb17"
+    },
+    {
+      "path": "reports/camera_v4l2_tuning.json",
+      "size_bytes": 7728,
+      "sha256": "6c6b35ee26baac380fc7cd0543657b7d1f6d2a8da5c745a168e2ea198bd11ece"
+    },
+    {
+      "path": "reports/eye_gaze_deterministic_check.json",
+      "size_bytes": 448,
+      "sha256": "e4a42247adfc213f603eb7e155f376bc3fd76638579c9ae16e4b324673ce5990"
+    },
+    {
+      "path": "reports/gazenet_cpu_experiment_2250.json",
+      "size_bytes": 4457,
+      "sha256": "e8bef71d9b14a7d190ba2ebb9536c432ae074e5b57f4e3345911b29871c9c463"
+    },
+    {
+      "path": "reports/gazenet_smoke_test.json",
+      "size_bytes": 1678,
+      "sha256": "65b2b1e1fea804bd5f9212bc6c1a6de0bb1f7489c02d923aa4ecedd66fe9d22a"
+    },
+    {
+      "path": "reports/gazenet_staged_cpu_report.json",
+      "size_bytes": 4864,
+      "sha256": "2fabcdff67c303d6947f6d4fe7fbda57bb273969f51c18ce0f5801b4c38d289c"
+    },
+    {
+      "path": "reports/gazenet_v3_bounded_comparison.json",
+      "size_bytes": 3273,
+      "sha256": "672bf97dba16ca028c7f509e889052bb7e32fa1555cf5afc356a07c720b4c7d0"
+    },
+    {
+      "path": "reports/hand_landmark_benchmark.json",
+      "size_bytes": 9342,
+      "sha256": "8c90619cf8b63bae45ac937c11282fe2070f857dff21e4a73ef44f3a9edc9fef"
+    },
+    {
+      "path": "reports/hand_p10_baseline_comparison.json",
+      "size_bytes": 1495,
+      "sha256": "65f27d3bfcf4b5e0cbe06925eff28fba3015cbc3e43da1cbfe2a1c5fd77b2466"
+    },
+    {
+      "path": "reports/hand_v2_final_evaluation.json",
+      "size_bytes": 6426,
+      "sha256": "a02fc6c155fa7fd6c2fb0c5f1164ce02fe587c8238bffa61f5d2eba5b341e5b9"
+    },
+    {
+      "path": "reports/hand_v3_dev_experiment.json",
+      "size_bytes": 10836,
+      "sha256": "c6602757d2500ad109923bcb4e6557d6fe9bdf656ab5e872ea4942af88e09e78"
+    },
+    {
+      "path": "reports/integrated_deterministic_benchmark.json",
+      "size_bytes": 1244,
+      "sha256": "16e58f6e0e50e774e0da2f043da700c0f5b2de9541433aa2caa67fa906b9e92f"
+    },
+    {
+      "path": "reports/motion_v4_evaluation.json",
+      "size_bytes": 1752,
+      "sha256": "7319adb1197337033fb322c012b3f7630a9985e61157ab65c71ce66a4ac72176"
+    },
+    {
+      "path": "reports/mpiifacegaze_pilot_stats.json",
+      "size_bytes": 1585,
+      "sha256": "b153f9a1266d53ad026d4535e4b401f8c6a728107393340482f37220e9de74f0"
+    },
+    {
+      "path": "reports/multimodal_deterministic_check.json",
+      "size_bytes": 3508,
+      "sha256": "ef94919e499fe94c6103b532c2a61c2b3eb80d4903b94e4b7e603adc9ec73d46"
+    },
+    {
+      "path": "reports/pi_runtime_diagnostic_laptop.json",
+      "size_bytes": 2032,
+      "sha256": "228515bcf20e9b5bca9d30ef59776ba66a60333de3bf9292804f6ddb83383dc1"
+    },
+    {
+      "path": "reports/pi_runtime_laptop_benchmark.json",
+      "size_bytes": 1334,
+      "sha256": "771ed36338cf0ad2bf07cdcde41dc7b9ac1e911010eadeb8756eb312a0fad436"
+    },
+    {
+      "path": "reports/synthetic_p7_validation_report.json",
+      "size_bytes": 523,
+      "sha256": "8f17315b603c0d44adfd6c8994730ec38a37d97b881dfc37c8df3ae0f8f2c601"
+    },
+    {
+      "path": "requirements.txt",
+      "size_bytes": 360,
+      "sha256": "09030a952f60181a45e4092fb75298a5162fc986166ecf6af2e9be817d455c00"
+    },
+    {
+      "path": "requirements_colab.txt",
+      "size_bytes": 145,
+      "sha256": "03631e1a0cef49dfb128a7323c6652671ee5fc4673691e4f3e699b69a2a58cb8"
+    },
+    {
+      "path": "requirements_pi.txt",
+      "size_bytes": 927,
+      "sha256": "76751305322147e59302ff75d119ae54a53d440e7d09360df47899693edc2c9c"
+    },
+    {
+      "path": "scripts/argus_launcher.py",
+      "size_bytes": 9432,
+      "sha256": "070a6b33788569ed7bbb90fa377200bbe97268b0235b2638a5d3bc80682d54f1"
+    },
+    {
+      "path": "scripts/benchmark_camera.py",
+      "size_bytes": 15139,
+      "sha256": "55131799e9a1d70c0f7cf45511e008ee63fe577885b88a51002889198c26cc81"
+    },
+    {
+      "path": "scripts/benchmark_eye_gaze.py",
+      "size_bytes": 13796,
+      "sha256": "9e28ec8555000bcaf18b9d17de3c08eb9b337af002435900aba4d7de7280d8cd"
+    },
+    {
+      "path": "scripts/benchmark_hand_landmarks.py",
+      "size_bytes": 24666,
+      "sha256": "20676987d191b8d2cef3dbc7ddb6f20f05b6c4fa1a9a4c232a672dbd7d1b39b1"
+    },
+    {
+      "path": "scripts/benchmark_integrated_runtime.py",
+      "size_bytes": 11019,
+      "sha256": "3d41c4ababf8a2982f15ff65948e34c6e74e056ab739111adf8b38f131afb321"
+    },
+    {
+      "path": "scripts/benchmark_multimodal.py",
+      "size_bytes": 19641,
+      "sha256": "f85f89e3f188863d221a9ddf0e6145027d3c2d485a0dc4dadb44d6cb0003e990"
+    },
+    {
+      "path": "scripts/benchmark_p12_1_backends.py",
+      "size_bytes": 11869,
+      "sha256": "6b4df8e7d76bcefb4f069d1bbd87ecdc8c3d8d6e086224bb8e0c1505c86bc420"
+    },
+    {
+      "path": "scripts/benchmark_p13_pipelines.py",
+      "size_bytes": 5527,
+      "sha256": "99b9d973aad6eda98a88a50914e84695be7181ea4d312c4b4f377d6f53d1b3a9"
+    },
+    {
+      "path": "scripts/benchmark_p13_temporal.py",
+      "size_bytes": 2778,
+      "sha256": "920f9f7f3e1f8ac04a164f596d624d77d07153d12dcf10d827d6aaf0ffcc76ba"
+    },
+    {
+      "path": "scripts/benchmark_p21_ai.py",
+      "size_bytes": 8442,
+      "sha256": "61af5d424a5b50579a8e6cb64f9f327188a9462b9697d30efb9d7b4691f73eaf"
+    },
+    {
+      "path": "scripts/benchmark_pi_performance.py",
+      "size_bytes": 11223,
+      "sha256": "3eb305ded2ddba68264bd1af611511d6b8839b0852dde0ee00fa588876405d74"
+    },
+    {
+      "path": "scripts/build_colab_package.py",
+      "size_bytes": 3739,
+      "sha256": "3d8e640aa882b3c72bd86adc49d0c33ae03975db5345bf96da4a1f38460a2cf7"
+    },
+    {
+      "path": "scripts/build_colab_v3_package.py",
+      "size_bytes": 3080,
+      "sha256": "a887da688e2bec85ce503f3fc4d92a41077910e94ecfd0f107906bdee28e61fe"
+    },
+    {
+      "path": "scripts/build_colab_v4_package.py",
+      "size_bytes": 21876,
+      "sha256": "98e1e2c765a1a09af6f304170bd9930fc22a261a0d65ffbd5baa2b9a08dad58f"
+    },
+    {
+      "path": "scripts/collect_hand_dataset.py",
+      "size_bytes": 21203,
+      "sha256": "929245969611404c232e5d41b9f4fbd068e27370673f4a536c9421860755053b"
+    },
+    {
+      "path": "scripts/collect_personalized_gaze.py",
+      "size_bytes": 11161,
+      "sha256": "fcf4411a689cb0e86cc607ac4322de0b4ee413d1c5891b58beed66753e3fea8c"
+    },
+    {
+      "path": "scripts/diagnose_pi_runtime.py",
+      "size_bytes": 12855,
+      "sha256": "2f889b520f28389b35fe7be6159975c10563d63b9ba21ba5b182654229fcc01f"
+    },
+    {
+      "path": "scripts/download_mobilegaze_weights.py",
+      "size_bytes": 1418,
+      "sha256": "10ddac0eb01cce4fb1a9cbaa5798b379a68ac3bb4e57c0cc986d8f296fb37e1f"
+    },
+    {
+      "path": "scripts/evaluate_gazenet.py",
+      "size_bytes": 2414,
+      "sha256": "854f2daf9207f09f3231067dd22ccaf2919dd273636b36d7ae086b58fb63e104"
+    },
+    {
+      "path": "scripts/evaluate_gazenet_v3_bounded.py",
+      "size_bytes": 8578,
+      "sha256": "e9fa742addeb34dfef33ca0085c2151b81767368286250c8f7d00f7f31b55b7c"
+    },
+    {
+      "path": "scripts/evaluate_hand_baselines.py",
+      "size_bytes": 4791,
+      "sha256": "2085a6db5272c314cf2fc404aaa1668f7ff162993809c28260447ee29242ed47"
+    },
+    {
+      "path": "scripts/evaluate_hand_model.py",
+      "size_bytes": 1863,
+      "sha256": "32a688d4c5153b01b2d9674a76c92c711d14909e8a7a1b6cb6282d1ad71635a5"
+    },
+    {
+      "path": "scripts/evaluate_motion_v4.py",
+      "size_bytes": 7702,
+      "sha256": "55acacf81dcfffc4562a3bbb3b33f2512fc349d7d1ae03ebd544f13e078bfb7a"
+    },
+    {
+      "path": "scripts/evaluate_p13_1_quant_and_mlp.py",
+      "size_bytes": 10530,
+      "sha256": "67546fc1a0dd0d6b1e97b95028a8a118f189794cafd67851578342c47781dc0b"
+    },
+    {
+      "path": "scripts/evaluate_p13_hand_simulator.py",
+      "size_bytes": 9319,
+      "sha256": "92d358ba15f386970ddeff7c42a1c24c4691ffec3287d3296d159518e684b09b"
+    },
+    {
+      "path": "scripts/evaluate_p13_screen_methods.py",
+      "size_bytes": 13864,
+      "sha256": "fa3bc94e240f166198489a455501814a1bdfca8c420bbaf053f74b9f5f5cce0a"
+    },
+    {
+      "path": "scripts/generate_p14_reports.py",
+      "size_bytes": 18284,
+      "sha256": "49e3339d42af89a855b44551d6be8db0bcbd4012df1c71caf447484e4ab79dc0"
+    },
+    {
+      "path": "scripts/inspect_hand_dataset.py",
+      "size_bytes": 4358,
+      "sha256": "5a094d23e33de5be0d654c738202837a33994bbedc03813e6d396df7912d1bde"
+    },
+    {
+      "path": "scripts/install_desktop_launcher.py",
+      "size_bytes": 2068,
+      "sha256": "cbd8eba32d51e919b492c247e2c035a575aef41ccdc7bc0f9940b0a0ad623799"
+    },
+    {
+      "path": "scripts/install_raspberry_pi.sh",
+      "size_bytes": 7255,
+      "sha256": "10564b7a632f58365f92d225ac6e9e33837b9337f5234c5fa344265e60ab6db4"
+    },
+    {
+      "path": "scripts/intel_demo_checks.py",
+      "size_bytes": 5841,
+      "sha256": "5e1efd508efa86e597f0c7c65d5b056d5e410c3710f9caf94f6fd4e0d4a050ef"
+    },
+    {
+      "path": "scripts/launch_argus.sh",
+      "size_bytes": 6118,
+      "sha256": "01bd9867f8abfbdc7aee8fe705249435ab9783098a155fc02956c605b41b4baa"
+    },
+    {
+      "path": "scripts/launch_intel_demo.sh",
+      "size_bytes": 4443,
+      "sha256": "91965a3c6cb9838515c3f91c551183baa3b3c79ed18293535628e89f35fc0b38"
+    },
+    {
+      "path": "scripts/package_pi_deployment.py",
+      "size_bytes": 6613,
+      "sha256": "d9ad50ee81198014f386b17fc56b66e6bd59bb30942270ec6c45b9c5a214f90a"
+    },
+    {
+      "path": "scripts/prepare_hand_dataset.py",
+      "size_bytes": 1912,
+      "sha256": "5de4d8e8d8f1261f4f83a1eb94d5a78ed7c50e94d1bca7c5901a07d417a9fd2f"
+    },
+    {
+      "path": "scripts/preprocess_mpiifacegaze.py",
+      "size_bytes": 1700,
+      "sha256": "84d67fd453df662776d30d80a01a326360018f9ec8b7b5a082cca17fd16cff6b"
+    },
+    {
+      "path": "scripts/replay_gaze_pipeline_p13.py",
+      "size_bytes": 5941,
+      "sha256": "2c4f31eb70f989e1865857d7d163c3493a2d457c655ed4ab5bdd6cd47fcc9780"
+    },
+    {
+      "path": "scripts/run_argus.py",
+      "size_bytes": 84785,
+      "sha256": "3aa99e9848f7da42c70988d8155f039be169149865d0824834a53db34f66f31d"
+    },
+    {
+      "path": "scripts/run_argus_launcher.py",
+      "size_bytes": 16531,
+      "sha256": "558fea8755ebd54839531cbb7b4c5a0c9f67d8699b4e87e85654e59c866f1364"
+    },
+    {
+      "path": "scripts/run_companion.py",
+      "size_bytes": 7554,
+      "sha256": "b3080ae5f4b5cba688b6ec46bd5ae51328c84ee9adad1e300bcf8138cc15c0c2"
+    },
+    {
+      "path": "scripts/run_dashboard.py",
+      "size_bytes": 4489,
+      "sha256": "9f5770b7fb0bd01e2a93c5b5670aa7b2e2b1570cea0f90f9778d606905f135ac"
+    },
+    {
+      "path": "scripts/run_eye_diagnostic.py",
+      "size_bytes": 48710,
+      "sha256": "2e5aa87e8805e939c4fc03d5127a1c07dddbc5a259b841c3d465b207bc76d460"
+    },
+    {
+      "path": "scripts/run_gaze_cursor.py",
+      "size_bytes": 16415,
+      "sha256": "6b8a58164241463e85a7354fa0f391943ac29f4860ec2b44652c3d86df618d42"
+    },
+    {
+      "path": "scripts/run_gazenet_cpu_experiment.py",
+      "size_bytes": 8864,
+      "sha256": "d4046158d4965e0b80d2296e5746a4358826a6e02632759932f9b9ea96083631"
+    },
+    {
+      "path": "scripts/run_gazenet_staged_cpu.py",
+      "size_bytes": 9984,
+      "sha256": "54574b919f1df00d4efa46be9ccb060063729a933e3cbf37fc4e70d8d3ccbe4a"
+    },
+    {
+      "path": "scripts/run_hand_recognition.py",
+      "size_bytes": 8068,
+      "sha256": "409abc6758c5ecf4adbbf7a1636051ac516fd652d822e27a535905b1f7041e75"
+    },
+    {
+      "path": "scripts/run_hand_simulator_live.py",
+      "size_bytes": 19180,
+      "sha256": "249d8c7e65df09e8c99edc8a1283f09a8fb8e338299615a9ee902ee62021d48b"
+    },
+    {
+      "path": "scripts/run_multimodal.py",
+      "size_bytes": 14256,
+      "sha256": "2cca4c3d23e3cbed0acbbcc1b770620a32275e6f82a3c673ca2a16f11481b252"
+    },
+    {
+      "path": "scripts/run_p11_benchmark_and_qa.py",
+      "size_bytes": 8866,
+      "sha256": "1f173fbf5ba8d08d9a150c5845707b57484556332ee298bfa79aadf6c0d9c5a9"
+    },
+    {
+      "path": "scripts/run_p12_benchmark_and_qa.py",
+      "size_bytes": 4415,
+      "sha256": "d5af18d9510f4663845c9ce26c8c624f6e3737e087c9024f95e8986028d8138c"
+    },
+    {
+      "path": "scripts/run_p16_benchmarks.py",
+      "size_bytes": 7221,
+      "sha256": "324681c5eeb314c2c48b6354837cec0efcdeda351c7a87d1b1141c5c72d76974"
+    },
+    {
+      "path": "scripts/run_p19_edge_benchmark.py",
+      "size_bytes": 2884,
+      "sha256": "55ff08c1d21f4962e601975e5d22174a1d896438805895c7ba0c51969259926b"
+    },
+    {
+      "path": "scripts/run_p20_platform.py",
+      "size_bytes": 14569,
+      "sha256": "7f24d2427ac08389a9dbec76b7bab39d2ef5f0c935a3231e1eb6dc4dca748ea4"
+    },
+    {
+      "path": "scripts/run_patient_ui.py",
+      "size_bytes": 16630,
+      "sha256": "6df28ea60f87fb47d74b8808efbe5d03f6bcdbc3f877f6f2c4d550137288c601"
+    },
+    {
+      "path": "scripts/run_pi_deployment.py",
+      "size_bytes": 9444,
+      "sha256": "ab237815477f161e1dfad00c0ed3004d88ec8177eb0723fcaa2badefd39e6b3c"
+    },
+    {
+      "path": "scripts/run_realtime_endurance_test.py",
+      "size_bytes": 22124,
+      "sha256": "32e6266a3e53c5a9180a9eb919eb0f1b1a7112fed87742dc1257f82510d73267"
+    },
+    {
+      "path": "scripts/run_simulator.py",
+      "size_bytes": 26385,
+      "sha256": "77ecef198c0ec87e44f41dd94402222e0a3f85979a2c4ef7db4d2fd38d5b35d4"
+    },
+    {
+      "path": "scripts/run_watch_replay.py",
+      "size_bytes": 7840,
+      "sha256": "deb26539e51e4154d960d32de527ac708ca91aff4ec67b90548fa46e2527efae"
+    },
+    {
+      "path": "scripts/setup_models.py",
+      "size_bytes": 14027,
+      "sha256": "4b11980329fe092367e05bcff3a811bef52d870f15ebd1d369d70bd0884e5c40"
+    },
+    {
+      "path": "scripts/simulate_iot_client.py",
+      "size_bytes": 4161,
+      "sha256": "5c03dfda826cccac6339ed13d23e18d003204d5bca708d82be11ab5e0923939e"
+    },
+    {
+      "path": "scripts/stage_public_release.py",
+      "size_bytes": 5776,
+      "sha256": "711b1de9f80bd3d0a5b1983e098a4cb657b143fc98fea61f0c72dbe0af16f7ae"
+    },
+    {
+      "path": "scripts/test_eye_tracking.py",
+      "size_bytes": 14497,
+      "sha256": "f6d8a2f711709e7e1297e0877a3edca94c60cc2829990be9bc61d22ec6091b46"
+    },
+    {
+      "path": "scripts/test_hand_landmarks.py",
+      "size_bytes": 8820,
+      "sha256": "34fd12a1ff3f438cee31cd5566b99bdabba42a66845f59c0b979c8c585cf7cf6"
+    },
+    {
+      "path": "scripts/test_webcam.py",
+      "size_bytes": 6705,
+      "sha256": "ab66fb35b039862c5a4dfe40c4637a83fd66d6cf25d3a11ec69bbda56bf12052"
+    },
+    {
+      "path": "scripts/train_gazenet.py",
+      "size_bytes": 6079,
+      "sha256": "183bf589c0cea5873f612d2767d97ece797cbf8714f0598b2198b5b9c5b617a9"
+    },
+    {
+      "path": "scripts/train_hand_model.py",
+      "size_bytes": 1510,
+      "sha256": "70877d153ef0495f85526f4dfa74428042d25e2697df35a9246948da5777c386"
+    },
+    {
+      "path": "scripts/train_hand_model_v2.py",
+      "size_bytes": 4773,
+      "sha256": "0166dd98528b2a2373fd93df67321cf6bb686ea5e8152b01b275e055479c3747"
+    },
+    {
+      "path": "scripts/train_hand_v3_dev_exp.py",
+      "size_bytes": 12268,
+      "sha256": "4c52760a98bd80129cbdbe1abbcff50248affdffd1e683c8f378b4812e323334"
+    },
+    {
+      "path": "scripts/validate_live_p7.py",
+      "size_bytes": 7389,
+      "sha256": "72c6095d8799418804b921837dd9de8179449db57d9a9351952fb411fbfb3f29"
+    },
+    {
+      "path": "src/__init__.py",
+      "size_bytes": 67,
+      "sha256": "44fb75e25c770fc8d18d65ea8ff1f166b0b75e56d27e7232d3a1db94ccb14f9e"
+    },
+    {
+      "path": "src/camera/__init__.py",
+      "size_bytes": 1509,
+      "sha256": "2f36d1083c4763a99971c03a0247b1fd69acd95a933ea9411f775dfc460d1d36"
+    },
+    {
+      "path": "src/camera/base.py",
+      "size_bytes": 1532,
+      "sha256": "0cfc8dce6c4e60f3a431b13b172a54be33eb9a9aae624858e30c344e1fb254c2"
+    },
+    {
+      "path": "src/camera/display.py",
+      "size_bytes": 9466,
+      "sha256": "efe27ed0fbc098953f96d2243f4b64bfe2095eea470492c8fffa23913d51189b"
+    },
+    {
+      "path": "src/camera/opencv_camera.py",
+      "size_bytes": 10124,
+      "sha256": "fac3da7e8cbdebcebc1dbb6a209cdb1b484223980227957536358d2fd4978b0b"
+    },
+    {
+      "path": "src/camera/quality_assistant.py",
+      "size_bytes": 17477,
+      "sha256": "de81454c578151b1f5c8ae10168a13eeb4909ba219c507ebfb447f89fface422"
+    },
+    {
+      "path": "src/control/__init__.py",
+      "size_bytes": 376,
+      "sha256": "47b1f3a1b4b02dd328bafa7dfde9e0aad277302859f7f57c4a4dd933acee6dc7"
+    },
+    {
+      "path": "src/control/commands.py",
+      "size_bytes": 7976,
+      "sha256": "f4d53f558588e2c226a42984b7b49578b3b040737dfc018313dc3ec760e8831a"
+    },
+    {
+      "path": "src/eye/__init__.py",
+      "size_bytes": 996,
+      "sha256": "a99ea9d0fdabd71b7875ab2a7344c3b5798f308d9f6bc05925d1126a44af5307"
+    },
+    {
+      "path": "src/eye/base.py",
+      "size_bytes": 1163,
+      "sha256": "a561a63996b40a6adab1a638f469a1a9489c72e2b7c1f0a8aec961dfaec18288"
+    },
+    {
+      "path": "src/eye/blink_detector.py",
+      "size_bytes": 6715,
+      "sha256": "df97b0372d366fe5c6b249dd4a69d18c109bb04b3d1ddb5fed36a91fa49588e8"
+    },
+    {
+      "path": "src/eye/features.py",
+      "size_bytes": 8449,
+      "sha256": "da946d59b6a33f9fd2064cd13aa9a1c62ffb5d0e244cb55bca08a281b85c3cab"
+    },
+    {
+      "path": "src/eye/head_control_research.py",
+      "size_bytes": 5541,
+      "sha256": "e31fa1d99e7da87538c5e72961a2880c6b4fb4bc30c7a9baac241e7abfe0e5da"
+    },
+    {
+      "path": "src/eye/mediapipe_face_landmarker.py",
+      "size_bytes": 7676,
+      "sha256": "4a2f854c21956de5eb7a99c345c490e7764abcd36e7c95524f1a6c5c7ee14208"
+    },
+    {
+      "path": "src/fusion/__init__.py",
+      "size_bytes": 813,
+      "sha256": "4b977d13c5d84d3797308f36843092b9a106ca4fe5921170dcee7ae1e8c36869"
+    },
+    {
+      "path": "src/fusion/communication.py",
+      "size_bytes": 2502,
+      "sha256": "1c3905cb5af7ed55a927e0ff2338cafde7e1c58f276c823b2f42232bc4d6206b"
+    },
+    {
+      "path": "src/fusion/engine.py",
+      "size_bytes": 8192,
+      "sha256": "0390a13b8f28f5ed31cb8951211535f36f326a33644f10c87a0f092cd45a1f63"
+    },
+    {
+      "path": "src/fusion/state_machine.py",
+      "size_bytes": 16291,
+      "sha256": "ca660f06f177e1c5dcfd4682f2598c06db9d5b6028e63b4942ab36c4251ce42a"
+    },
+    {
+      "path": "src/gaze/__init__.py",
+      "size_bytes": 2867,
+      "sha256": "e47330fbc827d9302acc99b457d08d27695bc49dcd990274f1abe08516400749"
+    },
+    {
+      "path": "src/gaze/base.py",
+      "size_bytes": 1027,
+      "sha256": "3af004b2e825aba702f5a447d3383b63d4df8a8b341337a058962ef7b4308b61"
+    },
+    {
+      "path": "src/gaze/calibration.py",
+      "size_bytes": 16467,
+      "sha256": "80bbda3b90aa2e079234a32ba45e0a6a485dddf50b1e6fbdb693390e2493606f"
+    },
+    {
+      "path": "src/gaze/calibration_registry.py",
+      "size_bytes": 9933,
+      "sha256": "ac051e2c49ba02b4e39ab88bca01de504cbc5baae0d05621985fe18d28dfd09a"
+    },
+    {
+      "path": "src/gaze/calibration_v5.py",
+      "size_bytes": 13204,
+      "sha256": "92d7b53ecc0ed210a80d4942aac633c8432863b5bfad1c37af8b8ddb04cdf1a1"
+    },
+    {
+      "path": "src/gaze/datasets.py",
+      "size_bytes": 30673,
+      "sha256": "17d808aca6c85d93fa06fdb4409972ed5f900dba6f35a6ab4efcb0f461a42f80"
+    },
+    {
+      "path": "src/gaze/estimator.py",
+      "size_bytes": 3599,
+      "sha256": "197f45e33d91352375a5767a0351fbdec0c32cd1036e0539ada0b191369dcacc"
+    },
+    {
+      "path": "src/gaze/gaze_net.py",
+      "size_bytes": 10851,
+      "sha256": "f9a3e792bc6505926797c11f9e29ea733f8f7c3be30d67f4dfce67eb4d45b84f"
+    },
+    {
+      "path": "src/gaze/gaze_net_v3.py",
+      "size_bytes": 8030,
+      "sha256": "01caeaa7f60804ed5c704d4c5f68600edb52858e6bfae89fb889659381c4ffff"
+    },
+    {
+      "path": "src/gaze/importer.py",
+      "size_bytes": 20863,
+      "sha256": "f6c8e53c238394a130c427ad10fcac34184f8b9fa8c8d5d4cb864398082cace1"
+    },
+    {
+      "path": "src/gaze/inference.py",
+      "size_bytes": 34002,
+      "sha256": "a4e9a038c848c187fcb3050d2d0b4de87cf08d5c8aff188f536c153237668760"
+    },
+    {
+      "path": "src/gaze/mobilegaze.py",
+      "size_bytes": 10253,
+      "sha256": "8d21cf9b34be347b741549f8ff5bf3d1067d72898810ccba054c7b60d7293296"
+    },
+    {
+      "path": "src/gaze/model_registry.py",
+      "size_bytes": 21644,
+      "sha256": "843cbbb0f29145b1c99837d000c3e0f82a8f49d190e60e12b8d9d6bcfd04ad12"
+    },
+    {
+      "path": "src/gaze/personalized_dataset.py",
+      "size_bytes": 10859,
+      "sha256": "f321bf33a83c6b3277f31195521563f47b22f80333301e5f02c962ccefb34289"
+    },
+    {
+      "path": "src/gaze/screen_calibration.py",
+      "size_bytes": 62273,
+      "sha256": "7e07ef241aa7731444d7d5839103f19581ea79c228734e1ac6248ff9f6702ef9"
+    },
+    {
+      "path": "src/gaze/screen_estimation.py",
+      "size_bytes": 35965,
+      "sha256": "ea80bbb9ba0a1b6a63e44e775bab7a3fb184b586bdc99414e363a8216f8694dd"
+    },
+    {
+      "path": "src/gaze/temporal.py",
+      "size_bytes": 25775,
+      "sha256": "97854d026270ea28b6964e65cea25b1d6404d1fe1fe358e4b06fbbee173d299c"
+    },
+    {
+      "path": "src/gaze/training.py",
+      "size_bytes": 17812,
+      "sha256": "8522d623b8e5e2a0cd2414b268677d6737c064577f4106f4adade3e0771ad1b4"
+    },
+    {
+      "path": "src/gaze/vision_v2.py",
+      "size_bytes": 15339,
+      "sha256": "f2ab2b4ca7743035b6b133af0ca710395d3573c551098a6b2062bd19d84e3a62"
+    },
+    {
+      "path": "src/hand/__init__.py",
+      "size_bytes": 1290,
+      "sha256": "5720e8901094fe8857c284e4f6355e09cff256bbaa94ff3a7589dd5a51807d62"
+    },
+    {
+      "path": "src/hand/base.py",
+      "size_bytes": 1360,
+      "sha256": "731a655594430ec178a80690001873d7f19396344ca8bc04da007825bbcc5c32"
+    },
+    {
+      "path": "src/hand/classifier.py",
+      "size_bytes": 14168,
+      "sha256": "158c63229fe94fd4b1f92193d1631d4f1172e133e83b8822e67005ba895d2736"
+    },
+    {
+      "path": "src/hand/dataset.py",
+      "size_bytes": 14556,
+      "sha256": "96becca5b221636fa820a05451b62e32c595951d2bc152050b17ca0931273d93"
+    },
+    {
+      "path": "src/hand/features.py",
+      "size_bytes": 4774,
+      "sha256": "4d930e6a228e037594b7dced6daa5731c894f0c64dab78511094dcb73a30d560"
+    },
+    {
+      "path": "src/hand/geometric_baseline.py",
+      "size_bytes": 5215,
+      "sha256": "b5050726bd7125465d9e27a2a7f0d8dd48ed9ff147fa71e030543fcd579eaa75"
+    },
+    {
+      "path": "src/hand/geometry_features.py",
+      "size_bytes": 8952,
+      "sha256": "b33419d4b1a2beb188af174f7b94b3b49f401eaa132351c2a34d7183cc825289"
+    },
+    {
+      "path": "src/hand/mediapipe_landmarker.py",
+      "size_bytes": 10966,
+      "sha256": "e5afe21497ca3063aa49030444d60b77d18dd32527f49dbb509cd9c4bbf8dec3"
+    },
+    {
+      "path": "src/hand/model.py",
+      "size_bytes": 8098,
+      "sha256": "92e8a7bbe70941a0bf4cb994d10e016638619823112d0e169aaeeee48961ca53"
+    },
+    {
+      "path": "src/hand/motion_v4.py",
+      "size_bytes": 16265,
+      "sha256": "171d0e8e3e6907f280672e4d190af22cb3a835974109bfa72b300fa667968acc"
+    },
+    {
+      "path": "src/hand/reach_vocabulary.py",
+      "size_bytes": 8993,
+      "sha256": "4f477b8af904544e50a3b53388c40acf80f2976a39568839ed36ada5121717e7"
+    },
+    {
+      "path": "src/hand/training.py",
+      "size_bytes": 25841,
+      "sha256": "c1ec663c8e7d1a7a53bd43d265f8d700e199774c7457c39fd8fabe532ed63e21"
+    },
+    {
+      "path": "src/hand/vocabulary.py",
+      "size_bytes": 4200,
+      "sha256": "7332c1d3edc7b70a1dab291316af358fbfa2a50d0e918548e48995453abd53be"
+    },
+    {
+      "path": "src/hardware/__init__.py",
+      "size_bytes": 539,
+      "sha256": "d1ef0d3ce147aaf09089baa0edc95643c3176c33b71c1116d898f798655bf420"
+    },
+    {
+      "path": "src/hardware/base.py",
+      "size_bytes": 1741,
+      "sha256": "564d5241fe6717c035dd2b59a1befdd96cd4ebc5e76c49349c9b959a641f1a96"
+    },
+    {
+      "path": "src/hardware/esp32_protocol.py",
+      "size_bytes": 10063,
+      "sha256": "57f1c615f5d5fe7c8f3e72b6675300eb35ddf0c89985f99b9cbf1d8003897c2c"
+    },
+    {
+      "path": "src/iot/__init__.py",
+      "size_bytes": 1019,
+      "sha256": "e1f7d745cac44747b8ab7294a5af1a3dcefa02fce0dc57c49fccf597de9a3fc2"
+    },
+    {
+      "path": "src/iot/dashboard.py",
+      "size_bytes": 56156,
+      "sha256": "20ddd8c3e5d44e10754dcf0f31c9ecf71917f31bc7afeb54922f36df7583476a"
+    },
+    {
+      "path": "src/iot/lan_security.py",
+      "size_bytes": 4476,
+      "sha256": "9eb20e34417676424f1ec1907c0836636c957d26f7d035d3e463e442db6726f5"
+    },
+    {
+      "path": "src/iot/patient_ui.py",
+      "size_bytes": 85607,
+      "sha256": "43284db1d5a93b6392123232c391fa46d188d01d45fd87f7d2452edeba8b937f"
+    },
+    {
+      "path": "src/iot/protocol.py",
+      "size_bytes": 51001,
+      "sha256": "ba95dfb8f74084c8604d01f623132c15effc2f74d9abfaae45f2bb5a46b3d6d5"
+    },
+    {
+      "path": "src/iot/ui_assets.py",
+      "size_bytes": 18867,
+      "sha256": "e2cde51b01f761557ffcd3ecbb15a82abbedf6e81d662b40fda0189265283fdf"
+    },
+    {
+      "path": "src/reach/__init__.py",
+      "size_bytes": 1000,
+      "sha256": "3460328cdab7bd8ade37e4af1794eb2cb8a6c451c45ab530bacb5eaa331fead4"
+    },
+    {
+      "path": "src/reach/companion.py",
+      "size_bytes": 29706,
+      "sha256": "948b9e3b6aad97ad1ca2434fe6a4e19e704d7bbfe8bb1052504b1307bc22546d"
+    },
+    {
+      "path": "src/reach/events.py",
+      "size_bytes": 11648,
+      "sha256": "01922dd0fc503171ed8cbc10f9ecb165829aec3675ba792b786d3b6705c0550d"
+    },
+    {
+      "path": "src/reach/mqtt_transport.py",
+      "size_bytes": 21068,
+      "sha256": "fe0e4f0419866186e2a7c16899356d355a5816bf88af6aac995f1518f2349c89"
+    },
+    {
+      "path": "src/reach/speech.py",
+      "size_bytes": 14431,
+      "sha256": "eb7ba189e4c3fb7b616b63ffeae2ddb604c447c391153ac8434cb76d520f92f4"
+    },
+    {
+      "path": "src/reach/supervisor.py",
+      "size_bytes": 14526,
+      "sha256": "c1ec995e8eae5a15f9bf509f7df11caea3c94e9a532e7ea1d0708256106caab4"
+    },
+    {
+      "path": "src/reach/watch.py",
+      "size_bytes": 42408,
+      "sha256": "299e19f68d82d9534f086160e39972c1223776ef69f5b987c879ed671b7d0674"
+    },
+    {
+      "path": "src/runtime/__init__.py",
+      "size_bytes": 1662,
+      "sha256": "edcfd7e67e2223647cf39f183428a3c0aa85269783f92b248f4f8007df634afd"
+    },
+    {
+      "path": "src/runtime/app_state.py",
+      "size_bytes": 15525,
+      "sha256": "f8e49d71a3f5a8828f3692a32759254e577c21010fda8c7fd2db7edd75d6974f"
+    },
+    {
+      "path": "src/runtime/core_runtime.py",
+      "size_bytes": 13778,
+      "sha256": "9b05706ed6e6450974b61eaddb4bf650190d6312ac58e91eb90149be0f50f2da"
+    },
+    {
+      "path": "src/runtime/demo.py",
+      "size_bytes": 9131,
+      "sha256": "ff234b06617862b860db17a206152e21ebbcc47310cab1c238ab1b9b7634f023"
+    },
+    {
+      "path": "src/runtime/paths.py",
+      "size_bytes": 2544,
+      "sha256": "4b74c78830deceb05da3d36ca2afdb80af08c797b0bd640f6648875366debe0c"
+    },
+    {
+      "path": "src/runtime/pi_optimizer.py",
+      "size_bytes": 8240,
+      "sha256": "0eef7f947f1a9c59c621660ecee9d403c133dab27918ade31d572753d7202c6d"
+    },
+    {
+      "path": "src/runtime/pi_runtime.py",
+      "size_bytes": 25172,
+      "sha256": "eb99ad54fd175605365b6db7970fbb6b071a427266786367c57e4199eb3954d9"
+    },
+    {
+      "path": "src/runtime/unified_ui.py",
+      "size_bytes": 17676,
+      "sha256": "43e0558fe2bcb1f1d926f7e9e9468f10900d583c04d3b7e93c57b0d2990b06d5"
+    },
+    {
+      "path": "src/sim/__init__.py",
+      "size_bytes": 492,
+      "sha256": "ff8310151290ad725d8f15b8c336fd5b8d7be56f0e129cd6d27a91fe5851fabe"
+    },
+    {
+      "path": "src/sim/simulator.py",
+      "size_bytes": 16069,
+      "sha256": "f57ef1dd9126d05577bf3a4dcfb2f35637e1cf7ae1022ddce623151c5a3207c6"
+    },
+    {
+      "path": "tests/__init__.py",
+      "size_bytes": 69,
+      "sha256": "fc2dbe761f6de467f05e1c48b1e1302589cb23fc41dabad4e17ea41c285a20a9"
+    },
+    {
+      "path": "tests/test_benchmark.py",
+      "size_bytes": 4176,
+      "sha256": "46f9e2a2160f960c8fc4e69c2d714150db539c4a7514643bb38333a23572ea42"
+    },
+    {
+      "path": "tests/test_camera.py",
+      "size_bytes": 10537,
+      "sha256": "1fa5c50b9ac9775f6ea72aec415a1d1423ec28bcb8b08196a3ccfd55bb28d3b3"
+    },
+    {
+      "path": "tests/test_colab_package_and_mpiifacegaze.py",
+      "size_bytes": 8757,
+      "sha256": "5447a60ddb31d911c7e8baa4f692fa6590046816518e6e1dc782acc804deb20a"
+    },
+    {
+      "path": "tests/test_dataset_and_training.py",
+      "size_bytes": 15791,
+      "sha256": "d6ee6d0cd362c791019d7475aaf31e6273ad5cf5dd01cc8877e25d4733cb8a21"
+    },
+    {
+      "path": "tests/test_eye_and_gaze.py",
+      "size_bytes": 9010,
+      "sha256": "057ba8d3aa40950980bb66e2568c94e9cfb08f4354d7dce592f9504c5df941e7"
+    },
+    {
+      "path": "tests/test_gaze_net_and_cursor.py",
+      "size_bytes": 6835,
+      "sha256": "a132c9c2a03b535c53f366baf8ed05c3861a9e86580253a52aea47b11ee18eec"
+    },
+    {
+      "path": "tests/test_gesture_specification.py",
+      "size_bytes": 4922,
+      "sha256": "a13f88310271ff5d5db027956ab1e5e30a23a1a82b739dc65fb0bde1b0cb2424"
+    },
+    {
+      "path": "tests/test_hand_benchmark.py",
+      "size_bytes": 7132,
+      "sha256": "354e379844972841e5f9b3ce89aafd10a50fdbf42bce4e14180cbf6153064091"
+    },
+    {
+      "path": "tests/test_hand_landmarks.py",
+      "size_bytes": 11191,
+      "sha256": "1fc5c7ea3a648a641c18a2fdddf59a8e4ff0b7dcb2fe7d062d2a6960b86ff654"
+    },
+    {
+      "path": "tests/test_integration_and_patient_ui.py",
+      "size_bytes": 10228,
+      "sha256": "a49791c32e786d1b90ef00600527a146da750c97252bb771afaa8a1f95c326ca"
+    },
+    {
+      "path": "tests/test_multimodal_state_machine.py",
+      "size_bytes": 9352,
+      "sha256": "46149d1e129ac4fa186c97fcbec37d06b481198828d4e9cbac27abfe4b3064a5"
+    },
+    {
+      "path": "tests/test_p10_eye_mobilegaze_iot_and_hand.py",
+      "size_bytes": 14251,
+      "sha256": "0437d70ed06f546f4f4d1e057e3188119bd3f26d709c879f5554c979eb681505"
+    },
+    {
+      "path": "tests/test_p11_platform_suite.py",
+      "size_bytes": 29657,
+      "sha256": "51070aeab3a85462a23490f7fa804128c6f112c866540e0d6df1c905b14965b3"
+    },
+    {
+      "path": "tests/test_p12_adaptive_intelligence_and_loops.py",
+      "size_bytes": 25655,
+      "sha256": "120537165b83fb5cae3e9c7eaee66de5d08aa6f6900d4fe30178b3cf5cf8e75c"
+    },
+    {
+      "path": "tests/test_p13_1_calib_and_horiz.py",
+      "size_bytes": 6237,
+      "sha256": "69af209c226b211b558f0e0c8e36241266cf3b47298b05f33aaaa96649392250"
+    },
+    {
+      "path": "tests/test_p13_1_hw_iot_and_quant.py",
+      "size_bytes": 6649,
+      "sha256": "026b00c6a10b36b27fc70bc3e02708bb6cb738a934b9066c4f252266b56fc2ff"
+    },
+    {
+      "path": "tests/test_p13_1_screen_cal_meta_fix.py",
+      "size_bytes": 10254,
+      "sha256": "bb56d63a5550f52cfdaf87b3866ebeda018e18159c46edeebf16298bffe7d7ce"
+    },
+    {
+      "path": "tests/test_p13_milestone1_ui_and_sim_v3.py",
+      "size_bytes": 10720,
+      "sha256": "042961212bb1600b2284d054cbf1d2c35ac209991823e37b464603e5748e2f6e"
+    },
+    {
+      "path": "tests/test_p13_milestone2_calib_v4.py",
+      "size_bytes": 9479,
+      "sha256": "4cd18584bad703a69eb09b69b62e94b79676b62a09ce7a2097912977e847778f"
+    },
+    {
+      "path": "tests/test_p13_milestone3_direct_and_discrete.py",
+      "size_bytes": 8028,
+      "sha256": "b18a4f944b8c469920604d3370e97f82152f3d9ad627ee2c41b28fd9361f7cb8"
+    },
+    {
+      "path": "tests/test_p13_milestone4_temporal.py",
+      "size_bytes": 4731,
+      "sha256": "51a0e8282f37b044397ec11623c111cb50c8f2aa51acff2ceccdae44b6d11765"
+    },
+    {
+      "path": "tests/test_p13_milestone5_registry_cli_telemetry.py",
+      "size_bytes": 2493,
+      "sha256": "7ff92ddc0238928115eee5d30cb5437c16b7320c10ee7a07bb4328ad3462c160"
+    },
+    {
+      "path": "tests/test_p13_milestone5_v3_and_hand.py",
+      "size_bytes": 4991,
+      "sha256": "96a9a488d62082f2b4680d21d199919373861d2ba3376934142e90d499a4eb2e"
+    },
+    {
+      "path": "tests/test_p14_advanced_suite.py",
+      "size_bytes": 24366,
+      "sha256": "5dec2d01ee62cffa25dd081041c68d7500d83f762c9b0218e1fd01960299e39d"
+    },
+    {
+      "path": "tests/test_p15_reach_suite.py",
+      "size_bytes": 16876,
+      "sha256": "c52bae51385b46eebb47b71b279f7591f7b421fd440e60f0a1f81c74bcf89070"
+    },
+    {
+      "path": "tests/test_p16_ai_and_safety.py",
+      "size_bytes": 9954,
+      "sha256": "1c0cc82caa38c5b604a679cef093ba2320543ec0ac4df885283c8a16eacc1310"
+    },
+    {
+      "path": "tests/test_p17_watch_and_supervisor.py",
+      "size_bytes": 6449,
+      "sha256": "390ac0cff1d196f8b991c79c8a379c60b41d61ddc007f2a7a91d8517d0162943"
+    },
+    {
+      "path": "tests/test_p18_companion.py",
+      "size_bytes": 5588,
+      "sha256": "23a7c7ad3e5566a2006a5c3000a1ad6f140f7ea5a50a29a8971f51d8a709615a"
+    },
+    {
+      "path": "tests/test_p19_link_and_edge.py",
+      "size_bytes": 7049,
+      "sha256": "ccae5e0619e17082a1d2c56460c6a319b7dfb16ec3ac16915aa37223cc4d7ed3"
+    },
+    {
+      "path": "tests/test_p20_platform_e2e.py",
+      "size_bytes": 6007,
+      "sha256": "ba9aca53a96471189615702d7e8b2c4645fe229ce3e87f4687933df6025d6a3f"
+    },
+    {
+      "path": "tests/test_p21_1_live_integration.py",
+      "size_bytes": 18972,
+      "sha256": "aafeb64f30f9c0ac87b96be42facdc8e5a8a7f0c71937e82b92385faf9efa6c6"
+    },
+    {
+      "path": "tests/test_p21_integration_and_readiness.py",
+      "size_bytes": 14722,
+      "sha256": "efee2855ae044f18af60d368ed4fef753e300c25b97fcdc5e99927a6ca081d84"
+    },
+    {
+      "path": "tests/test_p22_release_engineering.py",
+      "size_bytes": 6582,
+      "sha256": "df1e81e55e8f881c2b27d86ae084e1711a08788d816c6b2e6d74f0336941adcb"
+    },
+    {
+      "path": "tests/test_p6_unified_reliability_and_faults.py",
+      "size_bytes": 15114,
+      "sha256": "0853018ea34d43db48606326782278106ee1621598c0fd215df5eb9bd2d6f04f"
+    },
+    {
+      "path": "tests/test_p7_live_ui_and_argus_care.py",
+      "size_bytes": 7899,
+      "sha256": "195d3130a0682e033e0df27ec20851a3cc3149bcaaacca05a1b1a69e86988d09"
+    },
+    {
+      "path": "tests/test_p8_live_fixes_calibration_and_robot_docs.py",
+      "size_bytes": 9128,
+      "sha256": "712df96b4d0591440edf55034e9e7e6a0bba34ed729a162ec57e3344f0774315"
+    },
+    {
+      "path": "tests/test_pi_deployment_and_calib_diag.py",
+      "size_bytes": 7170,
+      "sha256": "f2846a341b33ab57c8d868c0efa80e0e54c200154cf649f40995675b0b2d9ae7"
+    },
+    {
+      "path": "tests/test_safety_and_commands.py",
+      "size_bytes": 10118,
+      "sha256": "7a34bbea27529111be2c659599b547614ba21fa3642fd933e59792fe1c38bae5"
+    },
+    {
+      "path": "tests/test_simulator_iot_and_esp32.py",
+      "size_bytes": 8076,
+      "sha256": "bd3d1417e609ed870ee539d62baa7d80aa5fe98bc79ac18d5ec74910d77e9509"
+    },
+    {
+      "path": "tests/test_usability_and_workflows.py",
+      "size_bytes": 7367,
+      "sha256": "5b7cdd0fe42ca704f79245a1d21d706719f6d161b19f55d8fe96c4f4ebf6077b"
+    },
+    {
+      "path": "tests/test_v2_hand_pipeline.py",
+      "size_bytes": 6934,
+      "sha256": "fce343a97123e588655f3fb249c8c054ee59c8c53a77b82612a53df30f7c1441"
+    }
+  ]
+}

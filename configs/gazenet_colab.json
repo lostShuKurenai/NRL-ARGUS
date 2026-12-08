@@ -1,0 +1,28 @@
+{
+  "project": "NRL_ARGUS",
+  "component": "ARGUS-GazeNet",
+  "purpose": "Webcam screen cursor control & caregiver communication ONLY (NOT wheelchair movement)",
+  "dataset": {
+    "name": "MPIIFaceGaze",
+    "license": "CC BY-NC-SA 4.0 (non-commercial scientific research only)",
+    "official_doi": "https://doi.org/10.18419/DARUS-3240",
+    "pilot_max_train_samples": 30000,
+    "pilot_max_val_samples": 6000,
+    "max_per_participant_preprocess": 2500,
+    "seed": 42
+  },
+  "training": {
+    "candidates": ["ds_cnn", "mobilenet_v3_small"],
+    "mobilenet_pretrained_source": "ImageNet-1K (torchvision MobileNet_V3_Small_Weights.DEFAULT; NOT gaze-pretrained)",
+    "max_epochs": 30,
+    "batch_size": 64,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "patience": 7,
+    "use_amp": true
+  },
+  "safety": {
+    "physical_motors_enabled": false,
+    "eye_gaze_controls_wheelchair_movement": false
+  }
+}

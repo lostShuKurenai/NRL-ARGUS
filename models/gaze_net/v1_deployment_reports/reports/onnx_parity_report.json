@@ -1,0 +1,26 @@
+{
+  "ds_cnn_97k": {
+    "synthetic_cases": 50,
+    "parity_passed": true,
+    "max_absolute_difference_rad": 2.682209014892578e-07,
+    "mean_max_difference_rad": 9.14931297302246e-08,
+    "onnx_cpu_latency_ms": {
+      "mean": 3.912706529993102,
+      "median": 3.439359000026343,
+      "p95": 7.435525499965934
+    },
+    "cpu_threads": 2
+  },
+  "mobilenet_v3_small_imagenet_tl": {
+    "synthetic_cases": 50,
+    "parity_passed": true,
+    "max_absolute_difference_rad": 3.8743019104003906e-07,
+    "mean_max_difference_rad": 1.5676021575927734e-07,
+    "onnx_cpu_latency_ms": {
+      "mean": 4.526671869996335,
+      "median": 4.349043500042171,
+      "p95": 6.469686550099141
+    },
+    "cpu_threads": 2
+  }
+}

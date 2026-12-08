@@ -1,0 +1,45 @@
+{
+  "benchmark_host": "Linux-7.2.11-arch1-1-x86_64-with-glibc2.44",
+  "machine": "x86_64",
+  "is_target_raspberry_pi": false,
+  "bounded_cpu_threads": 2,
+  "measured_local_cpu_latencies_ms": {
+    "mediapipe_hand_blank_frame": {
+      "iters": 20,
+      "mean_ms": 33.316,
+      "p95_ms": 34.186,
+      "max_ms": 35.129
+    },
+    "hand_v2_feature_extraction": {
+      "iters": 20,
+      "mean_ms": 0.01,
+      "p95_ms": 0.012,
+      "max_ms": 0.012
+    },
+    "mediapipe_face_blank_frame": {
+      "iters": 20,
+      "mean_ms": 5.472,
+      "p95_ms": 5.654,
+      "max_ms": 5.682
+    },
+    "gaze_engine_geometric": {
+      "iters": 20,
+      "mean_ms": 0.014,
+      "p95_ms": 0.016,
+      "max_ms": 0.027
+    },
+    "pi_runtime_orchestration_step": {
+      "iters": 20,
+      "mean_ms": 0.03,
+      "p95_ms": 0.038,
+      "max_ms": 0.054
+    }
+  },
+  "measured_peak_rss_mb": 407.12,
+  "estimated_raspberry_pi_4b_targets": {
+    "estimate_disclaimer": "Estimates based on BCM2711 Cortex-A72 throughput relative to desktop CPU; must be benchmarked on actual Raspberry Pi 4B.",
+    "estimated_total_rss_mb": "420-650 MB (single process, dry-run/dashboard)",
+    "estimated_sustainable_decimated_fps": "10-15 Hz hand + 10-15 Hz eye at 640x480 MJPG",
+    "estimated_cpu_utilization_pct": "55-80% across 4 cores with cpu_threads=2"
+  }
+}

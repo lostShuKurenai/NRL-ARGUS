@@ -1,0 +1,39 @@
+{
+  "samples": 8024,
+  "loss": 0.05368,
+  "mean_angular_error_deg": 6.652,
+  "median_angular_error_deg": 6.4071,
+  "p95_angular_error_deg": 12.0848,
+  "yaw_mae_deg": 3.3584,
+  "pitch_mae_deg": 5.0752,
+  "per_participant": {
+    "p00": {
+      "samples": 2927,
+      "mean_angular_error_deg": 4.6532,
+      "median_angular_error_deg": 4.5095,
+      "p95_angular_error_deg": 8.3968
+    },
+    "p01": {
+      "samples": 2904,
+      "mean_angular_error_deg": 7.6162,
+      "median_angular_error_deg": 7.5742,
+      "p95_angular_error_deg": 11.7766
+    },
+    "p10": {
+      "samples": 2193,
+      "mean_angular_error_deg": 8.0432,
+      "median_angular_error_deg": 7.8397,
+      "p95_angular_error_deg": 13.8837
+    }
+  },
+  "checkpoint": "/content/drive/MyDrive/NRL_ARGUS_COLAB/checkpoints/full_gpu_v1/mobilenet_v3_small_imagenet_tl/argus_gazenet_best.pt",
+  "error_thresholds_percent": {
+    "2": 5.359,
+    "3": 12.35,
+    "5": 32.154,
+    "7": 57.365,
+    "10": 85.842,
+    "15": 99.053
+  },
+  "selected_candidate": "mobilenet_v3_small_imagenet_tl"
+}

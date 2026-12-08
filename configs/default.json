@@ -1,0 +1,28 @@
+{
+  "project": {
+    "name": "assistive-wheelchair",
+    "phase": "P0",
+    "simulation_only": true
+  },
+  "camera": {
+    "device_index": 0,
+    "width": 640,
+    "height": 480,
+    "target_fps": 30,
+    "max_frame_age_s": 0.5
+  },
+  "safety": {
+    "default_command": "STOP",
+    "command_timeout_s": 0.5,
+    "min_hand_confidence": 0.75,
+    "min_eye_confidence": 0.70,
+    "min_gaze_confidence": 0.75,
+    "enable_gaze_steering": true,
+    "emergency_stop_on_long_blink": true,
+    "emergency_stop_on_closed_fist": true
+  },
+  "hardware": {
+    "driver": "dry_run",
+    "motors_enabled": false
+  }
+}

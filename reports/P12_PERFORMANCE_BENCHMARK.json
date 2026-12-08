@@ -1,0 +1,225 @@
+{
+  "benchmark_suite": "NRL_ARGUS_P12_PERFORMANCE_BENCHMARK",
+  "hardware_scope_note": "Measured on development laptop CPU (bounded 2 threads); NOT Raspberry Pi 4B ARM64 hardware timing.",
+  "stress_1000_frames": {
+    "frames_executed": 1000,
+    "faults_injected": 60,
+    "unhandled_exceptions": 0,
+    "physical_motor_stop_violations": 0,
+    "avg_step_ms": 0.0443,
+    "p95_step_ms": 0.0593,
+    "effective_step_fps": 22571.0,
+    "rss_start_mb": 443.211,
+    "rss_peak_mb": 443.238,
+    "rss_end_mb": 443.238,
+    "rss_growth_mb": 0.027
+  },
+  "temporal_gaze_filters_7_metrics": {
+    "evaluation_type": "DETERMINISTIC_SYNTHETIC_TRAJECTORY",
+    "unfiltered_static_jitter_norm": 0.01987,
+    "filters": {
+      "adaptive_ema": {
+        "static_jitter_norm": 0.00781,
+        "static_jitter_px": 8.29,
+        "jitter_reduction_pct": 60.68,
+        "response_delay_ms": 40.0,
+        "target_acquisition_ms": 40.0,
+        "overshoot_pct": 4.0,
+        "settling_time_ms": 80.0,
+        "tracking_recovery_ms": 10.0,
+        "false_dwell_activations": 0,
+        "end_to_end_selection_ms": 760.0,
+        "lost_tracking_leaks": 0,
+        "cpu_us_per_step": 2.17
+      },
+      "one_euro": {
+        "static_jitter_norm": 0.00624,
+        "static_jitter_px": 6.62,
+        "jitter_reduction_pct": 68.57,
+        "response_delay_ms": 40.0,
+        "target_acquisition_ms": 40.0,
+        "overshoot_pct": 2.59,
+        "settling_time_ms": 40.0,
+        "tracking_recovery_ms": 10.0,
+        "false_dwell_activations": 0,
+        "end_to_end_selection_ms": 760.0,
+        "lost_tracking_leaks": 0,
+        "cpu_us_per_step": 4.26
+      },
+      "kalman_2d": {
+        "static_jitter_norm": 0.00561,
+        "static_jitter_px": 5.95,
+        "jitter_reduction_pct": 71.78,
+        "response_delay_ms": 200.0,
+        "target_acquisition_ms": 200.0,
+        "overshoot_pct": 2.69,
+        "settling_time_ms": 240.0,
+        "tracking_recovery_ms": 10.0,
+        "false_dwell_activations": 0,
+        "end_to_end_selection_ms": 880.0,
+        "lost_tracking_leaks": 0,
+        "cpu_us_per_step": 83.63
+      },
+      "velocity_fixation": {
+        "static_jitter_norm": 0.01139,
+        "static_jitter_px": 12.09,
+        "jitter_reduction_pct": 42.64,
+        "response_delay_ms": 40.0,
+        "target_acquisition_ms": 40.0,
+        "overshoot_pct": 5.76,
+        "settling_time_ms": 40.0,
+        "tracking_recovery_ms": 10.0,
+        "false_dwell_activations": 0,
+        "end_to_end_selection_ms": 760.0,
+        "lost_tracking_leaks": 0,
+        "cpu_us_per_step": 3.33
+      }
+    },
+    "neural_temporal_architectures": {
+      "tiny_gaze_gru": {
+        "params": 2210,
+        "cpu_window12_ms": 0.602,
+        "trained_on_genuine_sequences": false
+      },
+      "tiny_gaze_tcn": {
+        "params": 2114,
+        "cpu_window12_ms": 0.205,
+        "trained_on_genuine_sequences": false
+      }
+    }
+  },
+  "personalized_calibration_5_regressors": {
+    "recommended_mode": "CONTINUOUS_CURSOR",
+    "best_metrics": {
+      "calibrator_name": "linear_ridge",
+      "screen_rmse_norm": 0.0174,
+      "screen_rmse_px": 19.6,
+      "estimated_angular_error_deg": 0.506,
+      "cursor_jitter_norm": 0.0167,
+      "cursor_jitter_px": 17.8,
+      "selection_success_rate": 1.0,
+      "accidental_selection_rate": 0.0,
+      "tracking_loss_safe_rate": 1.0,
+      "use_large_target_fallback": false,
+      "recommended_mode": "CONTINUOUS_CURSOR"
+    },
+    "linear_ridge_metrics": {
+      "calibrator_name": "linear_ridge",
+      "screen_rmse_norm": 0.0174,
+      "screen_rmse_px": 19.6,
+      "estimated_angular_error_deg": 0.506,
+      "cursor_jitter_norm": 0.0167,
+      "cursor_jitter_px": 17.8,
+      "selection_success_rate": 1.0,
+      "accidental_selection_rate": 0.0,
+      "tracking_loss_safe_rate": 1.0,
+      "use_large_target_fallback": false,
+      "recommended_mode": "CONTINUOUS_CURSOR"
+    },
+    "ridge_metrics": {
+      "calibrator_name": "ridge_regression",
+      "screen_rmse_norm": 0.0211,
+      "screen_rmse_px": 24.5,
+      "estimated_angular_error_deg": 0.588,
+      "cursor_jitter_norm": 0.0252,
+      "cursor_jitter_px": 26.7,
+      "selection_success_rate": 1.0,
+      "accidental_selection_rate": 0.0,
+      "tracking_loss_safe_rate": 1.0,
+      "use_large_target_fallback": false,
+      "recommended_mode": "CONTINUOUS_CURSOR"
+    },
+    "robust_metrics": {
+      "calibrator_name": "robust_regression",
+      "screen_rmse_norm": 0.0209,
+      "screen_rmse_px": 24.2,
+      "estimated_angular_error_deg": 0.585,
+      "cursor_jitter_norm": 0.0253,
+      "cursor_jitter_px": 26.8,
+      "selection_success_rate": 1.0,
+      "accidental_selection_rate": 0.0,
+      "tracking_loss_safe_rate": 1.0,
+      "use_large_target_fallback": false,
+      "recommended_mode": "CONTINUOUS_CURSOR"
+    },
+    "residual_metrics": {
+      "calibrator_name": "residual_personalization",
+      "screen_rmse_norm": 0.0209,
+      "screen_rmse_px": 24.3,
+      "estimated_angular_error_deg": 0.588,
+      "cursor_jitter_norm": 0.0251,
+      "cursor_jitter_px": 26.6,
+      "selection_success_rate": 1.0,
+      "accidental_selection_rate": 0.0,
+      "tracking_loss_safe_rate": 1.0,
+      "use_large_target_fallback": false,
+      "recommended_mode": "CONTINUOUS_CURSOR"
+    },
+    "learned_metrics": {
+      "calibrator_name": "learned_calibration_layer",
+      "screen_rmse_norm": 9.999,
+      "screen_rmse_px": 9999.0,
+      "estimated_angular_error_deg": 90.0,
+      "cursor_jitter_norm": 0.0,
+      "cursor_jitter_px": 0.0,
+      "selection_success_rate": 0.0,
+      "accidental_selection_rate": 1.0,
+      "tracking_loss_safe_rate": 1.0,
+      "use_large_target_fallback": true,
+      "recommended_mode": "INSUFFICIENT_DATA_SKIPPED(<36)"
+    },
+    "learned_mlp_skipped": true,
+    "fit_samples_used": 21,
+    "outliers_rejected_fit": 24,
+    "outliers_rejected_val": 4
+  },
+  "small_calibration_mlp_guard_verified": true,
+  "hand_v2_fp32_vs_int8": {
+    "measurement_scope": "LAPTOP_CPU_ESTIMATE_NOT_ARM64_PI",
+    "checkpoint_source": "models/hand_v2/hand_mlp_v2_selected.pt",
+    "threads": 2,
+    "param_count": 22151,
+    "fp32_tensor_kb": 86.53,
+    "fp32_cpu_ms": 0.0727,
+    "int8_cpu_ms": 0.1947,
+    "argmax_agreement": 0.9844,
+    "mean_logit_abs_diff": 0.00511,
+    "max_logit_abs_diff": 0.026172,
+    "rss_before_mb": 446.871,
+    "rss_after_mb": 446.961,
+    "rss_growth_mb": 0.09
+  },
+  "stage_b_gazenet_fp32_vs_int8": {
+    "measurement_scope": "LAPTOP_CPU_ESTIMATE_NOT_ARM64_PI",
+    "checkpoint_source": "models/gaze_net_exp/stage_b_15000/argus_gazenet_stage_b_ds_cnn.pt",
+    "threads": 2,
+    "fp32_cpu_ms": 8.308,
+    "int8_cpu_ms": 7.964,
+    "mean_angular_parity_deg": 0.14945,
+    "max_angular_parity_deg": 0.25484,
+    "numerical_parity_passed": true,
+    "promoted_as_default": false
+  },
+  "hybrid_gaze_development_probe": {
+    "evaluation_scope": "DETERMINISTIC_DEVELOPMENT_PROBE_NOT_CROSS_USER_TRIAL",
+    "promoted_as_default": false,
+    "disagreement_is_reliability_heuristic": true,
+    "samples": 40,
+    "single_backend_rmse_norm": {
+      "gazenet_ds_cnn": 0.0378,
+      "gazenet_mobilenetv3": 0.1094,
+      "geometric": 0.0565
+    },
+    "hybrid_gaze_v2_rmse_norm": 0.0244
+  },
+  "motion_v4_transition_latency": {
+    "available": true,
+    "stream_period_ms": 40.0,
+    "move_onset_hysteresis_frames": 3,
+    "move_onset_latency_ms": 120.0,
+    "open_palm_stop_frames": 1,
+    "open_palm_stop_latency_ms": 40.0,
+    "closed_fist_estop_frames": 1,
+    "closed_fist_estop_latency_ms": 40.0
+  }
+}

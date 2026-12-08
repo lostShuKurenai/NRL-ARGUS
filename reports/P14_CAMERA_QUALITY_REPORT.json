@@ -1,0 +1,258 @@
+{
+  "report_id": "P14_CAMERA_QUALITY_REPORT",
+  "genuine_diagnostic_images": [
+    {
+      "image": "data/raw/diagnostic_20261206_104004_f1457.png",
+      "resolution": [
+        640,
+        480
+      ],
+      "face_visible": true,
+      "eyes_both_visible": true,
+      "eye_crop_resolution_px": [
+        74,
+        49
+      ],
+      "eye_span_px": 41.2,
+      "brightness_mean": 36.98,
+      "contrast_std": 74.45,
+      "sharpness_laplacian": 190.52,
+      "backlighting_detected": true,
+      "landmark_stability": 0.8,
+      "head_pose_deg": [
+        1.4,
+        4.3,
+        6.6
+      ],
+      "relative_viewing_distance": "OPTIMAL",
+      "quality_score": 0.875,
+      "messages": [
+        "Improve front lighting."
+      ]
+    },
+    {
+      "image": "data/raw/diagnostic_20261206_104005_f1504.png",
+      "resolution": [
+        640,
+        480
+      ],
+      "face_visible": true,
+      "eyes_both_visible": true,
+      "eye_crop_resolution_px": [
+        74,
+        49
+      ],
+      "eye_span_px": 41.2,
+      "brightness_mean": 36.74,
+      "contrast_std": 74.95,
+      "sharpness_laplacian": 178.15,
+      "backlighting_detected": true,
+      "landmark_stability": 0.8,
+      "head_pose_deg": [
+        1.2,
+        4.3,
+        6.6
+      ],
+      "relative_viewing_distance": "OPTIMAL",
+      "quality_score": 0.875,
+      "messages": [
+        "Improve front lighting."
+      ]
+    },
+    {
+      "image": "data/raw/diagnostic_20261206_104008_f1575.png",
+      "resolution": [
+        640,
+        480
+      ],
+      "face_visible": true,
+      "eyes_both_visible": true,
+      "eye_crop_resolution_px": [
+        75,
+        50
+      ],
+      "eye_span_px": 41.5,
+      "brightness_mean": 34.56,
+      "contrast_std": 75.29,
+      "sharpness_laplacian": 180.12,
+      "backlighting_detected": true,
+      "landmark_stability": 0.918,
+      "head_pose_deg": [
+        1.1,
+        4.7,
+        6.5
+      ],
+      "relative_viewing_distance": "OPTIMAL",
+      "quality_score": 0.875,
+      "messages": [
+        "Improve front lighting."
+      ]
+    }
+  ],
+  "preprocessing_comparison_on_diagnostic_images": [
+    {
+      "image": "data/raw/diagnostic_20261206_104004_f1457.png",
+      "variants": {
+        "raw": {
+          "brightness_mean": 34.25,
+          "contrast_std": 8.51,
+          "sharpness_var": 5.79,
+          "predicted_yaw_pitch_deg": [
+            0.377,
+            -1.708
+          ]
+        },
+        "gamma": {
+          "brightness_mean": 52.86,
+          "contrast_std": 10.31,
+          "sharpness_var": 8.8,
+          "predicted_yaw_pitch_deg": [
+            0.201,
+            -3.672
+          ],
+          "delta_vs_raw_deg": 1.972
+        },
+        "clahe": {
+          "brightness_mean": 46.64,
+          "contrast_std": 13.55,
+          "sharpness_var": 34.57,
+          "predicted_yaw_pitch_deg": [
+            1.494,
+            -3.206
+          ],
+          "delta_vs_raw_deg": 1.868
+        },
+        "sharpen": {
+          "brightness_mean": 34.25,
+          "contrast_std": 8.51,
+          "sharpness_var": 6.28,
+          "predicted_yaw_pitch_deg": [
+            0.383,
+            -1.694
+          ],
+          "delta_vs_raw_deg": 0.015
+        }
+      }
+    },
+    {
+      "image": "data/raw/diagnostic_20261206_104005_f1504.png",
+      "variants": {
+        "raw": {
+          "brightness_mean": 33.32,
+          "contrast_std": 8.38,
+          "sharpness_var": 5.27,
+          "predicted_yaw_pitch_deg": [
+            3.629,
+            0.926
+          ]
+        },
+        "gamma": {
+          "brightness_mean": 51.76,
+          "contrast_std": 10.17,
+          "sharpness_var": 8.19,
+          "predicted_yaw_pitch_deg": [
+            3.415,
+            -1.396
+          ],
+          "delta_vs_raw_deg": 2.331
+        },
+        "clahe": {
+          "brightness_mean": 45.28,
+          "contrast_std": 13.36,
+          "sharpness_var": 32.43,
+          "predicted_yaw_pitch_deg": [
+            4.475,
+            -0.646
+          ],
+          "delta_vs_raw_deg": 1.785
+        },
+        "sharpen": {
+          "brightness_mean": 33.32,
+          "contrast_std": 8.38,
+          "sharpness_var": 5.52,
+          "predicted_yaw_pitch_deg": [
+            3.642,
+            0.922
+          ],
+          "delta_vs_raw_deg": 0.014
+        }
+      }
+    },
+    {
+      "image": "data/raw/diagnostic_20261206_104008_f1575.png",
+      "variants": {
+        "raw": {
+          "brightness_mean": 31.69,
+          "contrast_std": 7.64,
+          "sharpness_var": 5.45,
+          "predicted_yaw_pitch_deg": [
+            -0.475,
+            3.572
+          ]
+        },
+        "gamma": {
+          "brightness_mean": 49.73,
+          "contrast_std": 9.41,
+          "sharpness_var": 8.52,
+          "predicted_yaw_pitch_deg": [
+            -0.18,
+            1.918
+          ],
+          "delta_vs_raw_deg": 1.68
+        },
+        "clahe": {
+          "brightness_mean": 43.72,
+          "contrast_std": 13.84,
+          "sharpness_var": 32.46,
+          "predicted_yaw_pitch_deg": [
+            0.618,
+            0.291
+          ],
+          "delta_vs_raw_deg": 3.458
+        },
+        "sharpen": {
+          "brightness_mean": 31.69,
+          "contrast_std": 7.65,
+          "sharpness_var": 5.66,
+          "predicted_yaw_pitch_deg": [
+            -0.424,
+            3.572
+          ],
+          "delta_vs_raw_deg": 0.052
+        }
+      }
+    }
+  ],
+  "recommended_default_preprocessing": "argus_eye_64x96_canthal_v3",
+  "preprocessing_policy": "Pretrained DS-CNN / MobileNetV3 remain on trained raw normalization (`argus_eye_64x96_canthal_v3`) unless paired human validation demonstrates task RMSE reduction.",
+  "camera_resolution_probe": {
+    "640x480": {
+      "requested": [
+        640,
+        480
+      ],
+      "opened": true,
+      "actual_resolution": [
+        640,
+        480
+      ],
+      "valid_frames": 4,
+      "mean_read_ms": 86.57,
+      "mean_sharpness": 227.47
+    },
+    "1280x720": {
+      "requested": [
+        1280,
+        720
+      ],
+      "opened": true,
+      "actual_resolution": [
+        1280,
+        720
+      ],
+      "valid_frames": 4,
+      "mean_read_ms": 84.93,
+      "mean_sharpness": 309.74
+    }
+  }
+}

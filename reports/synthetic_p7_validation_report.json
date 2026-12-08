@@ -1,0 +1,19 @@
+{
+  "report_scope": "SYNTHETIC_NON_LIVE_CHECK (NOT genuine webcam accuracy)",
+  "webcam_images_saved": false,
+  "eye_cursor_ridge_rmse_norm": 0.0164,
+  "eye_cursor_angular_deg": 0.451,
+  "simple_4_target_buttons": [
+    "Water",
+    "Meal",
+    "Washroom",
+    "Help"
+  ],
+  "patient_to_caregiver_delivery_ms": 0.176,
+  "caregiver_ack_roundtrip_ms": 8.438,
+  "acknowledged_status": "ACKNOWLEDGED",
+  "false_movement_activations": 0,
+  "physical_motor_command": "STOP",
+  "ram_start_mb": 920.54,
+  "ram_end_mb": 920.54
+}

@@ -1,0 +1,1103 @@
+{
+  "selection_basis": "validation_split_only (test_split_untouched)",
+  "selected_schema": "v2_isotropic_geom_84d",
+  "selected_checkpoint": "models/hand/hand_mlp_selected.pt",
+  "schema_specific_selected_checkpoint": "models/hand/hand_mlp_v2_isotropic_geom_84d.pt",
+  "results_by_schema": {
+    "v1_wrist_l2_63d": {
+      "schema_version": "v1_wrist_l2_63d",
+      "checkpoint_path": "models/hand/hand_mlp_v1_wrist_l2_63d.pt",
+      "best_epoch": 60,
+      "epochs_ran": 72,
+      "best_val_loss": 2.50265,
+      "validation_metrics": {
+        "accuracy": 0.63,
+        "macro_f1": 0.6163,
+        "per_class": {
+          "open_palm": {
+            "precision": 0.2723,
+            "recall": 0.61,
+            "f1": 0.3765,
+            "support": 100
+          },
+          "closed_fist": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 100
+          },
+          "point_up": {
+            "precision": 0.9898,
+            "recall": 0.97,
+            "f1": 0.9798,
+            "support": 100
+          },
+          "point_left": {
+            "precision": 0.9333,
+            "recall": 0.56,
+            "f1": 0.7,
+            "support": 100
+          },
+          "point_right": {
+            "precision": 0.9899,
+            "recall": 0.98,
+            "f1": 0.9849,
+            "support": 100
+          },
+          "point_down": {
+            "precision": 0.9346,
+            "recall": 1.0,
+            "f1": 0.9662,
+            "support": 100
+          },
+          "other_hand": {
+            "precision": 0.3258,
+            "recall": 0.29,
+            "f1": 0.3069,
+            "support": 100
+          }
+        },
+        "confusion_matrix": [
+          [
+            61,
+            19,
+            0,
+            0,
+            1,
+            0,
+            19
+          ],
+          [
+            97,
+            0,
+            0,
+            1,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            97,
+            2,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            56,
+            0,
+            5,
+            38
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            98,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            100,
+            0
+          ],
+          [
+            66,
+            4,
+            0,
+            1,
+            0,
+            0,
+            29
+          ]
+        ]
+      },
+      "cpu_inference_latency_ms": {
+        "avg_ms": 0.0709,
+        "median_ms": 0.0677,
+        "p95_ms": 0.0958
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.85533,
+          "val_loss": 1.72564,
+          "val_macro_f1": 0.4011,
+          "val_accuracy": 0.4429
+        },
+        {
+          "epoch": 2,
+          "train_loss": 1.47642,
+          "val_loss": 1.26665,
+          "val_macro_f1": 0.4207,
+          "val_accuracy": 0.4786
+        },
+        {
+          "epoch": 3,
+          "train_loss": 1.00739,
+          "val_loss": 1.08974,
+          "val_macro_f1": 0.4456,
+          "val_accuracy": 0.49
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.79763,
+          "val_loss": 1.12802,
+          "val_macro_f1": 0.6002,
+          "val_accuracy": 0.61
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.68025,
+          "val_loss": 1.25495,
+          "val_macro_f1": 0.5718,
+          "val_accuracy": 0.6029
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.58346,
+          "val_loss": 1.27219,
+          "val_macro_f1": 0.5522,
+          "val_accuracy": 0.5914
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.50647,
+          "val_loss": 1.30667,
+          "val_macro_f1": 0.592,
+          "val_accuracy": 0.6143
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.44866,
+          "val_loss": 1.5036,
+          "val_macro_f1": 0.5836,
+          "val_accuracy": 0.61
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.3973,
+          "val_loss": 1.50948,
+          "val_macro_f1": 0.5801,
+          "val_accuracy": 0.6129
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.36968,
+          "val_loss": 1.46548,
+          "val_macro_f1": 0.5891,
+          "val_accuracy": 0.6114
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.3241,
+          "val_loss": 1.52212,
+          "val_macro_f1": 0.5968,
+          "val_accuracy": 0.6143
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.31154,
+          "val_loss": 1.46538,
+          "val_macro_f1": 0.588,
+          "val_accuracy": 0.6129
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.29461,
+          "val_loss": 1.43809,
+          "val_macro_f1": 0.601,
+          "val_accuracy": 0.6186
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.27915,
+          "val_loss": 1.44592,
+          "val_macro_f1": 0.5983,
+          "val_accuracy": 0.6171
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.26301,
+          "val_loss": 1.62252,
+          "val_macro_f1": 0.586,
+          "val_accuracy": 0.61
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.24996,
+          "val_loss": 1.5987,
+          "val_macro_f1": 0.5875,
+          "val_accuracy": 0.6114
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.24245,
+          "val_loss": 1.51813,
+          "val_macro_f1": 0.6033,
+          "val_accuracy": 0.6171
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.22546,
+          "val_loss": 1.60219,
+          "val_macro_f1": 0.5831,
+          "val_accuracy": 0.6114
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.2329,
+          "val_loss": 1.67983,
+          "val_macro_f1": 0.594,
+          "val_accuracy": 0.6129
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.2319,
+          "val_loss": 1.55545,
+          "val_macro_f1": 0.6005,
+          "val_accuracy": 0.6171
+        },
+        {
+          "epoch": 21,
+          "train_loss": 0.22144,
+          "val_loss": 1.60922,
+          "val_macro_f1": 0.6009,
+          "val_accuracy": 0.6157
+        },
+        {
+          "epoch": 22,
+          "train_loss": 0.20326,
+          "val_loss": 1.70725,
+          "val_macro_f1": 0.5981,
+          "val_accuracy": 0.6171
+        },
+        {
+          "epoch": 23,
+          "train_loss": 0.20345,
+          "val_loss": 1.68376,
+          "val_macro_f1": 0.5926,
+          "val_accuracy": 0.6143
+        },
+        {
+          "epoch": 24,
+          "train_loss": 0.20393,
+          "val_loss": 1.73983,
+          "val_macro_f1": 0.6039,
+          "val_accuracy": 0.6186
+        },
+        {
+          "epoch": 25,
+          "train_loss": 0.18169,
+          "val_loss": 1.76449,
+          "val_macro_f1": 0.5973,
+          "val_accuracy": 0.6157
+        },
+        {
+          "epoch": 26,
+          "train_loss": 0.18235,
+          "val_loss": 1.7455,
+          "val_macro_f1": 0.5979,
+          "val_accuracy": 0.6157
+        },
+        {
+          "epoch": 27,
+          "train_loss": 0.18656,
+          "val_loss": 1.8268,
+          "val_macro_f1": 0.5963,
+          "val_accuracy": 0.6129
+        },
+        {
+          "epoch": 28,
+          "train_loss": 0.18113,
+          "val_loss": 1.80337,
+          "val_macro_f1": 0.6012,
+          "val_accuracy": 0.6157
+        },
+        {
+          "epoch": 29,
+          "train_loss": 0.17742,
+          "val_loss": 1.91698,
+          "val_macro_f1": 0.6006,
+          "val_accuracy": 0.6171
+        },
+        {
+          "epoch": 30,
+          "train_loss": 0.16791,
+          "val_loss": 1.93332,
+          "val_macro_f1": 0.5975,
+          "val_accuracy": 0.6157
+        },
+        {
+          "epoch": 31,
+          "train_loss": 0.17077,
+          "val_loss": 1.95586,
+          "val_macro_f1": 0.5934,
+          "val_accuracy": 0.6129
+        },
+        {
+          "epoch": 32,
+          "train_loss": 0.16298,
+          "val_loss": 2.022,
+          "val_macro_f1": 0.5947,
+          "val_accuracy": 0.6114
+        },
+        {
+          "epoch": 33,
+          "train_loss": 0.15552,
+          "val_loss": 2.03162,
+          "val_macro_f1": 0.5936,
+          "val_accuracy": 0.6129
+        },
+        {
+          "epoch": 34,
+          "train_loss": 0.15431,
+          "val_loss": 2.01664,
+          "val_macro_f1": 0.5996,
+          "val_accuracy": 0.6157
+        },
+        {
+          "epoch": 35,
+          "train_loss": 0.15187,
+          "val_loss": 2.02266,
+          "val_macro_f1": 0.6062,
+          "val_accuracy": 0.6186
+        },
+        {
+          "epoch": 36,
+          "train_loss": 0.14187,
+          "val_loss": 2.04261,
+          "val_macro_f1": 0.5981,
+          "val_accuracy": 0.6143
+        },
+        {
+          "epoch": 37,
+          "train_loss": 0.14404,
+          "val_loss": 2.16383,
+          "val_macro_f1": 0.5972,
+          "val_accuracy": 0.6143
+        },
+        {
+          "epoch": 38,
+          "train_loss": 0.14618,
+          "val_loss": 2.13517,
+          "val_macro_f1": 0.5961,
+          "val_accuracy": 0.6129
+        },
+        {
+          "epoch": 39,
+          "train_loss": 0.15209,
+          "val_loss": 2.12844,
+          "val_macro_f1": 0.6053,
+          "val_accuracy": 0.62
+        },
+        {
+          "epoch": 40,
+          "train_loss": 0.15635,
+          "val_loss": 2.17632,
+          "val_macro_f1": 0.5983,
+          "val_accuracy": 0.6157
+        },
+        {
+          "epoch": 41,
+          "train_loss": 0.13189,
+          "val_loss": 2.2318,
+          "val_macro_f1": 0.5979,
+          "val_accuracy": 0.6129
+        },
+        {
+          "epoch": 42,
+          "train_loss": 0.12939,
+          "val_loss": 2.17884,
+          "val_macro_f1": 0.6002,
+          "val_accuracy": 0.6143
+        },
+        {
+          "epoch": 43,
+          "train_loss": 0.13463,
+          "val_loss": 2.28674,
+          "val_macro_f1": 0.6019,
+          "val_accuracy": 0.6143
+        },
+        {
+          "epoch": 44,
+          "train_loss": 0.12515,
+          "val_loss": 2.1691,
+          "val_macro_f1": 0.6064,
+          "val_accuracy": 0.6186
+        },
+        {
+          "epoch": 45,
+          "train_loss": 0.13143,
+          "val_loss": 2.36125,
+          "val_macro_f1": 0.5952,
+          "val_accuracy": 0.6129
+        },
+        {
+          "epoch": 46,
+          "train_loss": 0.11787,
+          "val_loss": 2.26651,
+          "val_macro_f1": 0.6004,
+          "val_accuracy": 0.6171
+        },
+        {
+          "epoch": 47,
+          "train_loss": 0.13145,
+          "val_loss": 2.28534,
+          "val_macro_f1": 0.6088,
+          "val_accuracy": 0.6214
+        },
+        {
+          "epoch": 48,
+          "train_loss": 0.11849,
+          "val_loss": 2.33881,
+          "val_macro_f1": 0.5955,
+          "val_accuracy": 0.6129
+        },
+        {
+          "epoch": 49,
+          "train_loss": 0.12272,
+          "val_loss": 2.36892,
+          "val_macro_f1": 0.6078,
+          "val_accuracy": 0.6186
+        },
+        {
+          "epoch": 50,
+          "train_loss": 0.12076,
+          "val_loss": 2.33108,
+          "val_macro_f1": 0.6066,
+          "val_accuracy": 0.62
+        },
+        {
+          "epoch": 51,
+          "train_loss": 0.11809,
+          "val_loss": 2.47719,
+          "val_macro_f1": 0.5931,
+          "val_accuracy": 0.6114
+        },
+        {
+          "epoch": 52,
+          "train_loss": 0.11726,
+          "val_loss": 2.43435,
+          "val_macro_f1": 0.5997,
+          "val_accuracy": 0.6171
+        },
+        {
+          "epoch": 53,
+          "train_loss": 0.12183,
+          "val_loss": 2.47759,
+          "val_macro_f1": 0.593,
+          "val_accuracy": 0.6114
+        },
+        {
+          "epoch": 54,
+          "train_loss": 0.10562,
+          "val_loss": 2.43659,
+          "val_macro_f1": 0.6074,
+          "val_accuracy": 0.6214
+        },
+        {
+          "epoch": 55,
+          "train_loss": 0.11057,
+          "val_loss": 2.49136,
+          "val_macro_f1": 0.5986,
+          "val_accuracy": 0.6129
+        },
+        {
+          "epoch": 56,
+          "train_loss": 0.11213,
+          "val_loss": 2.57719,
+          "val_macro_f1": 0.5946,
+          "val_accuracy": 0.6129
+        },
+        {
+          "epoch": 57,
+          "train_loss": 0.11502,
+          "val_loss": 2.49326,
+          "val_macro_f1": 0.6049,
+          "val_accuracy": 0.6186
+        },
+        {
+          "epoch": 58,
+          "train_loss": 0.1176,
+          "val_loss": 2.44606,
+          "val_macro_f1": 0.6066,
+          "val_accuracy": 0.6186
+        },
+        {
+          "epoch": 59,
+          "train_loss": 0.11395,
+          "val_loss": 2.53586,
+          "val_macro_f1": 0.6126,
+          "val_accuracy": 0.6243
+        },
+        {
+          "epoch": 60,
+          "train_loss": 0.11854,
+          "val_loss": 2.50265,
+          "val_macro_f1": 0.6163,
+          "val_accuracy": 0.63
+        },
+        {
+          "epoch": 61,
+          "train_loss": 0.12255,
+          "val_loss": 2.60032,
+          "val_macro_f1": 0.6071,
+          "val_accuracy": 0.62
+        },
+        {
+          "epoch": 62,
+          "train_loss": 0.11115,
+          "val_loss": 2.61837,
+          "val_macro_f1": 0.603,
+          "val_accuracy": 0.6157
+        },
+        {
+          "epoch": 63,
+          "train_loss": 0.1106,
+          "val_loss": 2.71023,
+          "val_macro_f1": 0.5994,
+          "val_accuracy": 0.6143
+        },
+        {
+          "epoch": 64,
+          "train_loss": 0.10125,
+          "val_loss": 2.57226,
+          "val_macro_f1": 0.5991,
+          "val_accuracy": 0.6157
+        },
+        {
+          "epoch": 65,
+          "train_loss": 0.0952,
+          "val_loss": 2.70495,
+          "val_macro_f1": 0.6012,
+          "val_accuracy": 0.6143
+        },
+        {
+          "epoch": 66,
+          "train_loss": 0.10245,
+          "val_loss": 2.63783,
+          "val_macro_f1": 0.6082,
+          "val_accuracy": 0.62
+        },
+        {
+          "epoch": 67,
+          "train_loss": 0.09544,
+          "val_loss": 2.66674,
+          "val_macro_f1": 0.5967,
+          "val_accuracy": 0.6129
+        },
+        {
+          "epoch": 68,
+          "train_loss": 0.10353,
+          "val_loss": 2.69565,
+          "val_macro_f1": 0.6011,
+          "val_accuracy": 0.6143
+        },
+        {
+          "epoch": 69,
+          "train_loss": 0.09069,
+          "val_loss": 2.68611,
+          "val_macro_f1": 0.6118,
+          "val_accuracy": 0.6243
+        },
+        {
+          "epoch": 70,
+          "train_loss": 0.09454,
+          "val_loss": 2.7467,
+          "val_macro_f1": 0.6002,
+          "val_accuracy": 0.6157
+        },
+        {
+          "epoch": 71,
+          "train_loss": 0.08648,
+          "val_loss": 2.76006,
+          "val_macro_f1": 0.6032,
+          "val_accuracy": 0.6171
+        },
+        {
+          "epoch": 72,
+          "train_loss": 0.08995,
+          "val_loss": 2.83687,
+          "val_macro_f1": 0.5958,
+          "val_accuracy": 0.6129
+        }
+      ]
+    },
+    "v2_isotropic_geom_84d": {
+      "schema_version": "v2_isotropic_geom_84d",
+      "checkpoint_path": "models/hand/hand_mlp_v2_isotropic_geom_84d.pt",
+      "best_epoch": 2,
+      "epochs_ran": 14,
+      "best_val_loss": 1.03266,
+      "validation_metrics": {
+        "accuracy": 0.6986,
+        "macro_f1": 0.6581,
+        "per_class": {
+          "open_palm": {
+            "precision": 0.1484,
+            "recall": 0.19,
+            "f1": 0.1667,
+            "support": 100
+          },
+          "closed_fist": {
+            "precision": 0.5298,
+            "recall": 0.8,
+            "f1": 0.6375,
+            "support": 100
+          },
+          "point_up": {
+            "precision": 0.9898,
+            "recall": 0.97,
+            "f1": 0.9798,
+            "support": 100
+          },
+          "point_left": {
+            "precision": 0.93,
+            "recall": 0.93,
+            "f1": 0.93,
+            "support": 100
+          },
+          "point_right": {
+            "precision": 0.8547,
+            "recall": 1.0,
+            "f1": 0.9217,
+            "support": 100
+          },
+          "point_down": {
+            "precision": 0.9434,
+            "recall": 1.0,
+            "f1": 0.9709,
+            "support": 100
+          },
+          "other_hand": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 100
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            64,
+            0,
+            0,
+            17,
+            0,
+            0
+          ],
+          [
+            18,
+            80,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            97,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            93,
+            0,
+            6,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            100,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            100,
+            0
+          ],
+          [
+            91,
+            7,
+            0,
+            2,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "cpu_inference_latency_ms": {
+        "avg_ms": 0.0699,
+        "median_ms": 0.0683,
+        "p95_ms": 0.0795
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.82984,
+          "val_loss": 1.62954,
+          "val_macro_f1": 0.6046,
+          "val_accuracy": 0.61
+        },
+        {
+          "epoch": 2,
+          "train_loss": 1.31126,
+          "val_loss": 1.03266,
+          "val_macro_f1": 0.6581,
+          "val_accuracy": 0.6986
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.78398,
+          "val_loss": 0.8397,
+          "val_macro_f1": 0.6124,
+          "val_accuracy": 0.6329
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.5489,
+          "val_loss": 0.82302,
+          "val_macro_f1": 0.6509,
+          "val_accuracy": 0.6671
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.44336,
+          "val_loss": 0.9225,
+          "val_macro_f1": 0.6149,
+          "val_accuracy": 0.62
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.37812,
+          "val_loss": 0.9195,
+          "val_macro_f1": 0.6293,
+          "val_accuracy": 0.6371
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.34248,
+          "val_loss": 0.9222,
+          "val_macro_f1": 0.6371,
+          "val_accuracy": 0.63
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.30416,
+          "val_loss": 1.16688,
+          "val_macro_f1": 0.5837,
+          "val_accuracy": 0.6014
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.28866,
+          "val_loss": 1.11327,
+          "val_macro_f1": 0.585,
+          "val_accuracy": 0.6057
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.27028,
+          "val_loss": 1.10141,
+          "val_macro_f1": 0.5826,
+          "val_accuracy": 0.6043
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.23336,
+          "val_loss": 1.11509,
+          "val_macro_f1": 0.5907,
+          "val_accuracy": 0.6043
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.23903,
+          "val_loss": 1.18429,
+          "val_macro_f1": 0.5917,
+          "val_accuracy": 0.6071
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.22472,
+          "val_loss": 1.19483,
+          "val_macro_f1": 0.6045,
+          "val_accuracy": 0.6171
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.21813,
+          "val_loss": 1.22758,
+          "val_macro_f1": 0.603,
+          "val_accuracy": 0.6143
+        }
+      ]
+    },
+    "v2_isotropic_geom_86d": {
+      "schema_version": "v2_isotropic_geom_86d",
+      "checkpoint_path": "models/hand/hand_mlp_v2_isotropic_geom_86d.pt",
+      "best_epoch": 4,
+      "epochs_ran": 16,
+      "best_val_loss": 0.84518,
+      "validation_metrics": {
+        "accuracy": 0.6629,
+        "macro_f1": 0.6524,
+        "per_class": {
+          "open_palm": {
+            "precision": 0.121,
+            "recall": 0.15,
+            "f1": 0.1339,
+            "support": 100
+          },
+          "closed_fist": {
+            "precision": 0.4734,
+            "recall": 0.8,
+            "f1": 0.5948,
+            "support": 100
+          },
+          "point_up": {
+            "precision": 0.99,
+            "recall": 0.99,
+            "f1": 0.99,
+            "support": 100
+          },
+          "point_left": {
+            "precision": 0.9565,
+            "recall": 0.66,
+            "f1": 0.7811,
+            "support": 100
+          },
+          "point_right": {
+            "precision": 1.0,
+            "recall": 0.99,
+            "f1": 0.995,
+            "support": 100
+          },
+          "point_down": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 100
+          },
+          "other_hand": {
+            "precision": 0.1282,
+            "recall": 0.05,
+            "f1": 0.0719,
+            "support": 100
+          }
+        },
+        "confusion_matrix": [
+          [
+            15,
+            84,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            19,
+            80,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            99,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            1,
+            66,
+            0,
+            0,
+            31
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            99,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            100,
+            0
+          ],
+          [
+            88,
+            5,
+            0,
+            2,
+            0,
+            0,
+            5
+          ]
+        ]
+      },
+      "cpu_inference_latency_ms": {
+        "avg_ms": 0.0689,
+        "median_ms": 0.0671,
+        "p95_ms": 0.0807
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.82012,
+          "val_loss": 1.6459,
+          "val_macro_f1": 0.5841,
+          "val_accuracy": 0.6129
+        },
+        {
+          "epoch": 2,
+          "train_loss": 1.28664,
+          "val_loss": 1.06099,
+          "val_macro_f1": 0.6353,
+          "val_accuracy": 0.6586
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.77358,
+          "val_loss": 0.89724,
+          "val_macro_f1": 0.6175,
+          "val_accuracy": 0.6343
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.54171,
+          "val_loss": 0.84518,
+          "val_macro_f1": 0.6524,
+          "val_accuracy": 0.6629
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.42213,
+          "val_loss": 0.92441,
+          "val_macro_f1": 0.6279,
+          "val_accuracy": 0.6257
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.38388,
+          "val_loss": 0.92009,
+          "val_macro_f1": 0.6447,
+          "val_accuracy": 0.6443
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.35454,
+          "val_loss": 0.9351,
+          "val_macro_f1": 0.6298,
+          "val_accuracy": 0.6171
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.32335,
+          "val_loss": 1.199,
+          "val_macro_f1": 0.5857,
+          "val_accuracy": 0.6014
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.29079,
+          "val_loss": 1.17417,
+          "val_macro_f1": 0.5837,
+          "val_accuracy": 0.6029
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.27725,
+          "val_loss": 1.09491,
+          "val_macro_f1": 0.5976,
+          "val_accuracy": 0.6114
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.26225,
+          "val_loss": 1.20707,
+          "val_macro_f1": 0.5886,
+          "val_accuracy": 0.6014
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.24744,
+          "val_loss": 1.15694,
+          "val_macro_f1": 0.5917,
+          "val_accuracy": 0.6071
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.23472,
+          "val_loss": 1.19127,
+          "val_macro_f1": 0.6129,
+          "val_accuracy": 0.6229
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.22447,
+          "val_loss": 1.20643,
+          "val_macro_f1": 0.6182,
+          "val_accuracy": 0.6257
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.21631,
+          "val_loss": 1.39379,
+          "val_macro_f1": 0.592,
+          "val_accuracy": 0.6057
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.19695,
+          "val_loss": 1.41299,
+          "val_macro_f1": 0.5874,
+          "val_accuracy": 0.6014
+        }
+      ]
+    }
+  }
+}

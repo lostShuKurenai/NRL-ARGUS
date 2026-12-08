@@ -1,0 +1,82 @@
+{
+  "dataset": "MPIIFaceGaze",
+  "source_dir": "/tmp/mpiifacegaze_pilot_raw/Data",
+  "output_npz": "/tmp/mpiifacegaze_pilot_450.npz",
+  "attempted_samples": 450,
+  "accepted_samples": 450,
+  "rejected_counts": {
+    "parse_error": 0,
+    "missing_or_corrupt_image": 0,
+    "invalid_eye_crop": 0
+  },
+  "participant_counts": {
+    "p00": 30,
+    "p01": 30,
+    "p02": 30,
+    "p03": 30,
+    "p04": 30,
+    "p05": 30,
+    "p06": 30,
+    "p07": 30,
+    "p08": 30,
+    "p09": 30,
+    "p10": 30,
+    "p11": 30,
+    "p12": 30,
+    "p13": 30,
+    "p14": 30
+  },
+  "participant_splits": {
+    "train": [
+      "p02",
+      "p03",
+      "p05",
+      "p06",
+      "p07",
+      "p08",
+      "p09",
+      "p12",
+      "p13",
+      "p14"
+    ],
+    "val": [
+      "p04",
+      "p11"
+    ],
+    "test": [
+      "p00",
+      "p01",
+      "p10"
+    ]
+  },
+  "participant_split_verification": {
+    "disjoint": true,
+    "train_participants": 10,
+    "val_participants": 2,
+    "test_participants": 3
+  },
+  "split_sample_counts": {
+    "train": 300,
+    "val": 60,
+    "test": 90
+  },
+  "gaze_label_distribution": {
+    "yaw_deg_min": -30.51,
+    "yaw_deg_max": 26.05,
+    "yaw_deg_mean": 1.86,
+    "yaw_deg_std": 10.38,
+    "pitch_deg_min": -35.52,
+    "pitch_deg_max": 11.35,
+    "pitch_deg_mean": -9.05,
+    "pitch_deg_std": 8.23
+  },
+  "eye_crop_quality": {
+    "mean_brightness_0_255": 82.55,
+    "mean_contrast_std": 31.81,
+    "mean_laplacian_sharpness": 80.67,
+    "min_eye_span_px": 23.02,
+    "mean_eye_span_px": 49.12,
+    "dark_crops_lt_25": 68,
+    "low_sharpness_crops_lt_40": 428
+  }
+}

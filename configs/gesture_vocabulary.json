@@ -1,0 +1,103 @@
+{
+  "schema_version": "p2_2_gesture_vocab_v1",
+  "project": "NRL_ARGUS",
+  "phase": "P2.2",
+  "movement_commands_enabled": false,
+  "default_command": "STOP",
+  "feature_schema_baseline": "v1_wrist_l2_63d",
+  "feature_schema_proposed": "v2_isotropic_geom_86d",
+  "camera_mirrored": false,
+  "navigation_gestures": {
+    "open_palm": {
+      "label": "OPEN_PALM",
+      "command": "STOP",
+      "trainable": true,
+      "emergency_stop": false,
+      "simulation_only": false,
+      "hardware_allowed": true,
+      "description": "Immediate intentional stop; overrides steering signals."
+    },
+    "closed_fist": {
+      "label": "CLOSED_FIST",
+      "command": "STOP",
+      "trainable": true,
+      "emergency_stop": true,
+      "simulation_only": false,
+      "hardware_allowed": true,
+      "description": "Latching emergency STOP requiring explicit reset."
+    },
+    "point_up": {
+      "label": "POINT_UP",
+      "command": "FORWARD",
+      "trainable": true,
+      "emergency_stop": false,
+      "simulation_only": false,
+      "hardware_allowed": false,
+      "description": "Forward movement (requires armed state and temporal confirmation in future phases)."
+    },
+    "point_left": {
+      "label": "POINT_LEFT",
+      "command": "LEFT",
+      "trainable": true,
+      "emergency_stop": false,
+      "simulation_only": false,
+      "hardware_allowed": false,
+      "description": "Turn left (subject to unmirrored camera convention approval)."
+    },
+    "point_right": {
+      "label": "POINT_RIGHT",
+      "command": "RIGHT",
+      "trainable": true,
+      "emergency_stop": false,
+      "simulation_only": false,
+      "hardware_allowed": false,
+      "description": "Turn right (subject to unmirrored camera convention approval)."
+    },
+    "point_down": {
+      "label": "POINT_DOWN",
+      "command": "BACKWARD",
+      "trainable": true,
+      "emergency_stop": false,
+      "simulation_only": true,
+      "hardware_allowed": false,
+      "description": "Reverse movement; simulation only due to rear visibility and mobility constraints."
+    },
+    "other_hand": {
+      "label": "OTHER_HAND",
+      "command": "STOP",
+      "trainable": true,
+      "emergency_stop": false,
+      "simulation_only": false,
+      "hardware_allowed": true,
+      "description": "Provisional negative/background class for non-command hand poses (resting, adjusting, transitioning)."
+    }
+  },
+  "runtime_non_trainable_states": {
+    "unknown": {
+      "label": "UNKNOWN",
+      "command": "STOP",
+      "trainable": false,
+      "role": "rejection_outcome",
+      "description": "Low-confidence, ambiguous-margin, or invalid-feature rejection; always forces STOP."
+    },
+    "no_hand": {
+      "label": "NO_HAND",
+      "command": "STOP",
+      "trainable": false,
+      "role": "missing_input_state",
+      "description": "Programmatic state when 0 hands are detected; never converted to a zero-vector feature."
+    }
+  },
+  "communication_mode": {
+    "isolated_from_navigation": true,
+    "wheelchair_command_during_communication": "STOP",
+    "intents": [
+      "water",
+      "food",
+      "medicine",
+      "assistance",
+      "reposition_comfort",
+      "clear_alert"
+    ]
+  }
+}

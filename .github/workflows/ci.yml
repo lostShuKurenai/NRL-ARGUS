@@ -1,0 +1,83 @@
+name: Public CI Checks (NRL_ARGUS)
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+permissions:
+  contents: read
+
+jobs:
+  public_ci:
+    name: Public Syntax, Portability, Safety & Model-Independent Tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Check out public repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install runtime & CI test dependencies (without CUDA or heavy training packages)
+        run: |
+          python -m pip install --upgrade pip
+          pip install --extra-index-url https://download.pytorch.org/whl/cpu \
+            "numpy>=2.0,<3.0" "opencv-contrib-python>=4.10" "mediapipe>=0.10.30" \
+            "onnxruntime>=1.18.0" "torch>=2.5.0" "pillow>=10.0.0"
+
+      - name: Compile Python sources and check shell script syntax
+        run: |
+          python -m compileall -q src scripts tests main.py
+          bash -n scripts/launch_argus.sh scripts/launch_intel_demo.sh scripts/install_raspberry_pi.sh
+
+      - name: Public repository integrity & secret/path audit
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import json, sys
+
+          repo = Path(".")
+          forbidden_dirs = [".venv", ".venv_pi", "data", "backup", "models/gaze/registry", "models/gaze/backups"]
+          for d in forbidden_dirs:
+              assert not (repo / d).exists(), f"Forbidden local dir present in public repo: {d}"
+
+          # No binary model weights, SQLite DBs, or private user paths in source
+          bad_exts = {".pt", ".pth", ".onnx", ".task", ".npz", ".db", ".sqlite", ".pem", ".key"}
+          found_bin = [str(p) for p in repo.rglob("*") if p.is_file() and p.suffix.lower() in bad_exts and ".git" not in p.parts]
+          assert not found_bin, f"Forbidden binary/sensitive files found: {found_bin}"
+
+          for folder in ("src", "scripts", "configs"):
+              for p in (repo / folder).rglob("*"):
+                  if p.is_file() and p.suffix in (".py", ".sh", ".json"):
+                      txt = p.read_text(encoding="utf-8", errors="ignore")
+                      assert "/home/dipesh" not in txt, f"Hardcoded username path in {p}"
+
+          manifest = json.loads((repo / "models/MODEL_MANIFEST.json").read_text(encoding="utf-8"))
+          assert len(manifest.get("models", [])) >= 4
+          print("Public repository integrity check passed cleanly.")
+          PY
+
+      - name: Run model-independent core & safety test modules
+        env:
+          ARGUS_PUBLIC_CI: "1"
+        run: |
+          python -m unittest -v \
+            tests.test_safety_and_commands \
+            tests.test_multimodal_state_machine \
+            tests.test_camera \
+            tests.test_benchmark \
+            tests.test_gesture_specification \
+            tests.test_usability_and_workflows \
+            tests.test_p15_reach_suite \
+            tests.test_p17_watch_and_supervisor \
+            tests.test_p18_companion \
+            tests.test_p19_link_and_edge \
+            tests.test_p20_platform_e2e \
+            tests.test_p21_1_live_integration \
+            tests.test_p22_release_engineering

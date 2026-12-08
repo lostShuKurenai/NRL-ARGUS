@@ -1,0 +1,170 @@
+{
+  "experiment": "P10_extended_staged_cpu_gazenet_ds_cnn",
+  "default_gaze_backend_changed": false,
+  "p8_baseline_2250_val_deg": 10.3419,
+  "stage_a": {
+    "stage": "stage_a",
+    "preprocessing": {
+      "cache_reused": false,
+      "npz_cache": "/tmp/mpii_p10_stage_a_7500.npz",
+      "accepted_samples": 7499,
+      "rejected_samples": null
+    },
+    "split_counts": {
+      "train": 5000,
+      "val": 1000,
+      "test": 1499
+    },
+    "epochs_ran": 10,
+    "best_epoch": 8,
+    "wall_time_s": 587.89,
+    "peak_rss_mb": 1133.07,
+    "parameters": {
+      "total_params": 97146,
+      "trainable_params": 97146
+    },
+    "val_metrics": {
+      "samples": 1000,
+      "loss": 0.05193,
+      "mean_angular_error_deg": 6.4034,
+      "median_angular_error_deg": 5.8222,
+      "p95_angular_error_deg": 13.5357,
+      "yaw_mae_deg": 4.7548,
+      "pitch_mae_deg": 3.4158,
+      "per_participant": {
+        "p04": {
+          "samples": 500,
+          "mean_angular_error_deg": 6.9131,
+          "median_angular_error_deg": 6.2332,
+          "p95_angular_error_deg": 15.3565
+        },
+        "p11": {
+          "samples": 500,
+          "mean_angular_error_deg": 5.8936,
+          "median_angular_error_deg": 5.368,
+          "p95_angular_error_deg": 12.709
+        }
+      }
+    },
+    "test_participant_disjoint": {
+      "samples": 1499,
+      "loss": 0.05588,
+      "mean_angular_error_deg": 6.7514,
+      "median_angular_error_deg": 6.1466,
+      "p95_angular_error_deg": 13.7554,
+      "yaw_mae_deg": 4.4633,
+      "pitch_mae_deg": 4.1681,
+      "per_participant": {
+        "p00": {
+          "samples": 500,
+          "mean_angular_error_deg": 5.0038,
+          "median_angular_error_deg": 4.528,
+          "p95_angular_error_deg": 10.5717
+        },
+        "p01": {
+          "samples": 500,
+          "mean_angular_error_deg": 6.4415,
+          "median_angular_error_deg": 6.0071,
+          "p95_angular_error_deg": 12.474
+        },
+        "p10": {
+          "samples": 499,
+          "mean_angular_error_deg": 8.8131,
+          "median_angular_error_deg": 8.7336,
+          "p95_angular_error_deg": 15.2078
+        }
+      }
+    },
+    "cpu_latency_benchmark": {
+      "avg_ms": 6.652,
+      "median_ms": 6.448,
+      "p95_ms": 7.885
+    },
+    "checkpoint_path": "models/gaze_net_exp/stage_a_7500/argus_gazenet_stage_a_ds_cnn.pt",
+    "resume_checkpoint_path": "models/gaze_net_exp/stage_a_7500/argus_gazenet_resume_state.pt"
+  },
+  "stage_b": {
+    "executed": true,
+    "stage": "stage_b",
+    "preprocessing": {
+      "cache_reused": false,
+      "npz_cache": "/tmp/mpii_p10_stage_b_15000.npz",
+      "accepted_samples": 14997,
+      "rejected_samples": null
+    },
+    "split_counts": {
+      "train": 9998,
+      "val": 2000,
+      "test": 2999
+    },
+    "epochs_ran": 12,
+    "best_epoch": 11,
+    "wall_time_s": 1282.25,
+    "peak_rss_mb": 1319.34,
+    "parameters": {
+      "total_params": 97146,
+      "trainable_params": 97146
+    },
+    "val_metrics": {
+      "samples": 2000,
+      "loss": 0.0406,
+      "mean_angular_error_deg": 5.3556,
+      "median_angular_error_deg": 4.8026,
+      "p95_angular_error_deg": 11.1884,
+      "yaw_mae_deg": 3.82,
+      "pitch_mae_deg": 3.0302,
+      "per_participant": {
+        "p04": {
+          "samples": 1000,
+          "mean_angular_error_deg": 5.306,
+          "median_angular_error_deg": 4.7666,
+          "p95_angular_error_deg": 11.1322
+        },
+        "p11": {
+          "samples": 1000,
+          "mean_angular_error_deg": 5.4052,
+          "median_angular_error_deg": 4.8463,
+          "p95_angular_error_deg": 11.1884
+        }
+      }
+    },
+    "test_participant_disjoint": {
+      "samples": 2999,
+      "loss": 0.04731,
+      "mean_angular_error_deg": 5.9333,
+      "median_angular_error_deg": 5.4329,
+      "p95_angular_error_deg": 12.0102,
+      "yaw_mae_deg": 3.5843,
+      "pitch_mae_deg": 4.0963,
+      "per_participant": {
+        "p00": {
+          "samples": 1000,
+          "mean_angular_error_deg": 4.7069,
+          "median_angular_error_deg": 4.389,
+          "p95_angular_error_deg": 9.5792
+        },
+        "p01": {
+          "samples": 1000,
+          "mean_angular_error_deg": 5.2002,
+          "median_angular_error_deg": 4.8811,
+          "p95_angular_error_deg": 10.0418
+        },
+        "p10": {
+          "samples": 999,
+          "mean_angular_error_deg": 7.8947,
+          "median_angular_error_deg": 7.9597,
+          "p95_angular_error_deg": 13.7749
+        }
+      }
+    },
+    "cpu_latency_benchmark": {
+      "avg_ms": 6.952,
+      "median_ms": 6.459,
+      "p95_ms": 10.508
+    },
+    "checkpoint_path": "models/gaze_net_exp/stage_b_15000/argus_gazenet_stage_b_ds_cnn.pt",
+    "resume_checkpoint_path": "models/gaze_net_exp/stage_b_15000/argus_gazenet_resume_state.pt"
+  },
+  "total_wall_time_s": 587.93,
+  "combined_wall_time_s": 1870.14
+}

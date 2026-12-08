@@ -1,0 +1,54 @@
+{
+  "schema_version": "p16_gesture_vocabulary_proposal_v1",
+  "status": "PLAN_ONLY_DO_NOT_RELABEL_HAND_V2",
+  "active_production_default": "configs/gesture_vocabulary.json (Hand V2 7-class)",
+  "feature_schema": "v2_isotropic_geom_86d",
+  "backward_compatible_v2_classes": [
+    "OPEN_PALM",
+    "CLOSED_FIST",
+    "POINT_UP",
+    "POINT_LEFT",
+    "POINT_RIGHT",
+    "POINT_DOWN",
+    "OTHER_HAND"
+  ],
+  "proposed_p16_assistive_gestures": {
+    "YES": {
+      "intended_role": "patient_quick_confirm_yes",
+      "recommended_pose": "thumbs_up_clear_vertical",
+      "mobility_allowed": false,
+      "min_participants": 10,
+      "hold_frames_min": 5
+    },
+    "NO": {
+      "intended_role": "patient_quick_cancel_no",
+      "recommended_pose": "thumbs_down_or_flat_swipe_hold",
+      "mobility_allowed": false,
+      "min_participants": 10,
+      "hold_frames_min": 5
+    },
+    "HELP": {
+      "intended_role": "raise_help_request",
+      "recommended_pose": "two_finger_peace_or_sos_hold_distinct_from_open_palm",
+      "mobility_allowed": false,
+      "escalates_to_supervisor": "HELP_REQUEST",
+      "min_participants": 10,
+      "hold_frames_min": 8
+    },
+    "REST": {
+      "intended_role": "enter_rest_eyes_mode_safely",
+      "recommended_pose": "three_finger_salute_hold",
+      "mobility_allowed": false,
+      "min_participants": 10,
+      "hold_frames_min": 8
+    },
+    "EMERGENCY": {
+      "intended_role": "urgent_emergency_alert_and_mobility_lock",
+      "recommended_pose": "sustained_closed_fist_1.2s_or_dedicated_sign_with_estop_guard",
+      "mobility_allowed": false,
+      "note": "Must remain strictly distinguishable from transient navigation CLOSED_FIST E-STOP or supersede via latched STOP + HELP_REQUEST",
+      "min_participants": 10,
+      "hold_frames_min": 12
+    }
+  }
+}

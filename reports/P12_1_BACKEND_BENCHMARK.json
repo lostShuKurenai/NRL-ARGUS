@@ -1,0 +1,251 @@
+{
+  "machine": {
+    "platform": "Linux-7.2.11-arch1-1-x86_64-with-glibc2.44",
+    "processor": "",
+    "logical_cpus": 12,
+    "python": "3.14.8"
+  },
+  "benchmark_scope_note": "Isolated subprocess per (backend, threads) on local host CPU using 30fps paced OpenCVCamera fixture over cached MPIIFaceGaze frames; not Raspberry Pi 4 hardware measurements.",
+  "results": [
+    {
+      "backend": "gazenet_ds_cnn_full",
+      "threads": 2,
+      "model_only": {
+        "mean_ms": 8.442,
+        "median_ms": 8.429,
+        "p95_ms": 8.934,
+        "theoretical_max_fps": 118.5
+      },
+      "e2e_pipeline": {
+        "frames_processed": 45,
+        "valid_gaze_predictions": 45,
+        "mean_ms": 32.808,
+        "median_ms": 32.623,
+        "p95_ms": 34.744,
+        "pipeline_fps_achieved": 30.04,
+        "pipeline_processing_capacity_fps": 30.48,
+        "cpu_usage_pct_single_core": 181.8,
+        "cpu_usage_pct_total_logical_cpus": 15.1,
+        "rss_mb": 426.57,
+        "peak_rss_mb": 426.57,
+        "dropped_stale_frames_30fps_source": 0
+      }
+    },
+    {
+      "backend": "gazenet_ds_cnn_onnx",
+      "threads": 2,
+      "model_only": {
+        "mean_ms": 1.721,
+        "median_ms": 1.555,
+        "p95_ms": 1.721,
+        "theoretical_max_fps": 581.0
+      },
+      "e2e_pipeline": {
+        "frames_processed": 45,
+        "valid_gaze_predictions": 45,
+        "mean_ms": 24.61,
+        "median_ms": 25.095,
+        "p95_ms": 26.818,
+        "pipeline_fps_achieved": 30.2,
+        "pipeline_processing_capacity_fps": 40.63,
+        "cpu_usage_pct_single_core": 189.0,
+        "cpu_usage_pct_total_logical_cpus": 15.8,
+        "rss_mb": 460.88,
+        "peak_rss_mb": 460.88,
+        "dropped_stale_frames_30fps_source": 0
+      }
+    },
+    {
+      "backend": "gazenet_mobilenetv3_full",
+      "threads": 2,
+      "model_only": {
+        "mean_ms": 13.317,
+        "median_ms": 13.283,
+        "p95_ms": 13.72,
+        "theoretical_max_fps": 75.1
+      },
+      "e2e_pipeline": {
+        "frames_processed": 45,
+        "valid_gaze_predictions": 45,
+        "mean_ms": 36.494,
+        "median_ms": 37.214,
+        "p95_ms": 40.583,
+        "pipeline_fps_achieved": 27.39,
+        "pipeline_processing_capacity_fps": 27.4,
+        "cpu_usage_pct_single_core": 188.1,
+        "cpu_usage_pct_total_logical_cpus": 15.7,
+        "rss_mb": 524.56,
+        "peak_rss_mb": 524.56,
+        "dropped_stale_frames_30fps_source": 4
+      }
+    },
+    {
+      "backend": "gazenet_mobilenetv3_onnx",
+      "threads": 2,
+      "model_only": {
+        "mean_ms": 1.847,
+        "median_ms": 1.728,
+        "p95_ms": 1.951,
+        "theoretical_max_fps": 541.4
+      },
+      "e2e_pipeline": {
+        "frames_processed": 45,
+        "valid_gaze_predictions": 45,
+        "mean_ms": 25.181,
+        "median_ms": 25.362,
+        "p95_ms": 26.421,
+        "pipeline_fps_achieved": 30.05,
+        "pipeline_processing_capacity_fps": 39.71,
+        "cpu_usage_pct_single_core": 190.8,
+        "cpu_usage_pct_total_logical_cpus": 15.9,
+        "rss_mb": 562.72,
+        "peak_rss_mb": 562.72,
+        "dropped_stale_frames_30fps_source": 0
+      }
+    },
+    {
+      "backend": "hybrid_gaze_v2",
+      "threads": 2,
+      "model_only": {
+        "mean_ms": 24.268,
+        "median_ms": 24.26,
+        "p95_ms": 25.802,
+        "theoretical_max_fps": 41.2
+      },
+      "e2e_pipeline": {
+        "frames_processed": 45,
+        "valid_gaze_predictions": 45,
+        "mean_ms": 48.321,
+        "median_ms": 50.131,
+        "p95_ms": 55.603,
+        "pipeline_fps_achieved": 20.69,
+        "pipeline_processing_capacity_fps": 20.69,
+        "cpu_usage_pct_single_core": 192.3,
+        "cpu_usage_pct_total_logical_cpus": 16.0,
+        "rss_mb": 529.73,
+        "peak_rss_mb": 529.73,
+        "dropped_stale_frames_30fps_source": 19
+      }
+    },
+    {
+      "backend": "gazenet_ds_cnn_full",
+      "threads": 4,
+      "model_only": {
+        "mean_ms": 5.613,
+        "median_ms": 5.496,
+        "p95_ms": 5.881,
+        "theoretical_max_fps": 178.2
+      },
+      "e2e_pipeline": {
+        "frames_processed": 45,
+        "valid_gaze_predictions": 45,
+        "mean_ms": 23.889,
+        "median_ms": 23.868,
+        "p95_ms": 25.391,
+        "pipeline_fps_achieved": 30.17,
+        "pipeline_processing_capacity_fps": 41.86,
+        "cpu_usage_pct_single_core": 246.4,
+        "cpu_usage_pct_total_logical_cpus": 20.5,
+        "rss_mb": 426.56,
+        "peak_rss_mb": 426.56,
+        "dropped_stale_frames_30fps_source": 0
+      }
+    },
+    {
+      "backend": "gazenet_ds_cnn_onnx",
+      "threads": 4,
+      "model_only": {
+        "mean_ms": 1.044,
+        "median_ms": 0.931,
+        "p95_ms": 1.053,
+        "theoretical_max_fps": 957.7
+      },
+      "e2e_pipeline": {
+        "frames_processed": 45,
+        "valid_gaze_predictions": 45,
+        "mean_ms": 26.569,
+        "median_ms": 25.094,
+        "p95_ms": 31.535,
+        "pipeline_fps_achieved": 30.22,
+        "pipeline_processing_capacity_fps": 37.64,
+        "cpu_usage_pct_single_core": 422.7,
+        "cpu_usage_pct_total_logical_cpus": 35.2,
+        "rss_mb": 460.54,
+        "peak_rss_mb": 460.54,
+        "dropped_stale_frames_30fps_source": 0
+      }
+    },
+    {
+      "backend": "gazenet_mobilenetv3_full",
+      "threads": 4,
+      "model_only": {
+        "mean_ms": 14.059,
+        "median_ms": 13.829,
+        "p95_ms": 15.841,
+        "theoretical_max_fps": 71.1
+      },
+      "e2e_pipeline": {
+        "frames_processed": 45,
+        "valid_gaze_predictions": 45,
+        "mean_ms": 41.622,
+        "median_ms": 43.025,
+        "p95_ms": 46.839,
+        "pipeline_fps_achieved": 24.02,
+        "pipeline_processing_capacity_fps": 24.03,
+        "cpu_usage_pct_single_core": 363.2,
+        "cpu_usage_pct_total_logical_cpus": 30.3,
+        "rss_mb": 522.77,
+        "peak_rss_mb": 522.77,
+        "dropped_stale_frames_30fps_source": 11
+      }
+    },
+    {
+      "backend": "gazenet_mobilenetv3_onnx",
+      "threads": 4,
+      "model_only": {
+        "mean_ms": 1.917,
+        "median_ms": 1.659,
+        "p95_ms": 2.345,
+        "theoretical_max_fps": 521.7
+      },
+      "e2e_pipeline": {
+        "frames_processed": 45,
+        "valid_gaze_predictions": 45,
+        "mean_ms": 28.043,
+        "median_ms": 26.897,
+        "p95_ms": 33.324,
+        "pipeline_fps_achieved": 30.0,
+        "pipeline_processing_capacity_fps": 35.66,
+        "cpu_usage_pct_single_core": 423.5,
+        "cpu_usage_pct_total_logical_cpus": 35.3,
+        "rss_mb": 562.46,
+        "peak_rss_mb": 562.46,
+        "dropped_stale_frames_30fps_source": 0
+      }
+    },
+    {
+      "backend": "hybrid_gaze_v2",
+      "threads": 4,
+      "model_only": {
+        "mean_ms": 20.093,
+        "median_ms": 19.97,
+        "p95_ms": 21.002,
+        "theoretical_max_fps": 49.8
+      },
+      "e2e_pipeline": {
+        "frames_processed": 45,
+        "valid_gaze_predictions": 45,
+        "mean_ms": 43.17,
+        "median_ms": 42.982,
+        "p95_ms": 46.61,
+        "pipeline_fps_achieved": 23.16,
+        "pipeline_processing_capacity_fps": 23.16,
+        "cpu_usage_pct_single_core": 370.5,
+        "cpu_usage_pct_total_logical_cpus": 30.9,
+        "rss_mb": 525.5,
+        "peak_rss_mb": 525.5,
+        "dropped_stale_frames_30fps_source": 13
+      }
+    }
+  ]
+}

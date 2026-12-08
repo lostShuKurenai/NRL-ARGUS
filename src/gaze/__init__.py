@@ -1,0 +1,93 @@
+"""Gaze direction estimation, 5/9-point calibration, and geometric baseline."""
+
+from .base import GazeDirection, GazeEstimate, GazeEstimator
+from .calibration import (
+    CURRENT_GAZE_CALIBRATION_SCHEMA,
+    DEFAULT_GAZE_CALIBRATION_PATH,
+    FIVE_POINT_TARGETS,
+    GazeCalibrationProfile,
+    GazeCalibrationSample,
+    GazeCalibrator,
+    NINE_POINT_TARGETS,
+    assess_calibration_quality,
+    backup_calibration_file,
+    build_optional_pytorch_gaze_regressor,
+    is_current_canthal_calibration,
+    is_fresh_head_compensated_calibration,
+    validate_calibration_profile,
+)
+from .estimator import GeometricGazeEstimator
+from .inference import (
+    SUPPORTED_GAZE_BACKENDS,
+    GazeInferenceConfig,
+    GazeInferenceEngine,
+    GazeInferenceResult,
+    extract_screen_feature_vector,
+    geometric_features_to_continuous_yaw_pitch,
+)
+from .importer import (
+    GazeNetImportValidationResult,
+    import_colab_gazenet_bundle,
+    import_deployment_zip_to_registry,
+    validate_onnx_gazenet_model,
+    validate_pytorch_gazenet_checkpoint,
+)
+from .model_registry import (
+    DEFAULT_MODEL_REGISTRY_PATH,
+    GazeModelEntry,
+    GazeModelRegistry,
+)
+from .screen_estimation import (
+    Direct2DScreenEstimator,
+    DiscreteTargetClassifier,
+    ScreenPlaneGeometry,
+    apply_experimental_target_assist,
+    compare_direct_screen_estimators,
+    evaluate_discrete_target_classifiers,
+    gaze_ray_screen_intersection_baseline,
+    grouped_cv_evaluate_direct_estimator,
+    target_xy_to_discrete_label,
+)
+
+__all__ = [
+    "CURRENT_GAZE_CALIBRATION_SCHEMA",
+    "DEFAULT_GAZE_CALIBRATION_PATH",
+    "DEFAULT_MODEL_REGISTRY_PATH",
+    "Direct2DScreenEstimator",
+    "DiscreteTargetClassifier",
+    "FIVE_POINT_TARGETS",
+    "GazeCalibrationProfile",
+    "GazeCalibrationSample",
+    "GazeCalibrator",
+    "GazeDirection",
+    "GazeEstimate",
+    "GazeEstimator",
+    "GazeInferenceConfig",
+    "GazeInferenceEngine",
+    "GazeInferenceResult",
+    "GazeModelEntry",
+    "GazeModelRegistry",
+    "GazeNetImportValidationResult",
+    "GeometricGazeEstimator",
+    "NINE_POINT_TARGETS",
+    "SUPPORTED_GAZE_BACKENDS",
+    "ScreenPlaneGeometry",
+    "apply_experimental_target_assist",
+    "assess_calibration_quality",
+    "backup_calibration_file",
+    "build_optional_pytorch_gaze_regressor",
+    "compare_direct_screen_estimators",
+    "evaluate_discrete_target_classifiers",
+    "extract_screen_feature_vector",
+    "gaze_ray_screen_intersection_baseline",
+    "geometric_features_to_continuous_yaw_pitch",
+    "grouped_cv_evaluate_direct_estimator",
+    "import_colab_gazenet_bundle",
+    "import_deployment_zip_to_registry",
+    "is_current_canthal_calibration",
+    "is_fresh_head_compensated_calibration",
+    "target_xy_to_discrete_label",
+    "validate_calibration_profile",
+    "validate_onnx_gazenet_model",
+    "validate_pytorch_gazenet_checkpoint",
+]

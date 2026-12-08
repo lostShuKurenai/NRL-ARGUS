@@ -1,0 +1,333 @@
+{
+  "report_id": "P14_PERSONALIZED_CALIBRATION_REPORT",
+  "latest_live_16pt_baseline_reported_by_user": {
+    "gaze_backend": "gazenet_ds_cnn_onnx",
+    "selected_calibration": "learned_calibration_layer",
+    "overall_rmse_norm": 0.2532,
+    "horizontal_rmse_norm": 0.1209,
+    "vertical_rmse_norm": 0.2224,
+    "coverage": 1.0,
+    "mode": "DIAGNOSTIC_ONLY",
+    "note": "Overfitting bug fixed in P14 Milestone D via grouped-CV simplicity ranking."
+  },
+  "synthetic_controlled_calibration_v5_study": {
+    "warning": "Synthetic simulation for Calibration V5 algorithm validation ONLY; not live human webcam accuracy.",
+    "grid_density_comparison": {
+      "9_point": {
+        "target_count": 9,
+        "fit_samples": 36,
+        "selected_calibrator": "linear_ridge",
+        "recommended_mode": "CONTINUOUS_CURSOR",
+        "overall_rmse_norm": 0.0147,
+        "horizontal_rmse_norm": 0.0112,
+        "vertical_rmse_norm": 0.0096,
+        "per_region_error": {
+          "TOP_LEFT": 0.024,
+          "TOP_RIGHT": 0.0087,
+          "BOTTOM_LEFT": 0.0113,
+          "BOTTOM_RIGHT": 0.0067
+        },
+        "adaptive_refinement_targets": [],
+        "explanations": [
+          "continuous_cursor_target_met(RMSE=0.015<=0.070)",
+          "robust_outliers_trimmed(fit=17,val=8)"
+        ],
+        "candidates": {
+          "linear_ridge": {
+            "screen_rmse_norm": 0.0147,
+            "horizontal_rmse_norm": 0.0112,
+            "vertical_rmse_norm": 0.0096,
+            "recommended_mode": "CONTINUOUS_CURSOR"
+          },
+          "independent_xy_ridge": {
+            "screen_rmse_norm": 0.0147,
+            "horizontal_rmse_norm": 0.0112,
+            "vertical_rmse_norm": 0.0096,
+            "recommended_mode": "CONTINUOUS_CURSOR"
+          },
+          "ridge_regression": {
+            "screen_rmse_norm": 0.0168,
+            "horizontal_rmse_norm": 0.0136,
+            "vertical_rmse_norm": 0.0099,
+            "recommended_mode": "CONTINUOUS_CURSOR"
+          },
+          "robust_regression": {
+            "screen_rmse_norm": 0.0168,
+            "horizontal_rmse_norm": 0.0136,
+            "vertical_rmse_norm": 0.0099,
+            "recommended_mode": "CONTINUOUS_CURSOR"
+          },
+          "residual_personalization": {
+            "screen_rmse_norm": 0.0158,
+            "horizontal_rmse_norm": 0.0116,
+            "vertical_rmse_norm": 0.0107,
+            "recommended_mode": "CONTINUOUS_CURSOR"
+          },
+          "learned_calibration_layer": {
+            "screen_rmse_norm": 9.999,
+            "horizontal_rmse_norm": 0.0,
+            "vertical_rmse_norm": 0.0,
+            "recommended_mode": "INSUFFICIENT_DATA_SKIPPED(<36)"
+          }
+        }
+      },
+      "16_point": {
+        "target_count": 16,
+        "fit_samples": 64,
+        "selected_calibrator": "linear_ridge",
+        "recommended_mode": "CONTINUOUS_CURSOR",
+        "overall_rmse_norm": 0.018,
+        "horizontal_rmse_norm": 0.0068,
+        "vertical_rmse_norm": 0.0166,
+        "per_region_error": {
+          "TOP_LEFT": 0.0211,
+          "TOP_RIGHT": 0.0104,
+          "BOTTOM_LEFT": 0.0197,
+          "BOTTOM_RIGHT": 0.0176
+        },
+        "adaptive_refinement_targets": [],
+        "explanations": [
+          "continuous_cursor_target_met(RMSE=0.018<=0.070)",
+          "robust_outliers_trimmed(fit=30,val=8)"
+        ],
+        "candidates": {
+          "linear_ridge": {
+            "screen_rmse_norm": 0.018,
+            "horizontal_rmse_norm": 0.0068,
+            "vertical_rmse_norm": 0.0166,
+            "recommended_mode": "CONTINUOUS_CURSOR"
+          },
+          "independent_xy_ridge": {
+            "screen_rmse_norm": 0.0182,
+            "horizontal_rmse_norm": 0.0068,
+            "vertical_rmse_norm": 0.0169,
+            "recommended_mode": "CONTINUOUS_CURSOR"
+          },
+          "ridge_regression": {
+            "screen_rmse_norm": 0.0184,
+            "horizontal_rmse_norm": 0.0057,
+            "vertical_rmse_norm": 0.0175,
+            "recommended_mode": "CONTINUOUS_CURSOR"
+          },
+          "robust_regression": {
+            "screen_rmse_norm": 0.0184,
+            "horizontal_rmse_norm": 0.0057,
+            "vertical_rmse_norm": 0.0175,
+            "recommended_mode": "CONTINUOUS_CURSOR"
+          },
+          "residual_personalization": {
+            "screen_rmse_norm": 0.0177,
+            "horizontal_rmse_norm": 0.0054,
+            "vertical_rmse_norm": 0.0169,
+            "recommended_mode": "CONTINUOUS_CURSOR"
+          },
+          "learned_calibration_layer": {
+            "screen_rmse_norm": 9.999,
+            "horizontal_rmse_norm": 0.0,
+            "vertical_rmse_norm": 0.0,
+            "recommended_mode": "INSUFFICIENT_DATA_SKIPPED(<36)"
+          }
+        }
+      },
+      "25_point": {
+        "target_count": 25,
+        "fit_samples": 100,
+        "selected_calibrator": "residual_personalization",
+        "recommended_mode": "CONTINUOUS_CURSOR",
+        "overall_rmse_norm": 0.0133,
+        "horizontal_rmse_norm": 0.0064,
+        "vertical_rmse_norm": 0.0117,
+        "per_region_error": {
+          "TOP_LEFT": 0.0198,
+          "TOP_RIGHT": 0.009,
+          "BOTTOM_LEFT": 0.0123,
+          "BOTTOM_RIGHT": 0.0051
+        },
+        "adaptive_refinement_targets": [],
+        "explanations": [
+          "continuous_cursor_target_met(RMSE=0.013<=0.070)",
+          "robust_outliers_trimmed(fit=46,val=8)"
+        ],
+        "candidates": {
+          "linear_ridge": {
+            "screen_rmse_norm": 0.0141,
+            "horizontal_rmse_norm": 0.0064,
+            "vertical_rmse_norm": 0.0126,
+            "recommended_mode": "CONTINUOUS_CURSOR"
+          },
+          "independent_xy_ridge": {
+            "screen_rmse_norm": 0.0141,
+            "horizontal_rmse_norm": 0.0064,
+            "vertical_rmse_norm": 0.0125,
+            "recommended_mode": "CONTINUOUS_CURSOR"
+          },
+          "ridge_regression": {
+            "screen_rmse_norm": 0.0137,
+            "horizontal_rmse_norm": 0.0075,
+            "vertical_rmse_norm": 0.0115,
+            "recommended_mode": "CONTINUOUS_CURSOR"
+          },
+          "robust_regression": {
+            "screen_rmse_norm": 0.0137,
+            "horizontal_rmse_norm": 0.0075,
+            "vertical_rmse_norm": 0.0115,
+            "recommended_mode": "CONTINUOUS_CURSOR"
+          },
+          "residual_personalization": {
+            "screen_rmse_norm": 0.0133,
+            "horizontal_rmse_norm": 0.0064,
+            "vertical_rmse_norm": 0.0117,
+            "recommended_mode": "CONTINUOUS_CURSOR"
+          },
+          "learned_calibration_layer": {
+            "screen_rmse_norm": 0.0348,
+            "horizontal_rmse_norm": 0.0058,
+            "vertical_rmse_norm": 0.0343,
+            "recommended_mode": "CONTINUOUS_CURSOR"
+          }
+        }
+      }
+    },
+    "16pt_all_regressors": {
+      "linear_ridge": {
+        "screen_rmse_norm": 0.019,
+        "horizontal_rmse_norm": 0.0079,
+        "vertical_rmse_norm": 0.0173,
+        "recommended_mode": "CONTINUOUS_CURSOR"
+      },
+      "independent_xy_ridge": {
+        "screen_rmse_norm": 0.019,
+        "horizontal_rmse_norm": 0.0079,
+        "vertical_rmse_norm": 0.0173,
+        "recommended_mode": "CONTINUOUS_CURSOR"
+      },
+      "ridge_regression": {
+        "screen_rmse_norm": 0.0184,
+        "horizontal_rmse_norm": 0.009,
+        "vertical_rmse_norm": 0.016,
+        "recommended_mode": "CONTINUOUS_CURSOR"
+      },
+      "robust_regression": {
+        "screen_rmse_norm": 0.0184,
+        "horizontal_rmse_norm": 0.009,
+        "vertical_rmse_norm": 0.016,
+        "recommended_mode": "CONTINUOUS_CURSOR"
+      },
+      "residual_personalization": {
+        "screen_rmse_norm": 0.0192,
+        "horizontal_rmse_norm": 0.009,
+        "vertical_rmse_norm": 0.017,
+        "recommended_mode": "CONTINUOUS_CURSOR"
+      },
+      "learned_calibration_layer": {
+        "screen_rmse_norm": 9.999,
+        "horizontal_rmse_norm": 0.0,
+        "vertical_rmse_norm": 0.0,
+        "recommended_mode": "INSUFFICIENT_DATA_SKIPPED(<36)"
+      }
+    },
+    "combined_frozen_dscnn_embedding_residual": {
+      "mode": "frozen_dscnn_embedding_plus_geom",
+      "rmse_norm": 0.02377,
+      "horizontal_rmse_norm": 0.00795,
+      "vertical_rmse_norm": 0.0224,
+      "selected_alphas": [
+        120.0,
+        40.0
+      ]
+    },
+    "quick_camera_shift_recalibration": {
+      "rmse_before_shift_adapt": 0.08834,
+      "rmse_after_5_anchor_quick_shift": 0.0251
+    },
+    "discrete_target_classification": {
+      "quadrant4": {
+        "experimental_tag": "EXPERIMENTAL_DISCRETE_TARGET_CLASSIFIER",
+        "target_mode": "quadrant4",
+        "methods": {
+          "ridge_softmax": {
+            "method": "ridge_softmax",
+            "target_mode": "quadrant4",
+            "experimental_tag": "EXPERIMENTAL_DISCRETE_TARGET_CLASSIFIER",
+            "accuracy_all": 0.8125,
+            "accuracy_accepted": 1.0,
+            "unknown_reject_rate": 0.1875,
+            "false_activation_rate": 0.0,
+            "sample_count_fit": 64,
+            "sample_count_val": 16
+          },
+          "mahalanobis_gaussian": {
+            "method": "mahalanobis_gaussian",
+            "target_mode": "quadrant4",
+            "experimental_tag": "EXPERIMENTAL_DISCRETE_TARGET_CLASSIFIER",
+            "accuracy_all": 1.0,
+            "accuracy_accepted": 1.0,
+            "unknown_reject_rate": 0.0,
+            "false_activation_rate": 0.0,
+            "sample_count_fit": 64,
+            "sample_count_val": 16
+          },
+          "guarded_mlp": {
+            "method": "guarded_mlp",
+            "target_mode": "quadrant4",
+            "experimental_tag": "EXPERIMENTAL_DISCRETE_TARGET_CLASSIFIER",
+            "accuracy_all": 1.0,
+            "accuracy_accepted": 1.0,
+            "unknown_reject_rate": 0.0,
+            "false_activation_rate": 0.0,
+            "sample_count_fit": 64,
+            "sample_count_val": 16
+          }
+        }
+      },
+      "horizontal2": {
+        "experimental_tag": "EXPERIMENTAL_DISCRETE_TARGET_CLASSIFIER",
+        "target_mode": "horizontal2",
+        "methods": {
+          "ridge_softmax": {
+            "method": "ridge_softmax",
+            "target_mode": "horizontal2",
+            "experimental_tag": "EXPERIMENTAL_DISCRETE_TARGET_CLASSIFIER",
+            "accuracy_all": 1.0,
+            "accuracy_accepted": 1.0,
+            "unknown_reject_rate": 0.0,
+            "false_activation_rate": 0.0,
+            "sample_count_fit": 64,
+            "sample_count_val": 16
+          },
+          "mahalanobis_gaussian": {
+            "method": "mahalanobis_gaussian",
+            "target_mode": "horizontal2",
+            "experimental_tag": "EXPERIMENTAL_DISCRETE_TARGET_CLASSIFIER",
+            "accuracy_all": 1.0,
+            "accuracy_accepted": 1.0,
+            "unknown_reject_rate": 0.0,
+            "false_activation_rate": 0.0,
+            "sample_count_fit": 64,
+            "sample_count_val": 16
+          },
+          "guarded_mlp": {
+            "method": "guarded_mlp",
+            "target_mode": "horizontal2",
+            "experimental_tag": "EXPERIMENTAL_DISCRETE_TARGET_CLASSIFIER",
+            "accuracy_all": 1.0,
+            "accuracy_accepted": 1.0,
+            "unknown_reject_rate": 0.0,
+            "false_activation_rate": 0.0,
+            "sample_count_fit": 64,
+            "sample_count_val": 16
+          }
+        }
+      }
+    },
+    "target_selection_pipeline_metrics": {
+      "total_trials": 5,
+      "accepted_count": 4,
+      "accepted_accuracy": 1.0,
+      "abstention_rate": 0.2,
+      "wrong_target_selection_rate": 0.0,
+      "mean_task_completion_s": 0.9,
+      "accidental_request_rate": 0.0
+    }
+  }
+}

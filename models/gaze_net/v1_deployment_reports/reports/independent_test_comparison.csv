@@ -1,0 +1,3 @@
+Model,Test Samples,Mean Error (deg),Median Error (deg),P95 Error (deg),Yaw MAE (deg),Pitch MAE (deg),Within 3 deg (%),Within 5 deg (%),Within 10 deg (%)
+ds_cnn_97k,8024,5.1002,4.2476,11.5013,3.0428,3.5948,31.343,58.524,89.818
+mobilenet_v3_small_imagenet_tl,8024,6.652,6.4071,12.0848,3.3584,5.0752,12.35,32.154,85.842

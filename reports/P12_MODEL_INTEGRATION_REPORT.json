@@ -1,0 +1,118 @@
+{
+  "report_name": "NRL_ARGUS_P12_MODEL_INTEGRATION_REPORT",
+  "host_platform": "Linux-7.2.11-arch1-1-x86_64-with-glibc2.44",
+  "is_raspberry_pi_arm64": false,
+  "registry_audit": {
+    "schema_version": "argus_gaze_model_registry_v1",
+    "active_model_id": "geometric_canthal_v3",
+    "previous_model_id": null,
+    "total_models": 7,
+    "ready_count": 7,
+    "models": {
+      "gazenet_ds_cnn_full": {
+        "model_id": "gazenet_ds_cnn_full",
+        "valid": true,
+        "status": "READY_IMPORTED",
+        "backbone": "ds_cnn",
+        "total_params": 97146,
+        "checkpoint_hash": "ca5ed765deafb87292216be43ad6e4d57320a08cf8e4131a5d6aa579142e1e04",
+        "pytorch_latency_ms": 31.257
+      },
+      "gazenet_ds_cnn_onnx": {
+        "model_id": "gazenet_ds_cnn_onnx",
+        "valid": true,
+        "status": "READY_IMPORTED",
+        "checkpoint_hash": "78fe9393e6b095b815a7cfe7a72a32a1971d8c36d4238535365b66f651b7ad8f",
+        "onnx_path": "models/gaze_net/ds_cnn_full/argus_gazenet_best.onnx",
+        "onnxruntime_installed": true,
+        "onnx_checked": true,
+        "parity_checked": true,
+        "max_abs_diff": 1e-07,
+        "parity_passed": true
+      },
+      "gazenet_ds_cnn_stage_b": {
+        "model_id": "gazenet_ds_cnn_stage_b",
+        "valid": true,
+        "status": "READY_STAGE_B",
+        "backbone": "ds_cnn",
+        "total_params": 97146,
+        "checkpoint_hash": "31aa1ad483d213f38d38f47b41e37ea53f892e8b1653ab605b05b3e10be9ae77",
+        "pytorch_latency_ms": 10.88
+      },
+      "gazenet_mobilenetv3_full": {
+        "model_id": "gazenet_mobilenetv3_full",
+        "valid": true,
+        "status": "READY_IMPORTED",
+        "backbone": "mobilenet_v3_small",
+        "total_params": 1048162,
+        "checkpoint_hash": "a9057b8368ce6523d356b0419512eba1d05891faaf5c73a50b03bbc76af10cd1",
+        "pytorch_latency_ms": 26.209
+      },
+      "gazenet_mobilenetv3_onnx": {
+        "model_id": "gazenet_mobilenetv3_onnx",
+        "valid": true,
+        "status": "READY_IMPORTED",
+        "checkpoint_hash": "31a4ce686f6f7111a0721884fc5bad2a5c1fbb2da44ba0bd9521e9340a6d9dc7",
+        "onnx_path": "models/gaze_net/mobilenetv3_full/argus_gazenet_best.onnx",
+        "onnxruntime_installed": true,
+        "onnx_checked": true,
+        "parity_checked": true,
+        "max_abs_diff": 4e-07,
+        "parity_passed": true
+      },
+      "geometric_canthal_v3": {
+        "model_id": "geometric_canthal_v3",
+        "valid": true,
+        "status": "READY_BASELINE",
+        "checkpoint_hash": "f5de74c92cee1c08031bdf3a2efd3bd448e31d286d0908a53002e2954b934826"
+      },
+      "hybrid_gaze_v2": {
+        "model_id": "hybrid_gaze_v2",
+        "valid": true,
+        "status": "EXPERIMENTAL_NOT_PROMOTED"
+      }
+    }
+  },
+  "onnx_runtime_probe": {
+    "ready": true,
+    "onnxruntime_installed": true,
+    "onnx_path": "models/gaze_net/ds_cnn_full/argus_gazenet_best.onnx",
+    "intra_op_threads": 2,
+    "inter_op_threads": 1,
+    "warmup_avg_ms": null
+  },
+  "stage_b_gazenet_fp32_vs_int8": {
+    "measurement_scope": "LAPTOP_CPU_ESTIMATE_NOT_ARM64_PI",
+    "checkpoint_source": "models/gaze_net_exp/stage_b_15000/argus_gazenet_stage_b_ds_cnn.pt",
+    "threads": 2,
+    "fp32_cpu_ms": 8.308,
+    "int8_cpu_ms": 7.964,
+    "mean_angular_parity_deg": 0.14945,
+    "max_angular_parity_deg": 0.25484,
+    "numerical_parity_passed": true,
+    "promoted_as_default": false
+  },
+  "hybrid_gaze_development_probe": {
+    "evaluation_scope": "DETERMINISTIC_DEVELOPMENT_PROBE_NOT_CROSS_USER_TRIAL",
+    "promoted_as_default": false,
+    "disagreement_is_reliability_heuristic": true,
+    "samples": 40,
+    "single_backend_rmse_norm": {
+      "gazenet_ds_cnn": 0.0378,
+      "gazenet_mobilenetv3": 0.1094,
+      "geometric": 0.0565
+    },
+    "hybrid_gaze_v2_rmse_norm": 0.0244
+  },
+  "motion_v4_transition_latency": {
+    "available": true,
+    "stream_period_ms": 40.0,
+    "move_onset_hysteresis_frames": 3,
+    "move_onset_latency_ms": 120.0,
+    "open_palm_stop_frames": 1,
+    "open_palm_stop_latency_ms": 40.0,
+    "closed_fist_estop_frames": 1,
+    "closed_fist_estop_latency_ms": 40.0
+  },
+  "physical_motor_invariant": "STOP"
+}

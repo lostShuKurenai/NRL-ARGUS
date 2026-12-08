@@ -1,0 +1,115 @@
+{
+  "experiment": "P11_bounded_v2_vs_v3_se_interaction_uncertainty",
+  "protocol": "identical_participant_disjoint_2250_split_4epochs_4threads",
+  "promoted_as_default": false,
+  "split_counts": {
+    "train": 1500,
+    "val": 300,
+    "test": 450
+  },
+  "peak_rss_mb": 932.96,
+  "v2_ds_cnn": {
+    "parameters": {
+      "total_params": 97146,
+      "trainable_params": 97146
+    },
+    "artifact_kb": 418.69,
+    "wall_time_s": 66.77,
+    "val_metrics": {
+      "samples": 300,
+      "loss": 0.10211,
+      "mean_angular_error_deg": 10.7546,
+      "median_angular_error_deg": 11.023,
+      "p95_angular_error_deg": 19.2507,
+      "yaw_mae_deg": 7.5968,
+      "pitch_mae_deg": 6.2764,
+      "per_participant": {
+        "p04": {
+          "samples": 150,
+          "mean_angular_error_deg": 11.0308,
+          "median_angular_error_deg": 11.6268,
+          "p95_angular_error_deg": 19.2941
+        },
+        "p11": {
+          "samples": 150,
+          "mean_angular_error_deg": 10.4783,
+          "median_angular_error_deg": 9.9988,
+          "p95_angular_error_deg": 19.1792
+        }
+      }
+    },
+    "test_participant_disjoint": {
+      "samples": 450,
+      "loss": 0.10409,
+      "mean_angular_error_deg": 10.9105,
+      "median_angular_error_deg": 10.8522,
+      "p95_angular_error_deg": 18.8083,
+      "yaw_mae_deg": 7.7198,
+      "pitch_mae_deg": 6.3295,
+      "per_participant": {
+        "p00": {
+          "samples": 150,
+          "mean_angular_error_deg": 10.5622,
+          "median_angular_error_deg": 10.8151,
+          "p95_angular_error_deg": 17.1206
+        },
+        "p01": {
+          "samples": 150,
+          "mean_angular_error_deg": 10.3985,
+          "median_angular_error_deg": 9.7325,
+          "p95_angular_error_deg": 18.7948
+        },
+        "p10": {
+          "samples": 150,
+          "mean_angular_error_deg": 11.7707,
+          "median_angular_error_deg": 12.0247,
+          "p95_angular_error_deg": 20.5634
+        }
+      }
+    },
+    "cpu_latency_ms": {
+      "avg_ms": 6.406,
+      "median_ms": 6.334,
+      "p95_ms": 7.053
+    }
+  },
+  "v3_se_interaction_uncertainty": {
+    "parameters": {
+      "total_params": 95446,
+      "trainable_params": 95446
+    },
+    "artifact_kb": 408.33,
+    "best_epoch": 4,
+    "wall_time_s": 29.03,
+    "val_metrics": {
+      "samples": 300,
+      "mean_angular_error_deg": 8.7439,
+      "median_angular_error_deg": 8.7369,
+      "p95_angular_error_deg": 16.342,
+      "mean_predicted_sigma_deg": 9.83,
+      "uncertainty_error_pearson_r": 0.0268
+    },
+    "test_participant_disjoint": {
+      "samples": 450,
+      "mean_angular_error_deg": 8.9181,
+      "median_angular_error_deg": 8.5789,
+      "p95_angular_error_deg": 17.7729,
+      "mean_predicted_sigma_deg": 9.8405,
+      "uncertainty_error_pearson_r": 0.2151
+    },
+    "quantization_and_onnx": {
+      "parameters": {
+        "total_params": 95446,
+        "trainable_params": 95446
+      },
+      "fp32_state_kb": 405.78,
+      "int8_dynamic_state_kb": 229.11,
+      "fp32_cpu_ms": 4.529,
+      "int8_cpu_ms": 5.167,
+      "fp32_vs_int8_parity_deg": 0.14674,
+      "onnx_export_feasible_in_env": false,
+      "onnx_note": "No module named 'onnx'"
+    },
+    "checkpoint": "models/gaze_net_v3/argus_gazenet_v3_bounded_exp.pt"
+  }
+}

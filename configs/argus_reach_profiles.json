@@ -1,0 +1,116 @@
+{
+  "schema_version": "argus_reach_profiles_v1",
+  "default_profile": "desktop_integrated_webcam",
+  "profiles": {
+    "desktop_integrated_webcam": {
+      "device_role": "combined_all_in_one",
+      "camera_source": "integrated_webcam_0",
+      "camera_resolution": [640, 480],
+      "gaze_backend": "gazenet_ds_cnn_onnx",
+      "hand_model_version": "Hand V2",
+      "assist_layout": "paginated9",
+      "mqtt_transport": "mock_or_local",
+      "modules_enabled": ["ARGUS Assist", "ARGUS Drive", "ARGUS Care", "ARGUS Companion", "ARGUS Link"],
+      "physical_motors_enabled": false,
+      "communication_only_default": false
+    },
+    "pi4_single_device": {
+      "device_role": "chair_all_in_one_pi4_4gb",
+      "camera_source": "usb_webcam_0",
+      "camera_resolution": [640, 480],
+      "inference_threads": 2,
+      "gaze_backend": "gazenet_ds_cnn_onnx",
+      "hand_model_version": "Hand V2",
+      "assist_layout": "focus4",
+      "mqtt_transport": "local_mosquitto_or_mock",
+      "modules_enabled": ["ARGUS Assist", "ARGUS Drive", "ARGUS Care", "ARGUS Companion", "ARGUS Link"],
+      "physical_motors_enabled": false,
+      "target_ram_mb_limit": 2400
+    },
+    "pi4_communication_only": {
+      "device_role": "pi4_patient_communication_only",
+      "camera_source": "usb_webcam_0",
+      "camera_resolution": [640, 480],
+      "inference_threads": 2,
+      "gaze_backend": "gazenet_ds_cnn_onnx",
+      "assist_layout": "focus4",
+      "mqtt_transport": "mock_or_local",
+      "modules_enabled": ["ARGUS Assist", "ARGUS Care", "ARGUS Companion", "ARGUS Link"],
+      "physical_motors_enabled": false,
+      "communication_only_default": true,
+      "can_arm_mobility": false,
+      "target_ram_mb_limit": 1800
+    },
+    "pi4_distributed_chair": {
+      "device_role": "chair_assist_and_drive_node",
+      "patient_id": "p1",
+      "device_id": "argus-p1-chair",
+      "camera_source": "usb_webcam_0",
+      "gaze_backend": "gazenet_ds_cnn_onnx",
+      "hand_model_version": "Hand V2",
+      "assist_layout": "paginated9",
+      "mqtt_transport": "paho_mosquitto",
+      "mqtt_topics": {
+        "publish": ["argus/p1/request", "argus/p1/chair", "argus/p1/device/status"],
+        "subscribe": ["argus/p1/reply", "argus/p1/companion"]
+      },
+      "modules_enabled": ["ARGUS Assist", "ARGUS Drive", "ARGUS Link"],
+      "physical_motors_enabled": false
+    },
+    "pi4_distributed_room_watch": {
+      "device_role": "room_watch_and_care_hub",
+      "patient_id": "p1",
+      "device_id": "argus-p1-room-watch",
+      "camera_source": "room_camera_1",
+      "watch_backend": "future_yolo_pose_stub",
+      "mqtt_transport": "paho_mosquitto",
+      "mqtt_topics": {
+        "publish": ["argus/p1/safety", "argus/p1/reply", "argus/p1/companion", "argus/p1/device/status"],
+        "subscribe": ["argus/p1/request", "argus/p1/chair"]
+      },
+      "modules_enabled": ["ARGUS Watch", "ARGUS Care", "ARGUS Link"],
+      "physical_motors_enabled": false,
+      "can_arm_mobility": false
+    },
+    "desktop_communication_only": {
+      "device_role": "patient_communication_only",
+      "camera_source": "integrated_webcam_0",
+      "camera_resolution": [640, 480],
+      "gaze_backend": "gazenet_ds_cnn_onnx",
+      "assist_layout": "paginated9",
+      "modules_enabled": ["ARGUS Assist", "ARGUS Care", "ARGUS Companion", "ARGUS Link"],
+      "physical_motors_enabled": false,
+      "communication_only_default": true
+    },
+    "desktop_mobility_sim": {
+      "device_role": "mobility_simulation_only",
+      "camera_source": "integrated_webcam_0",
+      "camera_resolution": [640, 480],
+      "hand_model_version": "Hand V2",
+      "modules_enabled": ["ARGUS Drive", "ARGUS Care"],
+      "physical_motors_enabled": false
+    },
+    "desktop_watch_replay": {
+      "device_role": "watch_replay_monitoring",
+      "camera_source": "recorded_or_simulated",
+      "modules_enabled": ["ARGUS Watch", "ARGUS Care"],
+      "physical_motors_enabled": false
+    },
+    "pi4_mobility_sim": {
+      "device_role": "pi4_hand_mobility_simulation",
+      "camera_source": "usb_webcam_0",
+      "camera_resolution": [640, 480],
+      "inference_threads": 2,
+      "hand_model_version": "Hand V2",
+      "modules_enabled": ["ARGUS Drive", "ARGUS Link"],
+      "physical_motors_enabled": false,
+      "target_ram_mb_limit": 2000
+    },
+    "companion_only": {
+      "device_role": "bedside_virtual_companion",
+      "mqtt_transport": "mock_or_local",
+      "modules_enabled": ["ARGUS Companion", "ARGUS Link"],
+      "physical_motors_enabled": false
+    }
+  }
+}

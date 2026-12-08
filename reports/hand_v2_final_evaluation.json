@@ -1,0 +1,315 @@
+{
+  "project": "NRL_ARGUS",
+  "evaluation_protocol": "single_reserved_test_evaluation_after_dev_loso_selection",
+  "reserved_test_session": "20261206_s06",
+  "val_session": "20261206_s05",
+  "train_sessions": [
+    "20261206_s01",
+    "20261206_s02",
+    "20261206_s03",
+    "20261206_s04"
+  ],
+  "v2_selected_checkpoint": "models/hand_v2/hand_mlp_v2_selected.pt",
+  "v2_test_evaluation": {
+    "checkpoint_path": "models/hand_v2/hand_mlp_v2_selected.pt",
+    "model_variant": "v3_104d_std_mlp128_64",
+    "feature_schema_version": "v3_isotropic_flex_geom_104d",
+    "standardized": true,
+    "loss": 0.34447,
+    "metrics": {
+      "accuracy": 0.91,
+      "macro_f1": 0.9101,
+      "per_class": {
+        "open_palm": {
+          "precision": 0.7949,
+          "recall": 0.93,
+          "f1": 0.8571,
+          "support": 100
+        },
+        "closed_fist": {
+          "precision": 0.9773,
+          "recall": 0.86,
+          "f1": 0.9149,
+          "support": 100
+        },
+        "point_up": {
+          "precision": 0.9792,
+          "recall": 0.94,
+          "f1": 0.9592,
+          "support": 100
+        },
+        "point_left": {
+          "precision": 0.9615,
+          "recall": 1.0,
+          "f1": 0.9804,
+          "support": 100
+        },
+        "point_right": {
+          "precision": 0.9485,
+          "recall": 0.92,
+          "f1": 0.934,
+          "support": 100
+        },
+        "point_down": {
+          "precision": 0.9706,
+          "recall": 0.99,
+          "f1": 0.9802,
+          "support": 100
+        },
+        "other_hand": {
+          "precision": 0.7604,
+          "recall": 0.73,
+          "f1": 0.7449,
+          "support": 100
+        }
+      },
+      "confusion_matrix": [
+        [
+          93,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7
+        ],
+        [
+          3,
+          86,
+          0,
+          0,
+          0,
+          0,
+          11
+        ],
+        [
+          0,
+          0,
+          94,
+          2,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          92,
+          2,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          99,
+          1
+        ],
+        [
+          21,
+          2,
+          2,
+          0,
+          1,
+          1,
+          73
+        ]
+      ],
+      "false_movement_intent": {
+        "non_movement_support": 300,
+        "raw_false_movement_count": 4,
+        "raw_false_movement_rate": 0.0133,
+        "gated_false_movement_count": 3,
+        "gated_false_movement_rate": 0.01,
+        "accepted_coverage": 0.78,
+        "accepted_accuracy": 0.9707,
+        "breakdown_by_true_class": {
+          "open_palm": {
+            "support": 100,
+            "raw_false_move": 0,
+            "gated_false_move": 0
+          },
+          "closed_fist": {
+            "support": 100,
+            "raw_false_move": 0,
+            "gated_false_move": 0
+          },
+          "other_hand": {
+            "support": 100,
+            "raw_false_move": 4,
+            "gated_false_move": 3
+          }
+        }
+      }
+    },
+    "cpu_inference_latency_ms": {
+      "avg_ms": 0.0725,
+      "median_ms": 0.0684,
+      "p95_ms": 0.0923
+    }
+  },
+  "preserved_v1_pilot_on_reserved_test": {
+    "checkpoint_path": "models/hand/hand_mlp_selected.pt",
+    "model_variant": "mlp_v1",
+    "feature_schema_version": "v2_isotropic_geom_84d",
+    "standardized": false,
+    "loss": 1.10804,
+    "metrics": {
+      "accuracy": 0.6857,
+      "macro_f1": 0.6363,
+      "per_class": {
+        "open_palm": {
+          "precision": 0.4115,
+          "recall": 1.0,
+          "f1": 0.5831,
+          "support": 100
+        },
+        "closed_fist": {
+          "precision": 0.9535,
+          "recall": 0.41,
+          "f1": 0.5734,
+          "support": 100
+        },
+        "point_up": {
+          "precision": 0.949,
+          "recall": 0.93,
+          "f1": 0.9394,
+          "support": 100
+        },
+        "point_left": {
+          "precision": 0.8305,
+          "recall": 0.98,
+          "f1": 0.8991,
+          "support": 100
+        },
+        "point_right": {
+          "precision": 0.9804,
+          "recall": 0.5,
+          "f1": 0.6623,
+          "support": 100
+        },
+        "point_down": {
+          "precision": 0.6712,
+          "recall": 0.98,
+          "f1": 0.7967,
+          "support": 100
+        },
+        "other_hand": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 100
+        }
+      },
+      "confusion_matrix": [
+        [
+          100,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          54,
+          41,
+          0,
+          4,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          93,
+          6,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          98,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          50,
+          44,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          98,
+          0
+        ],
+        [
+          89,
+          2,
+          5,
+          2,
+          1,
+          1,
+          0
+        ]
+      ],
+      "false_movement_intent": {
+        "non_movement_support": 300,
+        "raw_false_movement_count": 14,
+        "raw_false_movement_rate": 0.0467,
+        "gated_false_movement_count": 0,
+        "gated_false_movement_rate": 0.0,
+        "accepted_coverage": 0.1186,
+        "accepted_accuracy": 1.0,
+        "breakdown_by_true_class": {
+          "open_palm": {
+            "support": 100,
+            "raw_false_move": 0,
+            "gated_false_move": 0
+          },
+          "closed_fist": {
+            "support": 100,
+            "raw_false_move": 5,
+            "gated_false_move": 0
+          },
+          "other_hand": {
+            "support": 100,
+            "raw_false_move": 9,
+            "gated_false_move": 0
+          }
+        }
+      }
+    },
+    "cpu_inference_latency_ms": {
+      "avg_ms": 0.0688,
+      "median_ms": 0.0656,
+      "p95_ms": 0.0839
+    }
+  }
+}

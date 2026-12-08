@@ -1,0 +1,613 @@
+{
+  "schema_version": "argus_gaze_model_registry_v1",
+  "active_model_id": "geometric_canthal_v3",
+  "previous_model_id": null,
+  "updated_utc": "2026-12-07T06:44:58Z",
+  "models": [
+    {
+      "model_id": "gazenet_ds_cnn_full",
+      "backend_type": "pytorch",
+      "runtime_backend": "gazenet_ds_cnn_full",
+      "architecture": "ARGUSGazeNet (ds_cnn)",
+      "param_count": 97146,
+      "checkpoint_path": "models/gaze_net/ds_cnn_full/argus_gazenet_best.pt",
+      "checkpoint_hash": "ca5ed765deafb87292216be43ad6e4d57320a08cf8e4131a5d6aa579142e1e04",
+      "feature_schema": {
+        "checkpoint_format": "nrl_argus_gazenet_ckpt_v1",
+        "left_eye_shape": [
+          1,
+          3,
+          64,
+          96
+        ],
+        "right_eye_shape": [
+          1,
+          3,
+          64,
+          96
+        ],
+        "face_geom_dim": 8,
+        "face_geom_order": [
+          "head_yaw_rad",
+          "head_pitch_rad",
+          "head_roll_rad",
+          "face_cx_eye4",
+          "face_cy_eye4",
+          "inter_ocular_norm",
+          "left_eye_width_norm",
+          "right_eye_width_norm"
+        ]
+      },
+      "input_normalization": {
+        "rgb_scale": "1/255.0",
+        "imagenet_mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "imagenet_std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "eye_ordering": "unmirrored camera: smaller X = right_eye, larger X = left_eye"
+      },
+      "output_conventions": {
+        "output_shape": [
+          1,
+          2
+        ],
+        "units": "radians",
+        "axes": [
+          "yaw_rad",
+          "pitch_rad"
+        ],
+        "convention": "+yaw=right_cam_neg, +pitch=up (+Y up cam -Z)"
+      },
+      "training_provenance": {
+        "dataset": "MPIIFaceGaze",
+        "accepted_samples": 37660,
+        "train_samples": 24514,
+        "val_samples": 5122,
+        "independent_test_samples": 8024,
+        "participants": 15,
+        "participant_disjoint_verified": true,
+        "source": "Google Colab GPU training run (checkpoints arrive separately via deployment ZIP)"
+      },
+      "validation_metrics": {
+        "samples": 5122,
+        "loss": 0.03615,
+        "mean_angular_error_deg": 4.941,
+        "median_angular_error_deg": 4.413,
+        "p95_angular_error_deg": 10.5852,
+        "yaw_mae_deg": 3.6175,
+        "pitch_mae_deg": 2.6839,
+        "per_participant": {
+          "p04": {
+            "samples": 2860,
+            "mean_angular_error_deg": 4.9717,
+            "median_angular_error_deg": 4.3929,
+            "p95_angular_error_deg": 10.7963
+          },
+          "p11": {
+            "samples": 2262,
+            "mean_angular_error_deg": 4.9022,
+            "median_angular_error_deg": 4.4387,
+            "p95_angular_error_deg": 10.3417
+          }
+        }
+      },
+      "independent_test_metrics": {
+        "samples": 8024,
+        "loss": 0.03896,
+        "mean_angular_error_deg": 5.1002,
+        "median_angular_error_deg": 4.2476,
+        "p95_angular_error_deg": 11.5013,
+        "yaw_mae_deg": 3.0428,
+        "pitch_mae_deg": 3.5948,
+        "per_participant": {
+          "p00": {
+            "samples": 2927,
+            "mean_angular_error_deg": 3.5709,
+            "median_angular_error_deg": 3.2622,
+            "p95_angular_error_deg": 7.3207
+          },
+          "p01": {
+            "samples": 2904,
+            "mean_angular_error_deg": 4.0562,
+            "median_angular_error_deg": 3.6002,
+            "p95_angular_error_deg": 8.6206
+          },
+          "p10": {
+            "samples": 2193,
+            "mean_angular_error_deg": 8.5239,
+            "median_angular_error_deg": 8.6496,
+            "p95_angular_error_deg": 13.0241
+          }
+        },
+        "checkpoint": "/content/drive/MyDrive/NRL_ARGUS_COLAB/checkpoints/full_gpu_v1/ds_cnn_97k/argus_gazenet_best.pt",
+        "error_thresholds_percent": {
+          "2": 16.089,
+          "3": 31.343,
+          "5": 58.524,
+          "7": 74.738,
+          "10": 89.818,
+          "15": 99.452
+        }
+      },
+      "deployment_status": "READY_IMPORTED",
+      "research_role": "Preferred provisional embedded engineering candidate (size, latency, generalization)",
+      "fallback_policy": "explicit_only_no_silent_switch",
+      "updated_utc": "2026-12-07T06:33:02Z"
+    },
+    {
+      "model_id": "gazenet_ds_cnn_onnx",
+      "backend_type": "onnx",
+      "runtime_backend": "gazenet_ds_cnn_onnx",
+      "architecture": "ARGUSGazeNet (ds_cnn, ONNX FP32)",
+      "param_count": 97146,
+      "checkpoint_path": "models/gaze_net/ds_cnn_full/argus_gazenet_best.onnx",
+      "checkpoint_hash": "78fe9393e6b095b815a7cfe7a72a32a1971d8c36d4238535365b66f651b7ad8f",
+      "feature_schema": {
+        "checkpoint_format": "nrl_argus_gazenet_ckpt_v1",
+        "left_eye_shape": [
+          1,
+          3,
+          64,
+          96
+        ],
+        "right_eye_shape": [
+          1,
+          3,
+          64,
+          96
+        ],
+        "face_geom_dim": 8,
+        "face_geom_order": [
+          "head_yaw_rad",
+          "head_pitch_rad",
+          "head_roll_rad",
+          "face_cx_eye4",
+          "face_cy_eye4",
+          "inter_ocular_norm",
+          "left_eye_width_norm",
+          "right_eye_width_norm"
+        ]
+      },
+      "input_normalization": {
+        "rgb_scale": "1/255.0",
+        "imagenet_mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "imagenet_std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "eye_ordering": "unmirrored camera: smaller X = right_eye, larger X = left_eye"
+      },
+      "output_conventions": {
+        "output_shape": [
+          1,
+          2
+        ],
+        "units": "radians",
+        "axes": [
+          "yaw_rad",
+          "pitch_rad"
+        ],
+        "convention": "+yaw=right_cam_neg, +pitch=up (+Y up cam -Z)"
+      },
+      "training_provenance": {
+        "dataset": "MPIIFaceGaze",
+        "accepted_samples": 37660,
+        "train_samples": 24514,
+        "val_samples": 5122,
+        "independent_test_samples": 8024,
+        "participants": 15,
+        "participant_disjoint_verified": true,
+        "source": "Google Colab GPU training run (checkpoints arrive separately via deployment ZIP)"
+      },
+      "validation_metrics": {
+        "note": "Parity against PyTorch DS-CNN checked on import",
+        "onnx_parity": {
+          "valid": true,
+          "onnx_path": "models/gaze_net/ds_cnn_full/argus_gazenet_best.onnx",
+          "onnxruntime_installed": true,
+          "onnx_checked": true,
+          "parity_checked": true,
+          "max_abs_diff": 1e-07,
+          "parity_passed": true
+        }
+      },
+      "independent_test_metrics": {
+        "note": "Pending ONNX export artifact in deployment ZIP"
+      },
+      "deployment_status": "READY_IMPORTED",
+      "research_role": "Optional ONNX Runtime CPU deployment variant for Raspberry Pi 4B",
+      "fallback_policy": "explicit_only_no_silent_switch",
+      "updated_utc": "2026-12-07T06:33:02Z"
+    },
+    {
+      "model_id": "gazenet_ds_cnn_stage_b",
+      "backend_type": "pytorch",
+      "runtime_backend": "gazenet_ds_cnn",
+      "architecture": "ARGUSGazeNet (ds_cnn)",
+      "param_count": 97146,
+      "checkpoint_path": "models/gaze_net_exp/stage_b_15000/argus_gazenet_stage_b_ds_cnn.pt",
+      "checkpoint_hash": "31aa1ad483d213f38d38f47b41e37ea53f892e8b1653ab605b05b3e10be9ae77",
+      "feature_schema": {
+        "checkpoint_format": "nrl_argus_gazenet_ckpt_v1",
+        "left_eye_shape": [
+          1,
+          3,
+          64,
+          96
+        ],
+        "right_eye_shape": [
+          1,
+          3,
+          64,
+          96
+        ],
+        "face_geom_dim": 8,
+        "face_geom_order": [
+          "head_yaw_rad",
+          "head_pitch_rad",
+          "head_roll_rad",
+          "face_cx_eye4",
+          "face_cy_eye4",
+          "inter_ocular_norm",
+          "left_eye_width_norm",
+          "right_eye_width_norm"
+        ]
+      },
+      "input_normalization": {
+        "rgb_scale": "1/255.0",
+        "imagenet_mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "imagenet_std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "eye_ordering": "unmirrored camera: smaller X = right_eye, larger X = left_eye"
+      },
+      "output_conventions": {
+        "output_shape": [
+          1,
+          2
+        ],
+        "units": "radians",
+        "axes": [
+          "yaw_rad",
+          "pitch_rad"
+        ],
+        "convention": "+yaw=right_cam_neg, +pitch=up (+Y up cam -Z)"
+      },
+      "training_provenance": {
+        "dataset": "MPIIFaceGaze (local Stage B subset)",
+        "samples": 14997,
+        "epochs": 12,
+        "participant_disjoint_verified": true
+      },
+      "validation_metrics": {
+        "mean_angular_error_deg": 5.3556,
+        "median_angular_error_deg": 4.8026,
+        "p95_angular_error_deg": 11.1884
+      },
+      "independent_test_metrics": {
+        "mean_angular_error_deg": 5.9333,
+        "avg_cpu_latency_ms": 6.952
+      },
+      "deployment_status": "READY_STAGE_B",
+      "research_role": "Active local neural baseline until full Colab deployment ZIP is imported",
+      "fallback_policy": "explicit_only_no_silent_switch",
+      "updated_utc": "2026-12-07T06:09:21Z"
+    },
+    {
+      "model_id": "gazenet_mobilenetv3_full",
+      "backend_type": "pytorch",
+      "runtime_backend": "gazenet_mobilenetv3",
+      "architecture": "ARGUSGazeNet (mobilenet_v3_small)",
+      "param_count": 1048162,
+      "checkpoint_path": "models/gaze_net/mobilenetv3_full/argus_gazenet_best.pt",
+      "checkpoint_hash": "a9057b8368ce6523d356b0419512eba1d05891faaf5c73a50b03bbc76af10cd1",
+      "feature_schema": {
+        "checkpoint_format": "nrl_argus_gazenet_ckpt_v1",
+        "left_eye_shape": [
+          1,
+          3,
+          64,
+          96
+        ],
+        "right_eye_shape": [
+          1,
+          3,
+          64,
+          96
+        ],
+        "face_geom_dim": 8,
+        "face_geom_order": [
+          "head_yaw_rad",
+          "head_pitch_rad",
+          "head_roll_rad",
+          "face_cx_eye4",
+          "face_cy_eye4",
+          "inter_ocular_norm",
+          "left_eye_width_norm",
+          "right_eye_width_norm"
+        ]
+      },
+      "input_normalization": {
+        "rgb_scale": "1/255.0",
+        "imagenet_mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "imagenet_std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "eye_ordering": "unmirrored camera: smaller X = right_eye, larger X = left_eye"
+      },
+      "output_conventions": {
+        "output_shape": [
+          1,
+          2
+        ],
+        "units": "radians",
+        "axes": [
+          "yaw_rad",
+          "pitch_rad"
+        ],
+        "convention": "+yaw=right_cam_neg, +pitch=up (+Y up cam -Z)"
+      },
+      "training_provenance": {
+        "dataset": "MPIIFaceGaze",
+        "accepted_samples": 37660,
+        "train_samples": 24514,
+        "val_samples": 5122,
+        "independent_test_samples": 8024,
+        "participants": 15,
+        "participant_disjoint_verified": true,
+        "source": "Google Colab GPU training run (checkpoints arrive separately via deployment ZIP)"
+      },
+      "validation_metrics": {
+        "samples": 5122,
+        "loss": 0.03527,
+        "mean_angular_error_deg": 4.8989,
+        "median_angular_error_deg": 4.5721,
+        "p95_angular_error_deg": 9.6211,
+        "yaw_mae_deg": 2.4595,
+        "pitch_mae_deg": 3.758,
+        "per_participant": {
+          "p04": {
+            "samples": 2860,
+            "mean_angular_error_deg": 3.9871,
+            "median_angular_error_deg": 3.6511,
+            "p95_angular_error_deg": 8.2848
+          },
+          "p11": {
+            "samples": 2262,
+            "mean_angular_error_deg": 6.0519,
+            "median_angular_error_deg": 5.982,
+            "p95_angular_error_deg": 10.285
+          }
+        }
+      },
+      "independent_test_metrics": {
+        "samples": 8024,
+        "loss": 0.05368,
+        "mean_angular_error_deg": 6.652,
+        "median_angular_error_deg": 6.4071,
+        "p95_angular_error_deg": 12.0848,
+        "yaw_mae_deg": 3.3584,
+        "pitch_mae_deg": 5.0752,
+        "per_participant": {
+          "p00": {
+            "samples": 2927,
+            "mean_angular_error_deg": 4.6532,
+            "median_angular_error_deg": 4.5095,
+            "p95_angular_error_deg": 8.3968
+          },
+          "p01": {
+            "samples": 2904,
+            "mean_angular_error_deg": 7.6162,
+            "median_angular_error_deg": 7.5742,
+            "p95_angular_error_deg": 11.7766
+          },
+          "p10": {
+            "samples": 2193,
+            "mean_angular_error_deg": 8.0432,
+            "median_angular_error_deg": 7.8397,
+            "p95_angular_error_deg": 13.8837
+          }
+        },
+        "checkpoint": "/content/drive/MyDrive/NRL_ARGUS_COLAB/checkpoints/full_gpu_v1/mobilenet_v3_small_imagenet_tl/argus_gazenet_best.pt",
+        "error_thresholds_percent": {
+          "2": 5.359,
+          "3": 12.35,
+          "5": 32.154,
+          "7": 57.365,
+          "10": 85.842,
+          "15": 99.053
+        }
+      },
+      "deployment_status": "READY_IMPORTED",
+      "research_role": "Original validation-selected research candidate (preserved alongside DS-CNN)",
+      "fallback_policy": "explicit_only_no_silent_switch",
+      "updated_utc": "2026-12-07T06:33:05Z"
+    },
+    {
+      "model_id": "gazenet_mobilenetv3_onnx",
+      "backend_type": "onnx",
+      "runtime_backend": "gazenet_mobilenetv3_onnx",
+      "architecture": "ARGUSGazeNet (mobilenet_v3_small, ONNX FP32)",
+      "param_count": 1048162,
+      "checkpoint_path": "models/gaze_net/mobilenetv3_full/argus_gazenet_best.onnx",
+      "checkpoint_hash": "31a4ce686f6f7111a0721884fc5bad2a5c1fbb2da44ba0bd9521e9340a6d9dc7",
+      "feature_schema": {
+        "checkpoint_format": "nrl_argus_gazenet_ckpt_v1",
+        "left_eye_shape": [
+          1,
+          3,
+          64,
+          96
+        ],
+        "right_eye_shape": [
+          1,
+          3,
+          64,
+          96
+        ],
+        "face_geom_dim": 8,
+        "face_geom_order": [
+          "head_yaw_rad",
+          "head_pitch_rad",
+          "head_roll_rad",
+          "face_cx_eye4",
+          "face_cy_eye4",
+          "inter_ocular_norm",
+          "left_eye_width_norm",
+          "right_eye_width_norm"
+        ]
+      },
+      "input_normalization": {
+        "rgb_scale": "1/255.0",
+        "imagenet_mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "imagenet_std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "eye_ordering": "unmirrored camera: smaller X = right_eye, larger X = left_eye"
+      },
+      "output_conventions": {
+        "output_shape": [
+          1,
+          2
+        ],
+        "units": "radians",
+        "axes": [
+          "yaw_rad",
+          "pitch_rad"
+        ],
+        "convention": "+yaw=right_cam_neg, +pitch=up (+Y up cam -Z)"
+      },
+      "training_provenance": {
+        "dataset": "MPIIFaceGaze",
+        "accepted_samples": 37660,
+        "train_samples": 24514,
+        "val_samples": 5122,
+        "independent_test_samples": 8024,
+        "participants": 15,
+        "participant_disjoint_verified": true,
+        "source": "Google Colab GPU training run (checkpoints arrive separately via deployment ZIP)"
+      },
+      "validation_metrics": {
+        "note": "Parity against PyTorch MobileNetV3 checked on import",
+        "onnx_parity": {
+          "valid": true,
+          "onnx_path": "models/gaze_net/mobilenetv3_full/argus_gazenet_best.onnx",
+          "onnxruntime_installed": true,
+          "onnx_checked": true,
+          "parity_checked": true,
+          "max_abs_diff": 4e-07,
+          "parity_passed": true
+        }
+      },
+      "independent_test_metrics": {
+        "note": "Pending ONNX export artifact in deployment ZIP"
+      },
+      "deployment_status": "READY_IMPORTED",
+      "research_role": "Optional ONNX Runtime MobileNetV3 variant",
+      "fallback_policy": "explicit_only_no_silent_switch",
+      "updated_utc": "2026-12-07T06:33:05Z"
+    },
+    {
+      "model_id": "geometric_canthal_v3",
+      "backend_type": "geometric",
+      "runtime_backend": "geometric",
+      "architecture": "GeometricGazeEstimator (roll-aligned canthal iris + head pose)",
+      "param_count": 0,
+      "checkpoint_path": "models/gaze/gaze_calibration.json",
+      "checkpoint_hash": "f5de74c92cee1c08031bdf3a2efd3bd448e31d286d0908a53002e2954b934826",
+      "feature_schema": {
+        "calibration_schema": "v3_canthal_corner_head_compensated",
+        "legacy_on_disk_schema": "v2_head_compensated",
+        "screen_feature_dim": 7
+      },
+      "input_normalization": {
+        "canthal_width_norm": true,
+        "vertical_baseline": "0.40 * span_x"
+      },
+      "output_conventions": {
+        "axes": [
+          "yaw_rad",
+          "pitch_rad",
+          "discrete_direction"
+        ],
+        "convention": "unmirrored camera: yaw < 0 = user left, pitch > 0 = user up"
+      },
+      "training_provenance": {
+        "dataset": "per-user live calibration",
+        "zero_ml_weights": true
+      },
+      "validation_metrics": {
+        "note": "Requires live per-user [C] calibration; screen RMSE measured post-fit"
+      },
+      "independent_test_metrics": {
+        "note": "User/session dependent"
+      },
+      "deployment_status": "READY_BASELINE",
+      "research_role": "Deterministic non-neural baseline; requires explicit selection or opt-in fallback",
+      "fallback_policy": "explicit_only_no_silent_switch",
+      "updated_utc": "2026-12-07T06:09:21Z"
+    },
+    {
+      "model_id": "hybrid_gaze_v2",
+      "backend_type": "hybrid",
+      "runtime_backend": "hybrid_gaze_v2",
+      "architecture": "ARGUSVisionV2Engine (DS-CNN + MobileNetV3 + Geometric Screen-Space Fusion)",
+      "param_count": 0,
+      "checkpoint_path": null,
+      "checkpoint_hash": null,
+      "feature_schema": {
+        "requires_per_backend_screen_calibration": true,
+        "canonical_angle_space": "yaw_pitch_rad"
+      },
+      "input_normalization": {
+        "per_backend_isolated": true
+      },
+      "output_conventions": {
+        "screen_space": "[0, 1]^2 normalized",
+        "disagreement_metric": "degrees"
+      },
+      "training_provenance": {
+        "note": "Experimental confidence-aware multi-backend research"
+      },
+      "validation_metrics": {
+        "note": "Evaluated via deterministic/development probe; never auto-promoted"
+      },
+      "independent_test_metrics": {
+        "note": "Pending live multi-user evaluation"
+      },
+      "deployment_status": "EXPERIMENTAL_NOT_PROMOTED",
+      "research_role": "Experimental reliability & disagreement research backend",
+      "fallback_policy": "explicit_only_no_silent_switch",
+      "updated_utc": "2026-12-07T06:09:21Z"
+    }
+  ]
+}

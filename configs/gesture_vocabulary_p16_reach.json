@@ -1,0 +1,69 @@
+{
+  "schema_version": "p16_reach_experimental_vocab_v1",
+  "status": "EXPERIMENTAL_SEPARATE_FROM_HAND_V2",
+  "preserved_stable_backend": "models/hand_v2/hand_mlp_v2_selected.pt (configs/gesture_vocabulary.json)",
+  "camera_mirrored_default": false,
+  "physical_motors_enabled": false,
+  "gestures": {
+    "INDEX_UP": {
+      "pose": "index_finger_up",
+      "command": "FORWARD",
+      "simulation_only": true,
+      "bypass_hold_delay": false,
+      "requests_simulated_unlock": false
+    },
+    "V_SIGN": {
+      "pose": "v_sign_index_and_middle",
+      "command": "BACKWARD",
+      "simulation_only": true,
+      "bypass_hold_delay": false,
+      "requests_simulated_unlock": false
+    },
+    "THUMB_LEFT": {
+      "pose": "thumb_pointing_left",
+      "command": "LEFT",
+      "simulation_only": true,
+      "bypass_hold_delay": false,
+      "requests_simulated_unlock": false
+    },
+    "THUMB_RIGHT": {
+      "pose": "thumb_pointing_right",
+      "command": "RIGHT",
+      "simulation_only": true,
+      "bypass_hold_delay": false,
+      "requests_simulated_unlock": false
+    },
+    "OPEN_PALM": {
+      "pose": "open_palm_five_fingers",
+      "command": "STOP",
+      "emergency_stop": false,
+      "simulation_only": false,
+      "bypass_hold_delay": true,
+      "requests_simulated_unlock": false
+    },
+    "CLOSED_FIST": {
+      "pose": "closed_fist",
+      "command": "STOP",
+      "emergency_stop": true,
+      "simulation_only": false,
+      "bypass_hold_delay": true,
+      "requests_simulated_unlock": false
+    },
+    "THREE_FINGERS_HOLD": {
+      "pose": "three_fingers_held_2s",
+      "command": "STOP",
+      "hold_seconds_required": 2.0,
+      "simulation_only": true,
+      "bypass_hold_delay": false,
+      "requests_simulated_unlock": true,
+      "note": "Requests simulated unlock only; NEVER bypasses E-STOP, urgent safety locks, or explicit local arming."
+    },
+    "OTHER_HAND": {
+      "pose": "other_or_transition_hand",
+      "command": "STOP",
+      "simulation_only": false,
+      "bypass_hold_delay": true,
+      "requests_simulated_unlock": false
+    }
+  }
+}

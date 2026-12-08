@@ -1,0 +1,205 @@
+{
+  "report_id": "P13_HAND_SIMULATOR_VALIDATION",
+  "preserved_default_checkpoint": "models/hand_v2/hand_mlp_v2_selected.pt",
+  "single_participant_note": "Offline sessions s05/s06 belong to single participant p001 only; NOT cross-user generalization.",
+  "live_human_note": "Offline reserved-session & synthetic edge-case evaluation; zero live webcam fabrication.",
+  "s05_dev": {
+    "hand_v2": {
+      "available": true,
+      "checkpoint": "models/hand_v2/hand_mlp_v2_selected.pt",
+      "accuracy": 0.8571,
+      "macro_f1": 0.8536,
+      "raw_false_movement_rate": 0.1433,
+      "gated_false_movement_rate": 0.02
+    },
+    "hand_v3_exp": {
+      "available": true,
+      "checkpoint": "models/hand_v3/hand_mlp_v3_exp.pt",
+      "accuracy": 0.88,
+      "macro_f1": 0.8765,
+      "raw_false_movement_rate": 0.12,
+      "gated_false_movement_rate": 0.0267
+    },
+    "motion_v4_strict_geo": {
+      "samples": 700,
+      "false_movement_count": 2,
+      "false_movement_rate": 0.0067,
+      "stop_safety_rate": 1.0,
+      "directional_recall": 0.8325
+    },
+    "motion_v4_stop_priority": {
+      "samples": 700,
+      "false_movement_count": 4,
+      "false_movement_rate": 0.0133,
+      "stop_safety_rate": 0.99,
+      "directional_recall": 0.8925
+    }
+  },
+  "s06_reserved_readonly": {
+    "hand_v2": {
+      "available": true,
+      "checkpoint": "models/hand_v2/hand_mlp_v2_selected.pt",
+      "accuracy": 0.91,
+      "macro_f1": 0.9101,
+      "raw_false_movement_rate": 0.0133,
+      "gated_false_movement_rate": 0.01
+    },
+    "hand_v3_exp": {
+      "available": true,
+      "checkpoint": "models/hand_v3/hand_mlp_v3_exp.pt",
+      "accuracy": 0.8843,
+      "macro_f1": 0.8837,
+      "raw_false_movement_rate": 0.01,
+      "gated_false_movement_rate": 0.0067
+    },
+    "motion_v4_strict_geo": {
+      "samples": 700,
+      "false_movement_count": 2,
+      "false_movement_rate": 0.0067,
+      "stop_safety_rate": 1.0,
+      "directional_recall": 0.8275
+    },
+    "motion_v4_stop_priority": {
+      "samples": 700,
+      "false_movement_count": 3,
+      "false_movement_rate": 0.01,
+      "stop_safety_rate": 1.0,
+      "directional_recall": 0.8575
+    }
+  },
+  "transition_latency": {
+    "available": true,
+    "stream_period_ms": 40.0,
+    "move_onset_hysteresis_frames": 3,
+    "move_onset_latency_ms": 120.0,
+    "open_palm_stop_frames": 1,
+    "open_palm_stop_latency_ms": 40.0,
+    "closed_fist_estop_frames": 1,
+    "closed_fist_estop_latency_ms": 40.0
+  },
+  "safety_edge_cases": {
+    "mirror_correction_verified": true,
+    "multi_hand_ambiguity_stop": true,
+    "sudden_disappearance_stop": true
+  },
+  "guided_70_trial_offline_sim": {
+    "total_trials": 70,
+    "accuracy": 0.7,
+    "false_movement_activations": 0,
+    "mean_stop_response_latency_ms": 50.0,
+    "per_class": {
+      "open_palm": {
+        "precision": 0.36,
+        "recall": 0.9,
+        "support": 10
+      },
+      "closed_fist": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "support": 10
+      },
+      "point_up": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 10
+      },
+      "point_left": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 10
+      },
+      "point_right": {
+        "precision": 1.0,
+        "recall": 0.2,
+        "support": 10
+      },
+      "point_down": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 10
+      },
+      "other_hand": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": 10
+      }
+    },
+    "confusion_matrix_labels": [
+      "open_palm",
+      "closed_fist",
+      "point_up",
+      "point_left",
+      "point_right",
+      "point_down",
+      "other_hand"
+    ],
+    "confusion_matrix": [
+      [
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      [
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "physical_motor_stop_violations": 0,
+    "simulator_distance_traveled_m": 0.0,
+    "source": "OFFLINE_RESERVED_SESSION_S06_70_TRIALS"
+  }
+}
